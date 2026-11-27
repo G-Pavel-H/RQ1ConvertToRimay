@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-10-07T23:13:39+01:00",
+  "ranAt": "2026-11-20T14:56:12+00:00",
   "byUnit": {
     "662116c866": {
       "passed": true,
@@ -864,7 +864,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must visually mark the \"message drafts\", such as with a different color or a \"Draft\" label."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must highlight \"message drafts\", for example with a distinct colour or a \"Draft\" tag."
     },
     "06b4541c49": {
       "passed": true,
@@ -952,7 +952,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, if the recipient does not receive a sent \"Signal message\" within a \"timeout\", then the App must notify the \"sender\"."
+      "text": "<MISSING_SCOPE>, if the recipient has not received a sent \"Signal message\" after a \"timeout\", then the System must alert the \"sender\"."
     },
     "184ea8e525": {
       "passed": true,
@@ -1040,7 +1040,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user block a user-specified \"phone number\"."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to block any \"phone number\" that the user specifies."
     },
     "1b7bc6aae9": {
       "passed": true,
@@ -1048,7 +1048,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the App receives a message from a \"blocked number\", then the App must delete the message."
+      "text": "<MISSING_SCOPE>, when a message arrives from a \"blocked number\", then the App must remove that message."
     },
     "712fcc6894": {
       "passed": true,
@@ -1056,7 +1056,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the App receives a message from a \"blocked number\", then the App must not show a \"notification\"."
+      "text": "<MISSING_SCOPE>, when a message arrives from a \"blocked number\", then the App must not display any \"notification\" for it."
     },
     "e45e0ee6a0": {
       "passed": true,
@@ -1112,7 +1112,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the user presses the \"what does that mean?\" button, then the App must show a \"pop-up\" that explains each mode."
+      "text": "<MISSING_SCOPE>, when the user taps the what does that mean? button, then the App must open a pop-up describing every mode."
     },
     "c1c5605469": {
       "passed": true,
@@ -1182,7 +1182,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, if the user has enabled \"dummy messaging\", then the App must send \"dummy messages\" to random TextSecure contacts at random times."
+      "text": "<MISSING_SCOPE>, if the user has switched on dummy messaging, then the App must send dummy messages to randomly chosen TextSecure contacts at random intervals."
     },
     "968507e1a9": {
       "passed": true,
@@ -1190,7 +1190,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the App receives a \"dummy message\", then the App must discard it automatically."
+      "text": "<MISSING_SCOPE>, when the App receives a dummy message, then the App must automatically throw it away."
     },
     "bf5093bf2d": {
       "passed": true,
@@ -1198,21 +1198,15 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user define the quantity of \"dummy messages\"."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to set how many dummy messages are sent."
     },
     "53f3a68801": {
-      "passed": false,
-      "smells": [
-        {
-          "segment_id": "uec734a106fe86595ae4e93072c7c0158313731f4_283",
-          "smell": "Incorrect order requirement",
-          "value": "The condition clause of the requirement is after the system response."
-        }
-      ],
-      "valid": false,
+      "passed": true,
+      "smells": [],
+      "valid": true,
       "annotatorIncomplete": false,
-      "agrees": false,
-      "text": "<MISSING_SCOPE>, if the device is \"roaming\", then the App must not send \"dummy messages\" unless the user has enabled it."
+      "agrees": true,
+      "text": "<MISSING_SCOPE>, if the phone is roaming and the user has not allowed it, then the App must stop sending dummy messages."
     },
     "85f0b7b384": {
       "passed": true,
@@ -1220,7 +1214,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, if the \"battery level\" is below a \"threshold\", then the App must not send \"dummy messages\"."
+      "text": "<MISSING_SCOPE>, if the battery drops below a threshold, then the App must stop sending dummy messages."
     },
     "76c450f184": {
       "passed": true,
@@ -1228,7 +1222,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, if the user has enabled \"dummy messaging\", then the App must send \"dummy messages\" to random TextSecure contacts at random times."
+      "text": "<MISSING_SCOPE>, if the user activates \"dummy messaging\", then the System must periodically send \"dummy messages\" at random moments to random \"TextSecure contacts\"."
     },
     "c3257e1942": {
       "passed": true,
@@ -1236,7 +1230,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the App receives a \"dummy message\", then the App must discard it automatically."
+      "text": "<MISSING_SCOPE>, when a \"dummy message\" arrives, then the System must silently drop it."
     },
     "9a2b8b5e03": {
       "passed": true,
@@ -1244,21 +1238,15 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user define the quantity of \"dummy messages\"."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user configure the number of \"dummy messages\"."
     },
     "671e46f1a3": {
-      "passed": false,
-      "smells": [
-        {
-          "segment_id": "uec734a106fe86595ae4e93072c7c0158313731f4_283",
-          "smell": "Incorrect order requirement",
-          "value": "The condition clause of the requirement is after the system response."
-        }
-      ],
-      "valid": false,
+      "passed": true,
+      "smells": [],
+      "valid": true,
       "annotatorIncomplete": false,
-      "agrees": false,
-      "text": "<MISSING_SCOPE>, if the device is \"roaming\", then the App must not send \"dummy messages\" unless the user has enabled it."
+      "agrees": true,
+      "text": "<MISSING_SCOPE>, if the device is \"roaming\" and the user has not turned on \"dummy messages\" for roaming, then the System must not send any \"dummy messages\"."
     },
     "83ebe3b71f": {
       "passed": true,
@@ -1266,7 +1254,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, if the \"battery level\" is below a \"threshold\", then the App must not send \"dummy messages\"."
+      "text": "<MISSING_SCOPE>, if the \"battery level\" falls under a set \"threshold\", then the System must not send \"dummy messages\"."
     },
     "c005c34545": {
       "passed": true,
@@ -1298,7 +1286,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the user opens the \"image gallery\", then the App must let the user select multiple \"images/media\" and delete them."
+      "text": "<MISSING_SCOPE>, when the user is in the gallery, then the App must allow the user to pick several images or media files and delete them."
     },
     "3386c22312": {
       "passed": true,
@@ -1306,7 +1294,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the user opens an \"image/media\", then the App must let the user delete it."
+      "text": "<MISSING_SCOPE>, when the user has an image or media file open, then the App must allow the user to delete it."
     },
     "ea879ad854": {
       "passed": true,
@@ -1314,7 +1302,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the user deletes \"images/media\", then the App must show a \"confirmation dialog\"."
+      "text": "<MISSING_SCOPE>, when the user deletes images or media, then the App must ask the user to confirm."
     },
     "7543fe7b0f": {
       "passed": true,
@@ -1322,7 +1310,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the user opens the \"image gallery\", then the App must let the user select multiple \"images/media\" and delete them."
+      "text": "<MISSING_SCOPE>, when the user views the \"image gallery\", then the App must let the user multi-select \"images/media\" and remove them."
     },
     "42a65d71ba": {
       "passed": true,
@@ -1330,7 +1318,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the user opens an \"image/media\", then the App must let the user delete it."
+      "text": "<MISSING_SCOPE>, when the user views a single \"image/media\", then the App must provide a delete option for it."
     },
     "16bb19bfb3": {
       "passed": true,
@@ -1338,7 +1326,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the user deletes \"images/media\", then the App must show a \"confirmation dialog\"."
+      "text": "<MISSING_SCOPE>, when the user removes \"images/media\", then the App must display a \"confirmation dialog\" first."
     },
     "0d7b76a02f": {
       "passed": true,
@@ -1362,7 +1350,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user edit any message from the \"Android context menu\"."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to edit any message through the Android context menu."
     },
     "bbd5a3f8ae": {
       "passed": true,
@@ -1370,7 +1358,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user insert a new message next to an existing message."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to add a new message next to an existing one."
     },
     "1f6f3bb1c9": {
       "passed": true,
@@ -1378,7 +1366,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user edit any message from the \"Android context menu\"."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user modify any message via the \"Android context menu\"."
     },
     "44038a9820": {
       "passed": true,
@@ -1386,7 +1374,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user insert a new message next to an existing message."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user insert a message beside any existing message."
     },
     "cf96573607": {
       "passed": true,
@@ -1426,7 +1414,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the user long-presses a \"received message\", then the App must offer an \"acknowledge message\" option."
+      "text": "<MISSING_SCOPE>, when the user long-presses a \"received message\", then the System must show an option to \"acknowledge\" that message."
     },
     "f003803470": {
       "passed": true,
@@ -1434,7 +1422,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the user selects \"acknowledge message\", then the App must replace the \"received\" indicator with an \"acknowledgement\" indicator."
+      "text": "<MISSING_SCOPE>, when the user chooses \"acknowledge message\", then the System must change the \"received\" indicator to an \"acknowledged\" indicator."
     },
     "f5839628e9": {
       "passed": true,
@@ -1498,7 +1486,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must show a \"pie chart\" of how many of the user's contacts are on Signal."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must display a pie chart of the share of the user's contacts that use Signal."
     },
     "7148c8dabd": {
       "passed": true,
@@ -1506,7 +1494,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must show how many of the user's sent messages are encrypted."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must display how many of the messages the user sent were encrypted."
     },
     "7f44ea4572": {
       "passed": true,
@@ -1514,7 +1502,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the user taps an element of the \"pie chart\", then the App must show the list of people in that category."
+      "text": "<MISSING_SCOPE>, when the user taps a slice of the pie chart, then the App must list the people in that slice."
     },
     "b360c655d9": {
       "passed": true,
@@ -1522,7 +1510,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, if most but not all of the user's contacts use Signal, then the App must display a \"progress message\" such as \"Almost there!\"."
+      "text": "<MISSING_SCOPE>, if almost all of the user's contacts are on Signal, then the App must show an encouraging message like Almost there!."
     },
     "e26cfa7759": {
       "passed": true,
@@ -1530,7 +1518,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must show a \"pie chart\" of how many of the user's contacts are on Signal."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must present a \"pie chart\" showing how many of the user's contacts have Signal."
     },
     "5467c361cb": {
       "passed": true,
@@ -1538,7 +1526,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must show how many of the user's sent messages are encrypted."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must report the number of the user's sent messages that are encrypted."
     },
     "264bc1745e": {
       "passed": true,
@@ -1546,7 +1534,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the user taps an element of the \"pie chart\", then the App must show the list of people in that category."
+      "text": "<MISSING_SCOPE>, when the user selects a segment of the \"pie chart\", then the System must display the people that belong to that segment."
     },
     "f4a22734bf": {
       "passed": true,
@@ -1554,7 +1542,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, if most but not all of the user's contacts use Signal, then the App must display a \"progress message\" such as \"Almost there!\"."
+      "text": "<MISSING_SCOPE>, if most of the user's contacts but not all of them use Signal, then the System must show a \"progress message\", for example \"Almost there!\"."
     },
     "c62ee0afc7": {
       "passed": true,
@@ -1594,7 +1582,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the user searches by a \"phone number\" without a \"calling code\", then the App must try the \"calling code\" of the user's own phone number."
+      "text": "<MISSING_SCOPE>, when the user searches with a phone number that has no calling code, then the App must try the calling code of the user's own number."
     },
     "4003dec1df": {
       "passed": true,
@@ -1602,7 +1590,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the user searches by a \"phone number\" without a \"calling code\", then the App must try the \"calling code\" of the device's default region."
+      "text": "<MISSING_SCOPE>, when the user searches with a phone number that has no calling code, then the App must try the calling code of the device's default region."
     },
     "28282d196c": {
       "passed": true,
@@ -1618,7 +1606,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the user searches by a \"phone number\" without a \"calling code\", then the App must try the \"calling code\" of the user's own phone number."
+      "text": "<MISSING_SCOPE>, when a search \"phone number\" lacks a \"calling code\", then the System must apply the \"calling code\" of the user's own phone number."
     },
     "ba9354912f": {
       "passed": true,
@@ -1626,7 +1614,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the user searches by a \"phone number\" without a \"calling code\", then the App must try the \"calling code\" of the device's default region."
+      "text": "<MISSING_SCOPE>, when a search \"phone number\" lacks a \"calling code\", then the System must apply the \"calling code\" of the device's \"default region\"."
     },
     "c59a1f61ff": {
       "passed": true,
@@ -1666,7 +1654,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, if the App is the \"default SMS app\", then the App must use the \"Android notification profile\" for regular \"SMS/MMS\"."
+      "text": "<MISSING_SCOPE>, if the user sets Signal as the \"default SMS app\", then the System must apply the \"Android notification profile\" to plain \"SMS/MMS\"."
     },
     "fdd8cc4c65": {
       "passed": true,
@@ -1674,7 +1662,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, if the App is the \"default SMS app\", then the App must use the \"Signal notification settings\" for \"secure messages\" and \"calls\"."
+      "text": "<MISSING_SCOPE>, if the user sets Signal as the \"default SMS app\", then the System must apply the \"Signal notification settings\" to \"secure messages\" and \"calls\"."
     },
     "24cbad4dc9": {
       "passed": true,
@@ -1730,7 +1718,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user export the \"private key\" to a \"file\"."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to export the private key to a file."
     },
     "6fee3f1174": {
       "passed": true,
@@ -1738,7 +1726,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user import the \"private key\" from a \"file\"."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to import the private key from a file."
     },
     "6b3e1fa168": {
       "passed": true,
@@ -1746,7 +1734,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user export \"public keys\" to a \"file\"."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to export public keys to a file."
     },
     "c10fc5ad86": {
       "passed": true,
@@ -1754,7 +1742,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user import \"public keys\" from a \"file\"."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to import public keys from a file."
     },
     "b8ac2d5ba1": {
       "passed": true,
@@ -1762,7 +1750,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user export \"public keys\" via \"Bluetooth\", \"NFC\", and \"QR code\"."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to share public keys over Bluetooth, NFC or a QR code."
     },
     "97684c836c": {
       "passed": true,
@@ -1770,7 +1758,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user import \"public keys\" via \"Bluetooth\", \"NFC\", and \"QR code\"."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to receive public keys over Bluetooth, NFC or a QR code."
     },
     "12ee4b65a4": {
       "passed": true,
@@ -1778,7 +1766,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user export the \"private key\" to a \"file\"."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user save the \"private key\" into a \"file\"."
     },
     "f703899f9d": {
       "passed": true,
@@ -1786,7 +1774,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user import the \"private key\" from a \"file\"."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user load the \"private key\" from a \"file\"."
     },
     "e3f34dc7cc": {
       "passed": true,
@@ -1794,7 +1782,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user export \"public keys\" to a \"file\"."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user save \"public keys\" into a \"file\"."
     },
     "5fb0f6a580": {
       "passed": true,
@@ -1802,7 +1790,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user import \"public keys\" from a \"file\"."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user load \"public keys\" from a \"file\"."
     },
     "98146acf17": {
       "passed": true,
@@ -1810,7 +1798,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user export \"public keys\" via \"Bluetooth\", \"NFC\", and \"QR code\"."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user send \"public keys\" using \"Bluetooth\", \"NFC\" or a \"QR code\"."
     },
     "ae764d4850": {
       "passed": true,
@@ -1818,7 +1806,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user import \"public keys\" via \"Bluetooth\", \"NFC\", and \"QR code\"."
+      "text": "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user import \"public keys\" using \"Bluetooth\", \"NFC\" or a \"QR code\"."
     },
     "9b695e6b1e": {
       "passed": true,
@@ -1850,7 +1838,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the App receives a new message from the same contact, then the App must show a new \"notification\" with the new message."
+      "text": "<MISSING_SCOPE>, when the App receives another message from the same contact, then the App must post a new notification for it."
     },
     "39b00f4963": {
       "passed": true,
@@ -1858,7 +1846,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the user swipes away a \"notification\", then the App must not display that \"notification\" again."
+      "text": "<MISSING_SCOPE>, when the user dismisses a \"notification\" by swiping, then the System must not bring that \"notification\" back."
     },
     "1474d46f12": {
       "passed": true,
@@ -1866,7 +1854,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the App receives a new message from the same contact, then the App must show a new \"notification\" with the new message."
+      "text": "<MISSING_SCOPE>, when the same contact sends a new message, then the System must display a fresh \"notification\" containing that message."
     },
     "beac0bab0c": {
       "passed": true,
@@ -1890,7 +1878,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the App creates an \".xml backup\", then the App must include the \"archive\" and \"blocked\" flags of the messages."
+      "text": "<MISSING_SCOPE>, when the App creates an XML backup, then the App must store the archived and blocked flags of every message."
     },
     "c8ae3030fc": {
       "passed": false,
@@ -1912,7 +1900,7 @@
       "valid": true,
       "annotatorIncomplete": false,
       "agrees": true,
-      "text": "<MISSING_SCOPE>, when the App creates an \".xml backup\", then the App must include the \"archive\" and \"blocked\" flags of the messages."
+      "text": "<MISSING_SCOPE>, when the System writes an \".xml backup\", then the System must save the \"archive\" and \"blocked\" flags for each message."
     },
     "276546dbf7": {
       "passed": true,
@@ -1943,40 +1931,40 @@
       "agreement": 1.0
     },
     "all": {
-      "agree_complete": 213,
+      "agree_complete": 215,
       "agree_incomplete": 14,
-      "differ_complete": 4,
-      "differ_incomplete": 0,
-      "unknown": 0,
-      "n": 231,
-      "agreement": 0.9826839826839827
-    },
-    "Mko": {
-      "agree_complete": 69,
-      "agree_incomplete": 6,
       "differ_complete": 2,
       "differ_incomplete": 0,
       "unknown": 0,
-      "n": 77,
-      "agreement": 0.974025974025974
+      "n": 231,
+      "agreement": 0.9913419913419913
     },
-    "Rafo": {
-      "agree_complete": 72,
-      "agree_incomplete": 4,
+    "Mko": {
+      "agree_complete": 70,
+      "agree_incomplete": 6,
       "differ_complete": 1,
       "differ_incomplete": 0,
       "unknown": 0,
       "n": 77,
       "agreement": 0.987012987012987
     },
+    "Rafo": {
+      "agree_complete": 73,
+      "agree_incomplete": 4,
+      "differ_complete": 0,
+      "differ_incomplete": 0,
+      "unknown": 0,
+      "n": 77,
+      "agreement": 1.0
+    },
     "set:split": {
-      "agree_complete": 122,
+      "agree_complete": 124,
       "agree_incomplete": 0,
-      "differ_complete": 4,
+      "differ_complete": 2,
       "differ_incomplete": 0,
       "unknown": 0,
       "n": 126,
-      "agreement": 0.9682539682539683
+      "agreement": 0.9841269841269841
     }
   },
   "byText": {
@@ -2988,6 +2976,252 @@
           "value": "The requirement has more than one action in the system response."
         }
       ]
+    },
+    "0008a23d04a3ff048e972e4fe2b6fb239a211636": {
+      "passed": true,
+      "smells": []
+    },
+    "76d6d096d5d9b6014648ded1a01e42611e559e0c": {
+      "passed": true,
+      "smells": []
+    },
+    "4a14a1e39107c24aadd3837e97b1b2ae3fa46cfe": {
+      "passed": true,
+      "smells": []
+    },
+    "2c81aac66dbc606e7aec45e33b69168b99d5a0ce": {
+      "passed": true,
+      "smells": []
+    },
+    "4281a906f7827afd67f5363081de0749ed939cda": {
+      "passed": true,
+      "smells": []
+    },
+    "74c020d11af2007eeb147ba3c9386200a991b8c2": {
+      "passed": true,
+      "smells": []
+    },
+    "111da6a805dc2b093f4e92b4cd09d662189128d6": {
+      "passed": true,
+      "smells": []
+    },
+    "e3efd9d38fe368153f7a269241eaf69fd0d451ef": {
+      "passed": true,
+      "smells": []
+    },
+    "7d7f2a4b27ba9ced85e5af002080f2de1c6fbf91": {
+      "passed": true,
+      "smells": []
+    },
+    "faf37e35e206a23fc19d7cfee1acf402dd569b12": {
+      "passed": true,
+      "smells": []
+    },
+    "73ccaa89143b77972e3d30c27896ee005910b200": {
+      "passed": true,
+      "smells": []
+    },
+    "72212dfea2530b8a9ad2efa0120510dd6505e401": {
+      "passed": true,
+      "smells": []
+    },
+    "5fb091379dbc7b6a24206bd0c9c214275ed3e27b": {
+      "passed": true,
+      "smells": []
+    },
+    "ae39c95588c4112b2224e5add546677711b40fa5": {
+      "passed": true,
+      "smells": []
+    },
+    "0f55c4ac0863761da99d27d15c7da534ef7792d4": {
+      "passed": true,
+      "smells": []
+    },
+    "5f9bf0984a219233b7d4054d20c015e77737c260": {
+      "passed": true,
+      "smells": []
+    },
+    "4edfa1b61067bfac6b59ab9e4c43b812e8aa1ba2": {
+      "passed": true,
+      "smells": []
+    },
+    "0ac07a78455c80fe3d8755bf1cbc823e181e8c6f": {
+      "passed": true,
+      "smells": []
+    },
+    "17c0275025cb6bdd92ec96c0edc42b444504d8e2": {
+      "passed": true,
+      "smells": []
+    },
+    "d9af233662df04f20f9a5bc11a238219360ba581": {
+      "passed": true,
+      "smells": []
+    },
+    "447846fc6d992b988e17a7fee1388f9f88e244ad": {
+      "passed": true,
+      "smells": []
+    },
+    "66eeb75d5d843ac8758c922ea4ffdba6f8191448": {
+      "passed": true,
+      "smells": []
+    },
+    "435f718b24188b2a31f34f8c6ba1dd04e1251aa4": {
+      "passed": true,
+      "smells": []
+    },
+    "6381a6b86d68680d2f87d724b3d153b997ffea64": {
+      "passed": true,
+      "smells": []
+    },
+    "0179ff30836d39fb74d6eaeff65bad46a500ec6a": {
+      "passed": true,
+      "smells": []
+    },
+    "adbfe2db86e24466c15ec68e3d073c2ce95debed": {
+      "passed": true,
+      "smells": []
+    },
+    "d1f65253d8aad1a55a50a2db370b9fede1fb2753": {
+      "passed": true,
+      "smells": []
+    },
+    "b67f12a30d955ce50510925c309234c36281614c": {
+      "passed": true,
+      "smells": []
+    },
+    "776aa7e7d4605ef71b3258aa3affa3aa82327d56": {
+      "passed": true,
+      "smells": []
+    },
+    "634c17452d1b466eacb73cd54341ce2e2c2c8600": {
+      "passed": true,
+      "smells": []
+    },
+    "5aaf74d01f716d2526f2bc2634b78e8c7c68d297": {
+      "passed": true,
+      "smells": []
+    },
+    "9f463cce452686e8fa3df56569656b58c1097368": {
+      "passed": true,
+      "smells": []
+    },
+    "4f67e861bc2f0d6fee2ed93356d029df3fe5e8e0": {
+      "passed": true,
+      "smells": []
+    },
+    "c08dfd00f74b255e79e20db5a5b6e00c8f9b3710": {
+      "passed": true,
+      "smells": []
+    },
+    "17670065b43262c7e5e0e22adad068978d7a1461": {
+      "passed": true,
+      "smells": []
+    },
+    "8fef82a29300a272a83c88e8f7ab94146476888b": {
+      "passed": true,
+      "smells": []
+    },
+    "8461a4906a22c12af96626d364973286d3f3afac": {
+      "passed": true,
+      "smells": []
+    },
+    "0f02b2592c9d7501c518ef3cdce8c485176b1696": {
+      "passed": true,
+      "smells": []
+    },
+    "72a167d8d483039696a8bd9588975ecbacb557cb": {
+      "passed": true,
+      "smells": []
+    },
+    "17a598cec0490abab11bf958d70c02576fb1c922": {
+      "passed": true,
+      "smells": []
+    },
+    "f03f3be5001574fb29878d97012634de5063151c": {
+      "passed": true,
+      "smells": []
+    },
+    "d4e1e6df4c71eafce38065a497946baae16ed167": {
+      "passed": true,
+      "smells": []
+    },
+    "4ec556ed81007961cad2b8d465133c07cf228121": {
+      "passed": true,
+      "smells": []
+    },
+    "0b5bcd93f8879d6562d8f57676bfb54204935d62": {
+      "passed": true,
+      "smells": []
+    },
+    "822f93c07157ea07221f08b10d616dbcee12e497": {
+      "passed": true,
+      "smells": []
+    },
+    "cf590e6961196fe658ec36ca15ebc924ebd5e415": {
+      "passed": true,
+      "smells": []
+    },
+    "9154db9007768c69804ad4dbe45b754ed3bd84f5": {
+      "passed": true,
+      "smells": []
+    },
+    "d967a4d4a6f7ca78cde3559c594aa713d06816e1": {
+      "passed": true,
+      "smells": []
+    },
+    "965ccae91fcd8fa12c17add6e3b6fc061eb8bec4": {
+      "passed": true,
+      "smells": []
+    },
+    "f1f76af66ad83d932231394834d5c6c69bc2147c": {
+      "passed": true,
+      "smells": []
+    },
+    "eed8e1cc6c396a52f49c39ff0402ee1ed36b3d65": {
+      "passed": true,
+      "smells": []
+    },
+    "a78edde2a03b2153795e6e821913a63d9b5ef2ed": {
+      "passed": true,
+      "smells": []
+    },
+    "2bfc79a0f22b82f3743060cb25dc11f427dc9223": {
+      "passed": true,
+      "smells": []
+    },
+    "d2e0425840b1651be4ce95e5d265716440b19c4a": {
+      "passed": true,
+      "smells": []
+    },
+    "41c32039e7f5c29c42e9d19f2891abd493cee7f6": {
+      "passed": true,
+      "smells": []
+    },
+    "7c40b746bd2c2471aacf06995ef6cf429189a945": {
+      "passed": true,
+      "smells": []
+    },
+    "cc4a8be969a5791e7716354317150c4dcad26013": {
+      "passed": true,
+      "smells": []
+    },
+    "754ad758351f1afc2f1b9d0d38d4804f5ae61c7f": {
+      "passed": true,
+      "smells": []
+    },
+    "73b8e7809d18413e1c707f9daee96ecf697ed3ad": {
+      "passed": false,
+      "smells": [
+        {
+          "segment_id": "u73b8e7809d18413e1c707f9daee96ecf697ed3ad_177",
+          "smell": "Non-atomic requirement",
+          "value": "The requirement has more than one action in the system response."
+        }
+      ]
+    },
+    "ed068378495bac1150bd96f1b2232cd9c52faba9": {
+      "passed": true,
+      "smells": []
     }
   }
 }

@@ -3578,3 +3578,1304 @@ init: embeddings required but some input tokens were not marked as outputs -> ov
 [GIN] 2026/10/25 - 22:24:07 | 200 |      9.0355ms |       127.0.0.1 | POST     "/api/embeddings"
 init: embeddings required but some input tokens were not marked as outputs -> overriding
 [GIN] 2026/10/25 - 22:24:07 | 200 |    7.952083ms |       127.0.0.1 | POST     "/api/embeddings"
+llama_model_load_from_file_impl: using device Metal (Apple M5) (unknown id) - 18185 MiB free
+llama_model_loader: loaded meta data with 23 key-value pairs and 101 tensors from /Users/pavelghazaryan/.ollama/models/blobs/sha256-797b70c4edf85907fe0a49eb85811256f65fa0f7bf52166b147fd16be2be4662 (version GGUF V3 (latest))
+llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+llama_model_loader: - kv   0:                       general.architecture str              = bert
+llama_model_loader: - kv   1:                               general.name str              = all-MiniLM-L6-v2
+llama_model_loader: - kv   2:                           bert.block_count u32              = 6
+llama_model_loader: - kv   3:                        bert.context_length u32              = 512
+llama_model_loader: - kv   4:                      bert.embedding_length u32              = 384
+llama_model_loader: - kv   5:                   bert.feed_forward_length u32              = 1536
+llama_model_loader: - kv   6:                  bert.attention.head_count u32              = 12
+llama_model_loader: - kv   7:          bert.attention.layer_norm_epsilon f32              = 0.000000
+llama_model_loader: - kv   8:                          general.file_type u32              = 1
+llama_model_loader: - kv   9:                      bert.attention.causal bool             = false
+llama_model_loader: - kv  10:                          bert.pooling_type u32              = 1
+llama_model_loader: - kv  11:            tokenizer.ggml.token_type_count u32              = 2
+llama_model_loader: - kv  12:                tokenizer.ggml.bos_token_id u32              = 101
+llama_model_loader: - kv  13:                tokenizer.ggml.eos_token_id u32              = 102
+llama_model_loader: - kv  14:                       tokenizer.ggml.model str              = bert
+llama_model_loader: - kv  15:                      tokenizer.ggml.tokens arr[str,30522]   = ["[PAD]", "[unused0]", "[unused1]", "...
+llama_model_loader: - kv  16:                      tokenizer.ggml.scores arr[f32,30522]   = [-1000.000000, -1000.000000, -1000.00...
+llama_model_loader: - kv  17:                  tokenizer.ggml.token_type arr[i32,30522]   = [3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+llama_model_loader: - kv  18:            tokenizer.ggml.unknown_token_id u32              = 100
+llama_model_loader: - kv  19:          tokenizer.ggml.seperator_token_id u32              = 102
+llama_model_loader: - kv  20:            tokenizer.ggml.padding_token_id u32              = 0
+llama_model_loader: - kv  21:                tokenizer.ggml.cls_token_id u32              = 101
+llama_model_loader: - kv  22:               tokenizer.ggml.mask_token_id u32              = 103
+llama_model_loader: - type  f32:   63 tensors
+llama_model_loader: - type  f16:   38 tensors
+print_info: file format = GGUF V3 (latest)
+print_info: file type   = F16
+print_info: file size   = 43.10 MiB (16.02 BPW) 
+load: special_eos_id is not in special_eog_ids - the tokenizer config may be incorrect
+load: printing all EOG tokens:
+load:   - 102 ('[SEP]')
+load: special tokens cache size = 5
+load: token to piece cache size = 0.2032 MB
+print_info: arch             = bert
+print_info: vocab_only       = 1
+print_info: model type       = ?B
+print_info: model params     = 22.57 M
+print_info: general.name     = all-MiniLM-L6-v2
+print_info: vocab type       = WPM
+print_info: n_vocab          = 30522
+print_info: n_merges         = 0
+print_info: BOS token        = 101 '[CLS]'
+print_info: EOS token        = 102 '[SEP]'
+print_info: UNK token        = 100 '[UNK]'
+print_info: SEP token        = 102 '[SEP]'
+print_info: PAD token        = 0 '[PAD]'
+print_info: MASK token       = 103 '[MASK]'
+print_info: LF token         = 0 '[PAD]'
+print_info: EOG token        = 102 '[SEP]'
+print_info: max token length = 21
+llama_model_load: vocab only - skipping tensors
+time=2026-11-20T14:55:24.747Z level=INFO source=server.go:400 msg="starting runner" cmd="/opt/homebrew/Cellar/ollama/0.12.10/bin/ollama runner --model /Users/pavelghazaryan/.ollama/models/blobs/sha256-797b70c4edf85907fe0a49eb85811256f65fa0f7bf52166b147fd16be2be4662 --port 58167"
+time=2026-11-20T14:55:24.751Z level=INFO source=server.go:470 msg="system memory" total="24.0 GiB" free="8.5 GiB" free_swap="0 B"
+time=2026-11-20T14:55:24.751Z level=INFO source=memory.go:37 msg="new model will fit in available VRAM across minimum required GPUs, loading" model=/Users/pavelghazaryan/.ollama/models/blobs/sha256-797b70c4edf85907fe0a49eb85811256f65fa0f7bf52166b147fd16be2be4662 library=Metal parallel=1 required="558.7 MiB" gpus=1
+time=2026-11-20T14:55:24.751Z level=INFO source=server.go:522 msg=offload library=Metal layers.requested=-1 layers.model=7 layers.offload=7 layers.split=[7] memory.available="[17.8 GiB]" memory.gpu_overhead="0 B" memory.required.full="558.7 MiB" memory.required.partial="558.7 MiB" memory.required.kv="192.0 KiB" memory.required.allocations="[558.7 MiB]" memory.weights.total="42.7 MiB" memory.weights.repeating="20.4 MiB" memory.weights.nonrepeating="22.4 MiB" memory.graph.full="384.0 KiB" memory.graph.partial="384.0 KiB"
+time=2026-11-20T14:55:24.961Z level=INFO source=runner.go:910 msg="starting go runner"
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_init: loaded in 0.013 sec
+ggml_metal_device_init: GPU name:   Apple M5
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple10  (1010)
+ggml_metal_device_init: GPU family: MTLGPUFamilyCommon3 (3003)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 19069.67 MB
+time=2026-11-20T14:55:24.961Z level=INFO source=ggml.go:104 msg=system Metal.0.EMBED_LIBRARY=1 CPU.0.NEON=1 CPU.0.ARM_FMA=1 CPU.0.FP16_VA=1 CPU.0.DOTPROD=1 CPU.0.LLAMAFILE=1 CPU.0.ACCELERATE=1 compiler=cgo(clang)
+time=2026-11-20T14:55:24.992Z level=INFO source=runner.go:946 msg="Server listening on 127.0.0.1:58167"
+time=2026-11-20T14:55:25.000Z level=INFO source=runner.go:845 msg=load request="{Operation:commit LoraPath:[] Parallel:1 BatchSize:256 FlashAttention:false KvSize:256 KvCacheType: NumThreads:4 GPULayers:7[ID:0 Layers:7(0..6)] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:true}"
+llama_model_load_from_file_impl: using device Metal (Apple M5) (unknown id) - 18185 MiB free
+time=2026-11-20T14:55:25.000Z level=INFO source=server.go:1251 msg="waiting for llama runner to start responding"
+time=2026-11-20T14:55:25.000Z level=INFO source=server.go:1285 msg="waiting for server to become available" status="llm server loading model"
+llama_model_loader: loaded meta data with 23 key-value pairs and 101 tensors from /Users/pavelghazaryan/.ollama/models/blobs/sha256-797b70c4edf85907fe0a49eb85811256f65fa0f7bf52166b147fd16be2be4662 (version GGUF V3 (latest))
+llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+llama_model_loader: - kv   0:                       general.architecture str              = bert
+llama_model_loader: - kv   1:                               general.name str              = all-MiniLM-L6-v2
+llama_model_loader: - kv   2:                           bert.block_count u32              = 6
+llama_model_loader: - kv   3:                        bert.context_length u32              = 512
+llama_model_loader: - kv   4:                      bert.embedding_length u32              = 384
+llama_model_loader: - kv   5:                   bert.feed_forward_length u32              = 1536
+llama_model_loader: - kv   6:                  bert.attention.head_count u32              = 12
+llama_model_loader: - kv   7:          bert.attention.layer_norm_epsilon f32              = 0.000000
+llama_model_loader: - kv   8:                          general.file_type u32              = 1
+llama_model_loader: - kv   9:                      bert.attention.causal bool             = false
+llama_model_loader: - kv  10:                          bert.pooling_type u32              = 1
+llama_model_loader: - kv  11:            tokenizer.ggml.token_type_count u32              = 2
+llama_model_loader: - kv  12:                tokenizer.ggml.bos_token_id u32              = 101
+llama_model_loader: - kv  13:                tokenizer.ggml.eos_token_id u32              = 102
+llama_model_loader: - kv  14:                       tokenizer.ggml.model str              = bert
+llama_model_loader: - kv  15:                      tokenizer.ggml.tokens arr[str,30522]   = ["[PAD]", "[unused0]", "[unused1]", "...
+llama_model_loader: - kv  16:                      tokenizer.ggml.scores arr[f32,30522]   = [-1000.000000, -1000.000000, -1000.00...
+llama_model_loader: - kv  17:                  tokenizer.ggml.token_type arr[i32,30522]   = [3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+llama_model_loader: - kv  18:            tokenizer.ggml.unknown_token_id u32              = 100
+llama_model_loader: - kv  19:          tokenizer.ggml.seperator_token_id u32              = 102
+llama_model_loader: - kv  20:            tokenizer.ggml.padding_token_id u32              = 0
+llama_model_loader: - kv  21:                tokenizer.ggml.cls_token_id u32              = 101
+llama_model_loader: - kv  22:               tokenizer.ggml.mask_token_id u32              = 103
+llama_model_loader: - type  f32:   63 tensors
+llama_model_loader: - type  f16:   38 tensors
+print_info: file format = GGUF V3 (latest)
+print_info: file type   = F16
+print_info: file size   = 43.10 MiB (16.02 BPW) 
+load: special_eos_id is not in special_eog_ids - the tokenizer config may be incorrect
+load: printing all EOG tokens:
+load:   - 102 ('[SEP]')
+load: special tokens cache size = 5
+load: token to piece cache size = 0.2032 MB
+print_info: arch             = bert
+print_info: vocab_only       = 0
+print_info: n_ctx_train      = 512
+print_info: n_embd           = 384
+print_info: n_layer          = 6
+print_info: n_head           = 12
+print_info: n_head_kv        = 12
+print_info: n_rot            = 32
+print_info: n_swa            = 0
+print_info: is_swa_any       = 0
+print_info: n_embd_head_k    = 32
+print_info: n_embd_head_v    = 32
+print_info: n_gqa            = 1
+print_info: n_embd_k_gqa     = 384
+print_info: n_embd_v_gqa     = 384
+print_info: f_norm_eps       = 1.0e-12
+print_info: f_norm_rms_eps   = 0.0e+00
+print_info: f_clamp_kqv      = 0.0e+00
+print_info: f_max_alibi_bias = 0.0e+00
+print_info: f_logit_scale    = 0.0e+00
+print_info: f_attn_scale     = 0.0e+00
+print_info: n_ff             = 1536
+print_info: n_expert         = 0
+print_info: n_expert_used    = 0
+print_info: causal attn      = 0
+print_info: pooling type     = 1
+print_info: rope type        = 2
+print_info: rope scaling     = linear
+print_info: freq_base_train  = 10000.0
+print_info: freq_scale_train = 1
+print_info: n_ctx_orig_yarn  = 512
+print_info: rope_finetuned   = unknown
+print_info: model type       = 22M
+print_info: model params     = 22.57 M
+print_info: general.name     = all-MiniLM-L6-v2
+print_info: vocab type       = WPM
+print_info: n_vocab          = 30522
+print_info: n_merges         = 0
+print_info: BOS token        = 101 '[CLS]'
+print_info: EOS token        = 102 '[SEP]'
+print_info: UNK token        = 100 '[UNK]'
+print_info: SEP token        = 102 '[SEP]'
+print_info: PAD token        = 0 '[PAD]'
+print_info: MASK token       = 103 '[MASK]'
+print_info: LF token         = 0 '[PAD]'
+print_info: EOG token        = 102 '[SEP]'
+print_info: max token length = 21
+load_tensors: loading model tensors, this can take a while... (mmap = true)
+load_tensors: offloading 6 repeating layers to GPU
+load_tensors: offloading output layer to GPU
+load_tensors: offloaded 7/7 layers to GPU
+load_tensors:   CPU_Mapped model buffer size =    22.74 MiB
+load_tensors: Metal_Mapped model buffer size =    20.36 MiB
+llama_init_from_model: model default pooling_type is [1], but [-1] was specified
+llama_context: constructing llama_context
+llama_context: n_seq_max     = 1
+llama_context: n_ctx         = 256
+llama_context: n_ctx_per_seq = 256
+llama_context: n_batch       = 256
+llama_context: n_ubatch      = 256
+llama_context: causal_attn   = 0
+llama_context: flash_attn    = disabled
+llama_context: kv_unified    = false
+llama_context: freq_base     = 10000.0
+llama_context: freq_scale    = 1
+llama_context: n_ctx_per_seq (256) < n_ctx_train (512) -- the full capacity of the model will not be utilized
+ggml_metal_init: allocating
+ggml_metal_init: picking default device: Apple M5
+ggml_metal_init: use bfloat         = true
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+llama_context:        CPU  output buffer size =     0.12 MiB
+llama_context:      Metal compute buffer size =     5.13 MiB
+llama_context:        CPU compute buffer size =     1.00 MiB
+llama_context: graph nodes  = 223
+llama_context: graph splits = 2
+time=2026-11-20T14:55:25.252Z level=INFO source=server.go:1289 msg="llama runner started in 0.50 seconds"
+time=2026-11-20T14:55:25.252Z level=INFO source=sched.go:500 msg="loaded runners" count=1
+time=2026-11-20T14:55:25.252Z level=INFO source=server.go:1251 msg="waiting for llama runner to start responding"
+time=2026-11-20T14:55:25.252Z level=INFO source=server.go:1289 msg="llama runner started in 0.50 seconds"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+output_reserve: reallocating output buffer from size 0.12 MiB to 3.07 MiB
+[GIN] 2026/11/20 - 14:55:25 | 200 |     613.831ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+output_reserve: reallocating output buffer from size 3.07 MiB to 3.18 MiB
+[GIN] 2026/11/20 - 14:55:26 | 200 |      28.339ms |       127.0.0.1 | POST     "/api/embeddings"
+[GIN] 2026/11/26 - 23:20:41 | 200 |   14.358584ms |       127.0.0.1 | GET      "/api/tags"
+[GIN] 2026/11/26 - 23:20:44 | 200 |     713.833µs |       127.0.0.1 | GET      "/api/tags"
+llama_model_load_from_file_impl: using device Metal (Apple M5) (unknown id) - 18185 MiB free
+llama_model_loader: loaded meta data with 23 key-value pairs and 101 tensors from /Users/pavelghazaryan/.ollama/models/blobs/sha256-797b70c4edf85907fe0a49eb85811256f65fa0f7bf52166b147fd16be2be4662 (version GGUF V3 (latest))
+llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+llama_model_loader: - kv   0:                       general.architecture str              = bert
+llama_model_loader: - kv   1:                               general.name str              = all-MiniLM-L6-v2
+llama_model_loader: - kv   2:                           bert.block_count u32              = 6
+llama_model_loader: - kv   3:                        bert.context_length u32              = 512
+llama_model_loader: - kv   4:                      bert.embedding_length u32              = 384
+llama_model_loader: - kv   5:                   bert.feed_forward_length u32              = 1536
+llama_model_loader: - kv   6:                  bert.attention.head_count u32              = 12
+llama_model_loader: - kv   7:          bert.attention.layer_norm_epsilon f32              = 0.000000
+llama_model_loader: - kv   8:                          general.file_type u32              = 1
+llama_model_loader: - kv   9:                      bert.attention.causal bool             = false
+llama_model_loader: - kv  10:                          bert.pooling_type u32              = 1
+llama_model_loader: - kv  11:            tokenizer.ggml.token_type_count u32              = 2
+llama_model_loader: - kv  12:                tokenizer.ggml.bos_token_id u32              = 101
+llama_model_loader: - kv  13:                tokenizer.ggml.eos_token_id u32              = 102
+llama_model_loader: - kv  14:                       tokenizer.ggml.model str              = bert
+llama_model_loader: - kv  15:                      tokenizer.ggml.tokens arr[str,30522]   = ["[PAD]", "[unused0]", "[unused1]", "...
+llama_model_loader: - kv  16:                      tokenizer.ggml.scores arr[f32,30522]   = [-1000.000000, -1000.000000, -1000.00...
+llama_model_loader: - kv  17:                  tokenizer.ggml.token_type arr[i32,30522]   = [3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+llama_model_loader: - kv  18:            tokenizer.ggml.unknown_token_id u32              = 100
+llama_model_loader: - kv  19:          tokenizer.ggml.seperator_token_id u32              = 102
+llama_model_loader: - kv  20:            tokenizer.ggml.padding_token_id u32              = 0
+llama_model_loader: - kv  21:                tokenizer.ggml.cls_token_id u32              = 101
+llama_model_loader: - kv  22:               tokenizer.ggml.mask_token_id u32              = 103
+llama_model_loader: - type  f32:   63 tensors
+llama_model_loader: - type  f16:   38 tensors
+print_info: file format = GGUF V3 (latest)
+print_info: file type   = F16
+print_info: file size   = 43.10 MiB (16.02 BPW) 
+load: special_eos_id is not in special_eog_ids - the tokenizer config may be incorrect
+load: printing all EOG tokens:
+load:   - 102 ('[SEP]')
+load: special tokens cache size = 5
+load: token to piece cache size = 0.2032 MB
+print_info: arch             = bert
+print_info: vocab_only       = 1
+print_info: model type       = ?B
+print_info: model params     = 22.57 M
+print_info: general.name     = all-MiniLM-L6-v2
+print_info: vocab type       = WPM
+print_info: n_vocab          = 30522
+print_info: n_merges         = 0
+print_info: BOS token        = 101 '[CLS]'
+print_info: EOS token        = 102 '[SEP]'
+print_info: UNK token        = 100 '[UNK]'
+print_info: SEP token        = 102 '[SEP]'
+print_info: PAD token        = 0 '[PAD]'
+print_info: MASK token       = 103 '[MASK]'
+print_info: LF token         = 0 '[PAD]'
+print_info: EOG token        = 102 '[SEP]'
+print_info: max token length = 21
+llama_model_load: vocab only - skipping tensors
+time=2026-11-27T00:01:56.762Z level=INFO source=server.go:400 msg="starting runner" cmd="/opt/homebrew/Cellar/ollama/0.12.10/bin/ollama runner --model /Users/pavelghazaryan/.ollama/models/blobs/sha256-797b70c4edf85907fe0a49eb85811256f65fa0f7bf52166b147fd16be2be4662 --port 56138"
+time=2026-11-27T00:01:56.767Z level=INFO source=server.go:470 msg="system memory" total="24.0 GiB" free="8.9 GiB" free_swap="0 B"
+time=2026-11-27T00:01:56.767Z level=INFO source=memory.go:37 msg="new model will fit in available VRAM across minimum required GPUs, loading" model=/Users/pavelghazaryan/.ollama/models/blobs/sha256-797b70c4edf85907fe0a49eb85811256f65fa0f7bf52166b147fd16be2be4662 library=Metal parallel=1 required="558.7 MiB" gpus=1
+time=2026-11-27T00:01:56.767Z level=INFO source=server.go:522 msg=offload library=Metal layers.requested=-1 layers.model=7 layers.offload=7 layers.split=[7] memory.available="[17.8 GiB]" memory.gpu_overhead="0 B" memory.required.full="558.7 MiB" memory.required.partial="558.7 MiB" memory.required.kv="192.0 KiB" memory.required.allocations="[558.7 MiB]" memory.weights.total="42.7 MiB" memory.weights.repeating="20.4 MiB" memory.weights.nonrepeating="22.4 MiB" memory.graph.full="384.0 KiB" memory.graph.partial="384.0 KiB"
+time=2026-11-27T00:01:56.978Z level=INFO source=runner.go:910 msg="starting go runner"
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_init: loaded in 5.906 sec
+ggml_metal_device_init: GPU name:   Apple M5
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple10  (1010)
+ggml_metal_device_init: GPU family: MTLGPUFamilyCommon3 (3003)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 19069.67 MB
+time=2026-11-27T00:01:56.978Z level=INFO source=ggml.go:104 msg=system Metal.0.EMBED_LIBRARY=1 CPU.0.NEON=1 CPU.0.ARM_FMA=1 CPU.0.FP16_VA=1 CPU.0.DOTPROD=1 CPU.0.LLAMAFILE=1 CPU.0.ACCELERATE=1 compiler=cgo(clang)
+time=2026-11-27T00:02:02.934Z level=INFO source=runner.go:946 msg="Server listening on 127.0.0.1:56138"
+time=2026-11-27T00:02:02.944Z level=INFO source=runner.go:845 msg=load request="{Operation:commit LoraPath:[] Parallel:1 BatchSize:256 FlashAttention:false KvSize:256 KvCacheType: NumThreads:4 GPULayers:7[ID:0 Layers:7(0..6)] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:true}"
+llama_model_load_from_file_impl: using device Metal (Apple M5) (unknown id) - 18185 MiB free
+time=2026-11-27T00:02:02.944Z level=INFO source=server.go:1251 msg="waiting for llama runner to start responding"
+time=2026-11-27T00:02:02.944Z level=INFO source=server.go:1285 msg="waiting for server to become available" status="llm server loading model"
+llama_model_loader: loaded meta data with 23 key-value pairs and 101 tensors from /Users/pavelghazaryan/.ollama/models/blobs/sha256-797b70c4edf85907fe0a49eb85811256f65fa0f7bf52166b147fd16be2be4662 (version GGUF V3 (latest))
+llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+llama_model_loader: - kv   0:                       general.architecture str              = bert
+llama_model_loader: - kv   1:                               general.name str              = all-MiniLM-L6-v2
+llama_model_loader: - kv   2:                           bert.block_count u32              = 6
+llama_model_loader: - kv   3:                        bert.context_length u32              = 512
+llama_model_loader: - kv   4:                      bert.embedding_length u32              = 384
+llama_model_loader: - kv   5:                   bert.feed_forward_length u32              = 1536
+llama_model_loader: - kv   6:                  bert.attention.head_count u32              = 12
+llama_model_loader: - kv   7:          bert.attention.layer_norm_epsilon f32              = 0.000000
+llama_model_loader: - kv   8:                          general.file_type u32              = 1
+llama_model_loader: - kv   9:                      bert.attention.causal bool             = false
+llama_model_loader: - kv  10:                          bert.pooling_type u32              = 1
+llama_model_loader: - kv  11:            tokenizer.ggml.token_type_count u32              = 2
+llama_model_loader: - kv  12:                tokenizer.ggml.bos_token_id u32              = 101
+llama_model_loader: - kv  13:                tokenizer.ggml.eos_token_id u32              = 102
+llama_model_loader: - kv  14:                       tokenizer.ggml.model str              = bert
+llama_model_loader: - kv  15:                      tokenizer.ggml.tokens arr[str,30522]   = ["[PAD]", "[unused0]", "[unused1]", "...
+llama_model_loader: - kv  16:                      tokenizer.ggml.scores arr[f32,30522]   = [-1000.000000, -1000.000000, -1000.00...
+llama_model_loader: - kv  17:                  tokenizer.ggml.token_type arr[i32,30522]   = [3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+llama_model_loader: - kv  18:            tokenizer.ggml.unknown_token_id u32              = 100
+llama_model_loader: - kv  19:          tokenizer.ggml.seperator_token_id u32              = 102
+llama_model_loader: - kv  20:            tokenizer.ggml.padding_token_id u32              = 0
+llama_model_loader: - kv  21:                tokenizer.ggml.cls_token_id u32              = 101
+llama_model_loader: - kv  22:               tokenizer.ggml.mask_token_id u32              = 103
+llama_model_loader: - type  f32:   63 tensors
+llama_model_loader: - type  f16:   38 tensors
+print_info: file format = GGUF V3 (latest)
+print_info: file type   = F16
+print_info: file size   = 43.10 MiB (16.02 BPW) 
+load: special_eos_id is not in special_eog_ids - the tokenizer config may be incorrect
+load: printing all EOG tokens:
+load:   - 102 ('[SEP]')
+load: special tokens cache size = 5
+load: token to piece cache size = 0.2032 MB
+print_info: arch             = bert
+print_info: vocab_only       = 0
+print_info: n_ctx_train      = 512
+print_info: n_embd           = 384
+print_info: n_layer          = 6
+print_info: n_head           = 12
+print_info: n_head_kv        = 12
+print_info: n_rot            = 32
+print_info: n_swa            = 0
+print_info: is_swa_any       = 0
+print_info: n_embd_head_k    = 32
+print_info: n_embd_head_v    = 32
+print_info: n_gqa            = 1
+print_info: n_embd_k_gqa     = 384
+print_info: n_embd_v_gqa     = 384
+print_info: f_norm_eps       = 1.0e-12
+print_info: f_norm_rms_eps   = 0.0e+00
+print_info: f_clamp_kqv      = 0.0e+00
+print_info: f_max_alibi_bias = 0.0e+00
+print_info: f_logit_scale    = 0.0e+00
+print_info: f_attn_scale     = 0.0e+00
+print_info: n_ff             = 1536
+print_info: n_expert         = 0
+print_info: n_expert_used    = 0
+print_info: causal attn      = 0
+print_info: pooling type     = 1
+print_info: rope type        = 2
+print_info: rope scaling     = linear
+print_info: freq_base_train  = 10000.0
+print_info: freq_scale_train = 1
+print_info: n_ctx_orig_yarn  = 512
+print_info: rope_finetuned   = unknown
+print_info: model type       = 22M
+print_info: model params     = 22.57 M
+print_info: general.name     = all-MiniLM-L6-v2
+print_info: vocab type       = WPM
+print_info: n_vocab          = 30522
+print_info: n_merges         = 0
+print_info: BOS token        = 101 '[CLS]'
+print_info: EOS token        = 102 '[SEP]'
+print_info: UNK token        = 100 '[UNK]'
+print_info: SEP token        = 102 '[SEP]'
+print_info: PAD token        = 0 '[PAD]'
+print_info: MASK token       = 103 '[MASK]'
+print_info: LF token         = 0 '[PAD]'
+print_info: EOG token        = 102 '[SEP]'
+print_info: max token length = 21
+load_tensors: loading model tensors, this can take a while... (mmap = true)
+load_tensors: offloading 6 repeating layers to GPU
+load_tensors: offloading output layer to GPU
+load_tensors: offloaded 7/7 layers to GPU
+load_tensors:   CPU_Mapped model buffer size =    22.74 MiB
+load_tensors: Metal_Mapped model buffer size =    20.36 MiB
+llama_init_from_model: model default pooling_type is [1], but [-1] was specified
+llama_context: constructing llama_context
+llama_context: n_seq_max     = 1
+llama_context: n_ctx         = 256
+llama_context: n_ctx_per_seq = 256
+llama_context: n_batch       = 256
+llama_context: n_ubatch      = 256
+llama_context: causal_attn   = 0
+llama_context: flash_attn    = disabled
+llama_context: kv_unified    = false
+llama_context: freq_base     = 10000.0
+llama_context: freq_scale    = 1
+llama_context: n_ctx_per_seq (256) < n_ctx_train (512) -- the full capacity of the model will not be utilized
+ggml_metal_init: allocating
+ggml_metal_init: picking default device: Apple M5
+ggml_metal_init: use bfloat         = true
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+llama_context:        CPU  output buffer size =     0.12 MiB
+llama_context:      Metal compute buffer size =     5.13 MiB
+llama_context:        CPU compute buffer size =     1.00 MiB
+llama_context: graph nodes  = 223
+llama_context: graph splits = 2
+time=2026-11-27T00:02:03.196Z level=INFO source=server.go:1289 msg="llama runner started in 6.43 seconds"
+time=2026-11-27T00:02:03.196Z level=INFO source=sched.go:500 msg="loaded runners" count=1
+time=2026-11-27T00:02:03.196Z level=INFO source=server.go:1251 msg="waiting for llama runner to start responding"
+time=2026-11-27T00:02:03.196Z level=INFO source=server.go:1289 msg="llama runner started in 6.43 seconds"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+output_reserve: reallocating output buffer from size 0.12 MiB to 1.77 MiB
+[GIN] 2026/11/27 - 00:02:03 | 200 |  6.669857041s |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+output_reserve: reallocating output buffer from size 1.77 MiB to 3.30 MiB
+[GIN] 2026/11/27 - 00:02:03 | 200 |   23.134459ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:03 | 200 |   12.972375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:03 | 200 |   16.018709ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:19 | 200 |   24.084792ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:19 | 200 |   46.801167ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:19 | 200 |   16.893041ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:19 | 200 |     18.3835ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:19 | 200 |   18.474791ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:19 | 200 |   15.114959ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+output_reserve: reallocating output buffer from size 3.30 MiB to 3.65 MiB
+[GIN] 2026/11/27 - 00:02:29 | 200 |   39.246875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:29 | 200 |   25.854917ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:29 | 200 |   45.657583ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:29 | 200 |   17.290959ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:29 | 200 |   15.512542ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:29 | 200 |   20.038667ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+output_reserve: reallocating output buffer from size 3.65 MiB to 4.36 MiB
+[GIN] 2026/11/27 - 00:02:29 | 200 |   41.698292ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:29 | 200 |   13.753709ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:29 | 200 |   15.223917ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:29 | 200 |   21.470584ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:29 | 200 |     13.9875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:29 | 200 |   26.743583ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:29 | 200 |   30.379792ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:29 | 200 |    19.22725ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:41 | 200 |   20.967333ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:48 | 200 |   21.730083ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:49 | 200 |   19.453625ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:49 | 200 |   15.307417ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:49 | 200 |     14.4675ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:49 | 200 |   16.417834ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:49 | 200 |   19.305334ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:49 | 200 |   23.832792ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:49 | 200 |   21.490542ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:49 | 200 |      19.497ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:49 | 200 |   24.332791ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:49 | 200 |    20.85825ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:49 | 200 |   11.805666ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:49 | 200 |   15.247042ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:49 | 200 |   22.546416ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:49 | 200 |   16.561875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+output_reserve: reallocating output buffer from size 4.36 MiB to 5.54 MiB
+[GIN] 2026/11/27 - 00:02:49 | 200 |   12.756791ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:57 | 200 |   30.529042ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:57 | 200 |   20.961625ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:57 | 200 |    29.53475ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:58 | 200 |   13.581959ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:58 | 200 |   15.549416ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:58 | 200 |     17.3355ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:58 | 200 |    16.85425ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:58 | 200 |   14.291708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:58 | 200 |   14.682625ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:58 | 200 |   16.457875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:58 | 200 |   14.632375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:58 | 200 |   11.351208ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:58 | 200 |   10.824708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:58 | 200 |     42.8275ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:58 | 200 |   10.768667ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:58 | 200 |   10.801084ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:58 | 200 |    9.695709ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:02:58 | 200 |   13.869916ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:09 | 200 |   33.861375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:11 | 200 |   20.331125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:11 | 200 |     23.9045ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:11 | 200 |   38.340875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:11 | 200 |   17.332584ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:11 | 200 |   19.317916ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:11 | 200 |   11.242292ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:11 | 200 |   11.737166ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:11 | 200 |   14.184209ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:11 | 200 |    16.39075ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:11 | 200 |   11.261417ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:11 | 200 |   34.427625ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:11 | 200 |   14.478625ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:11 | 200 |   15.096792ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:12 | 200 |   12.799667ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:12 | 200 |   14.209375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:12 | 200 |   13.760416ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:12 | 200 |   36.355625ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:12 | 200 |   12.528083ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:12 | 200 |   12.443542ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:12 | 200 |   11.989417ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:12 | 200 |      11.014ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:12 | 200 |     10.9905ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:12 | 200 |    11.24425ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:12 | 200 |   22.115791ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:12 | 200 |    15.67875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:12 | 200 |   13.224792ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:12 | 200 |   12.281542ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:12 | 200 |    9.940542ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+output_reserve: reallocating output buffer from size 5.54 MiB to 6.25 MiB
+[GIN] 2026/11/27 - 00:03:12 | 200 |   15.877125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:12 | 200 |   10.121292ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:23 | 200 |   27.743708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:23 | 200 |   16.478458ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:23 | 200 |   15.295708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+output_reserve: reallocating output buffer from size 6.25 MiB to 7.78 MiB
+[GIN] 2026/11/27 - 00:03:23 | 200 |      80.666ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:23 | 200 |   23.732584ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:23 | 200 |   21.776917ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:23 | 200 |   17.844708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:23 | 200 |   13.821625ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:23 | 200 |   12.889459ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:23 | 200 |     15.6985ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:23 | 200 |   12.773167ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:23 | 200 |   12.210417ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:23 | 200 |   11.419875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:23 | 200 |   11.318625ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:49 | 200 |   25.982875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:49 | 200 |    16.82375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:49 | 200 |   23.589334ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:49 | 200 |   18.030042ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:49 | 200 |   15.486084ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:49 | 200 |   15.194125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:49 | 200 |    9.056667ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:49 | 200 |   14.406916ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:49 | 200 |    9.152125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:49 | 200 |     6.70175ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:49 | 200 |    7.910916ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:49 | 200 |   11.663958ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:49 | 200 |   22.166791ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:49 | 200 |   11.044333ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:03:49 | 200 |   12.516708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:22 | 200 |   50.681583ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:22 | 200 |     21.7085ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:22 | 200 |     25.1785ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:22 | 200 |   20.060625ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:22 | 200 |   23.969167ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:22 | 200 |   25.567125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:22 | 200 |   20.151208ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:22 | 200 |   40.931333ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:22 | 200 |   18.545375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:22 | 200 |   21.501792ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:22 | 200 |   35.808708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:38 | 200 |   25.164417ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:38 | 200 |   16.300584ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:39 | 200 |   21.051709ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:39 | 200 |   12.715209ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:39 | 200 |   26.255292ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:39 | 200 |   15.005416ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:39 | 200 |   12.879875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:39 | 200 |   89.936875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:39 | 200 |   14.469417ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:39 | 200 |   26.525375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:39 | 200 |   24.700708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:39 | 200 |   19.024541ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:39 | 200 |      36.519ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:39 | 200 |   35.814208ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:39 | 200 |   12.246833ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:04:39 | 200 |   21.759959ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:03 | 200 |    28.92375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:03 | 200 |   20.639375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:03 | 200 |   20.264291ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:03 | 200 |   16.327708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+output_reserve: reallocating output buffer from size 7.78 MiB to 9.79 MiB
+[GIN] 2026/11/27 - 00:05:03 | 200 |   52.447917ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:03 | 200 |   31.437958ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:03 | 200 |   24.827916ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:03 | 200 |   18.664291ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:03 | 200 |      24.084ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:03 | 200 |   30.485416ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:03 | 200 |   21.511459ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:03 | 200 |   31.728209ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:03 | 200 |   16.727125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |   16.647125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |   19.823209ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |   16.890917ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |   16.859042ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |   21.333167ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |   14.915375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |   14.220958ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |   29.788125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |   17.177791ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |   14.283667ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |   22.738375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |   21.806875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |   20.549416ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |   22.344709ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |   43.024708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |     17.1875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |      15.239ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |    9.231875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |    9.580458ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |     9.95125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |     10.6265ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:04 | 200 |   10.568792ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:13 | 200 |   28.827833ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:13 | 200 |   24.932375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:13 | 200 |   24.224125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:13 | 200 |   22.422666ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:13 | 200 |   18.780917ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:13 | 200 |   14.981583ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:13 | 200 |   21.616834ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:13 | 200 |    27.82475ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:13 | 200 |   17.064959ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:13 | 200 |   20.702084ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:13 | 200 |   16.171875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:13 | 200 |   24.156417ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:13 | 200 |   18.550958ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:13 | 200 |      31.313ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:36 | 200 |   39.705542ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:36 | 200 |   22.870833ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:36 | 200 |   25.945083ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:47 | 200 |   34.306791ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:47 | 200 |    24.28525ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:47 | 200 |    20.76425ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:47 | 200 |   16.148708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:47 | 200 |   29.165125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:47 | 200 |    16.50225ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:47 | 200 |    9.766583ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:47 | 200 |      14.062ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:47 | 200 |    17.31275ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:47 | 200 |   30.031667ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:47 | 200 |   22.778166ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:47 | 200 |   21.599334ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:47 | 200 |   28.521667ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:05:47 | 200 |   31.874458ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+output_reserve: reallocating output buffer from size 9.79 MiB to 12.97 MiB
+[GIN] 2026/11/27 - 00:05:47 | 200 |   53.308209ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:02 | 200 |    28.01575ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:02 | 200 |   17.914167ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:02 | 200 |   16.613875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:02 | 200 |   25.069916ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:02 | 200 |   21.020209ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:02 | 200 |      43.165ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   16.908667ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |    23.18075ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   32.265083ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   18.797292ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   17.136542ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   14.997209ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   28.137833ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   19.676375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   10.844125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   11.920416ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   13.313542ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   17.211167ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   22.075875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   26.645292ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   17.585459ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   28.244334ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   21.300167ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |    13.68325ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   23.069166ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   38.247167ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   11.898791ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   16.621125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   24.994916ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   23.376375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   24.803917ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:03 | 200 |   26.479916ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   16.909542ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   22.162208ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   24.627833ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   26.139917ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   22.740417ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   25.764166ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |    34.08125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   41.456959ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   31.724125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   18.310833ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   19.143083ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   18.014125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   16.271875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   18.311292ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   26.762209ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   15.910875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   17.230584ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   17.372292ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   17.215625ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   30.042458ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |    21.98625ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   26.339292ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:04 | 200 |   30.657708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |   26.752208ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |   18.174958ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |    16.31275ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |    12.53525ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |     25.6315ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |   16.210917ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |   18.935458ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |   12.627625ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |   13.326208ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |   11.007375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |   15.766584ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |     26.4385ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |   16.765666ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |   12.291583ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |      11.342ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |    14.63475ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |   14.791958ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |   11.421708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |   17.915209ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |   20.115625ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |   18.034583ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:44 | 200 |   15.971709ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:45 | 200 |    31.01175ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:45 | 200 |   47.646458ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:45 | 200 |   36.937208ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:45 | 200 |   18.893333ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:45 | 200 |   14.674292ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:45 | 200 |      13.664ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:45 | 200 |   13.679834ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:45 | 200 |    9.827917ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:45 | 200 |    8.714208ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:45 | 200 |    8.261333ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:45 | 200 |    8.165458ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:45 | 200 |      7.9605ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:45 | 200 |    8.318708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:45 | 200 |     8.35025ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:45 | 200 |    9.083209ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:45 | 200 |    8.930875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:45 | 200 |    9.357375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:55 | 200 |   22.836875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:55 | 200 |   18.331542ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:55 | 200 |   15.868958ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:55 | 200 |   15.808208ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:55 | 200 |    39.70625ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:55 | 200 |   18.565167ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:55 | 200 |      9.9575ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:55 | 200 |     18.1335ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:55 | 200 |   14.030667ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:55 | 200 |   12.052083ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:55 | 200 |   13.172084ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:55 | 200 |   12.101625ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:55 | 200 |   12.253916ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:55 | 200 |   23.507291ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:55 | 200 |   19.809709ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |      14.655ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   16.506083ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |      15.842ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   14.772958ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   11.007125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   25.427833ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   17.796458ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   21.989125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   20.927333ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |    9.550708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |     11.5205ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   38.241292ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   15.881166ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   17.348041ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   11.543125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   11.699666ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   10.187542ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   22.363417ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |     13.6365ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   14.854417ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   15.584584ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   37.319042ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   12.602375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   16.518292ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   21.930208ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |    15.07275ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   12.082833ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   14.586917ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   20.639792ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   23.562625ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   33.055208ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   21.671584ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   21.932041ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   17.302625ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:56 | 200 |   19.239375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:57 | 200 |   17.642125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:57 | 200 |   35.465166ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:57 | 200 |     17.6975ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:57 | 200 |   17.841833ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:57 | 200 |   15.292875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:57 | 200 |   33.485042ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:57 | 200 |   14.981167ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:57 | 200 |   17.255292ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:06:57 | 200 |   17.554417ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:19 | 200 |    48.67725ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:19 | 200 |   20.696709ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:19 | 200 |   38.421875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:19 | 200 |   18.068875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:19 | 200 |   17.162334ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:25 | 200 |   27.756875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:25 | 200 |   21.742959ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:25 | 200 |   17.427125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:25 | 200 |    40.06375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:25 | 200 |   17.832042ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:25 | 200 |   16.592417ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:25 | 200 |    12.62225ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:25 | 200 |   15.492042ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   15.779375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   18.504333ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   37.004166ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   16.220833ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   18.804958ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   16.238416ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   16.431125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   15.239833ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   15.818542ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   15.618584ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   17.177208ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   30.706459ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   15.017625ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   12.075083ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   10.911959ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   39.909875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   24.616209ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   20.071583ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   15.816041ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   10.545667ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   13.869167ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   11.100917ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   10.985708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   15.217792ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |    20.53675ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   27.053709ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   15.898417ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   20.406042ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |     11.3635ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   24.546125ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   35.711584ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   41.640167ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |     33.9095ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   14.221042ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   23.513333ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   35.617708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   16.249334ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   13.598625ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   12.075542ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   11.269166ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   10.990791ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   13.096541ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   11.692666ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:26 | 200 |   12.181958ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   12.449708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   17.013708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   11.095333ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   24.339917ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   14.631834ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   11.337041ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   11.014042ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   14.766917ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   25.664792ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   43.490166ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   21.738667ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   24.073583ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   16.518542ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |    13.59775ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   25.615541ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   17.386375ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   23.312334ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   17.647583ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   19.821959ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   21.617708ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |    33.65875ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   19.467458ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |      18.993ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |    21.28575ms |       127.0.0.1 | POST     "/api/embeddings"
+init: embeddings required but some input tokens were not marked as outputs -> overriding
+[GIN] 2026/11/27 - 00:07:27 | 200 |   35.206458ms |       127.0.0.1 | POST     "/api/embeddings"
