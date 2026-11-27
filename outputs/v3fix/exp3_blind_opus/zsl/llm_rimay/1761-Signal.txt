@@ -1,1 +1,0 @@
-When the App receives an "SMS" from a "certain contact", then the App must forward the "SMS" to "another contact".

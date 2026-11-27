@@ -1,1 +1,0 @@
-<MISSING_SCOPE>, <MISSING_CONDITION>, the App must add "further disappearing message timeout periods up to at least one year" to the "disappearing messages timeout options".

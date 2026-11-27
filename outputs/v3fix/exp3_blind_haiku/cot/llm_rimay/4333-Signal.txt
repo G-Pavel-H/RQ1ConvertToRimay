@@ -1,1 +1,0 @@
-The App must enable direct sharing to contacts by implementing the ChooserTargetService.

@@ -1,1 +1,0 @@
-When another app sends a share "Intent" that contains "EXTRA_SUBJECT" to the App, then the App must include the "EXTRA_SUBJECT" of the "Intent" in the shared content.

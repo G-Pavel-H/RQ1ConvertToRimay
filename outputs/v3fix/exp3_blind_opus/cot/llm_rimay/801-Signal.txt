@@ -1,1 +1,0 @@
-For each group and any user, <MISSING_CONDITION>, then the App must mute the "notifications" of the group or user for "X minutes/hours" specified by the user.

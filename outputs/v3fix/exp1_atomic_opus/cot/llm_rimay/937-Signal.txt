@@ -1,1 +1,0 @@
-For <MISSING_SCOPE>, if <MISSING_CONDITION>, then the App must display the "messages" in a "consistent order across all chat participants" in the "Conversation View".

@@ -1,1 +1,0 @@
-When a message exceeds the maximum message length, the App must split the oversized text into multiple messages.

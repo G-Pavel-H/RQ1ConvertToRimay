@@ -1,1 +1,0 @@
-While the App is displaying the "calling screen", the App must display the "full resolution contact photo".

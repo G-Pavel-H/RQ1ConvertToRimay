@@ -1,1 +1,0 @@
-When the user presses the "button combination" and confirms the "confirmation dialogue", then the App must delete all the "text messages" from the "text message database".

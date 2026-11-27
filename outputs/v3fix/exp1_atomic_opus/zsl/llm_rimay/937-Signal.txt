@@ -1,1 +1,0 @@
-The App must display the "messages" in the "Conversation View" in a "consistent order across all chat participants".

@@ -1,2 +1,0 @@
-For any message, if <MISSING_CONDITION>, then TextSecure must allow the user to edit the message from the "Android Context Menu".
-For any message, if <MISSING_CONDITION>, then TextSecure must allow the user to insert a new message next to the message.

@@ -1,1 +1,0 @@
-<MISSING_SCOPE> <MISSING_CONDITION> TextSecure must support "user-selectable themes" for the "user interface".

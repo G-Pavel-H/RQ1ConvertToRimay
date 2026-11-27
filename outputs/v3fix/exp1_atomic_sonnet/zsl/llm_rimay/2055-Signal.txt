@@ -1,1 +1,0 @@
-For each outgoing message, the App must display the "received time" in the "message details" by using the "delivery receipt".

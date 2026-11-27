@@ -1,1 +1,0 @@
-The App must wipe the "text message database" through a "button combo" and a "confirmation dialogue".

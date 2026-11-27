@@ -1,2 +1,0 @@
-When the user starts the App for the first time, then the App must ask the user to specify the "desired behaviour" from "only use push", "use SMS fallback" or "use as default SMS/MMS-App" before or after the user sets the passphrase.
-When the user starts the App for the first time, then the App must display a "what does that mean?" button that opens a pop-up that explains in simple words each "desired behaviour" mode.

@@ -1,1 +1,0 @@
-The App must provide the "old text-based smileys" as an alternative to "emoji".

@@ -1,2 +1,0 @@
-For each regular "SMS/MMS message", if Signal is set as the "default SMS app", then Signal must apply the "Android notification profile" to the "SMS/MMS message".
-For each "secure message" and each "Signal call", if Signal is set as the "default SMS app", then Signal must apply the "Signal notification settings" to the "secure message" and the "Signal call".

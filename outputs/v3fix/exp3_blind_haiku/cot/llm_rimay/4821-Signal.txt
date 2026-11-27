@@ -1,1 +1,0 @@
-When the user long-presses a received message and selects "acknowledge message", then the app must replace the "received" indicator with an "acknowledgement" indicator on the message.

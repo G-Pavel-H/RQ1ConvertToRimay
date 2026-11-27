@@ -1,1 +1,0 @@
-The App must allow the user to change the "maximum size of an MMS".

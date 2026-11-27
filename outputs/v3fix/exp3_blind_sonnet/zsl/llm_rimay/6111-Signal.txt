@@ -1,4 +1,0 @@
-When the user opens the "Image gallery", then the App must allow the user to multiselect "images and media".
-When the user opens the "Image gallery", then the App must allow the user to delete the selected "images and media".
-When the user opens an "image or media", then the App must allow the user to delete the "image or media" in the opened view.
-Before the App deletes the selected "images and media", then the App must display a "confirmation dialog" to the user.

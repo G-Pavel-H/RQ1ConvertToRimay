@@ -1,1 +1,0 @@
-For each media item, if the media item has already been saved on the device, then the App must display a "view icon" or a "share icon" instead of the "save button" to indicate that the media item has already been saved. <NON_ATOMIC>

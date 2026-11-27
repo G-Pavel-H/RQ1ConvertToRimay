@@ -1,1 +1,0 @@
-<MISSING_SCOPE>, <MISSING_CONDITION>, the TextSecure App must support "themes".

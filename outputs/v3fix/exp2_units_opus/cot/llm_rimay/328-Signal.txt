@@ -1,5 +1,0 @@
-If the user enables "dummy messaging", then the App must send "dummy random messages" to "random contacts that use TextSecure" at "random times".
-When the App receives a "dummy message" from a contact, then the App must discard the "dummy message" after decryption.
-The App must allow the user to define the "desired quantity of dummy messages".
-While the device is roaming, the App must disable "dummy messaging" by default.
-If the battery level is less than the "battery level threshold", then the App must not send "dummy messages".

@@ -1,1 +1,0 @@
-The App must display an indicator of whether each image has a description.

@@ -1,1 +1,0 @@
-When a Signal message has been sent to the server but not delivered to the recipient after a timeout period, the System must send a "lack of delivery" notification to the sender.

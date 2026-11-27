@@ -1,3 +1,0 @@
-<MISSING_SCOPE> When the user opens the "Image gallery", then the App must allow the user to multiselect "images/media" and delete the selected "images/media".
-<MISSING_SCOPE> When the user opens an "image/media", then the App must allow the user to delete the "image/media" in the opened view.
-<MISSING_SCOPE> When the user requests to delete the selected "images/media", then the App must display a "confirmation dialog" before deleting them.

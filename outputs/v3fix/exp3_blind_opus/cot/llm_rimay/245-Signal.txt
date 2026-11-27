@@ -1,1 +1,0 @@
-For <MISSING_SCOPE>, where the mobile device has "dual SIM", then TextSecure must display the "SIM through which the message is sent" for each sent message.

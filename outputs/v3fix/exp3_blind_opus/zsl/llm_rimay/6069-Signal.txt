@@ -1,1 +1,0 @@
-Where the App runs on a Huawei EMUI launcher, when the App receives a "new message", then the App must show the "unread notifications badge" on the "app icon" on the "home screen".

@@ -1,2 +1,0 @@
-For <MISSING_SCOPE>, when the App receives an "SMS delivery report", then the App must save the "time the recipient received the message (done date)" from the "SMS delivery report".
-For <MISSING_SCOPE>, if <MISSING_CONDITION>, then the App must display the "time the recipient received the message" in the "message details".

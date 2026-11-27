@@ -1,1 +1,0 @@
-The App must allow the user to mute the notifications of a "group or any user" for a "user-selected number of minutes or hours".

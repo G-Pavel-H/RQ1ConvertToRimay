@@ -1,2 +1,0 @@
-For each media, if the media has already been saved, then the App must show a "view icon or share icon" to indicate that the media has already been saved.
-For each media, if the media has not already been saved, then the App must show the "save button".

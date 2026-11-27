@@ -1,1 +1,0 @@
-The App must display the "SIM used to send each message" to the user.

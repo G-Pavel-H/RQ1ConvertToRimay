@@ -1,1 +1,0 @@
-For each conversation in the "conversation overview", if <MISSING_CONDITION>, then the App must indicate whether the "last message" was sent by the user or by the "conversation partner".

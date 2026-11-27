@@ -1,1 +1,0 @@
-The App must support the custom URL scheme "signal://" for pointing to the Signal app from webpages.

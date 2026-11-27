@@ -1,1 +1,0 @@
-<MISSING_SCOPE>, <MISSING_CONDITION>, then the App must provide a "quick way" to wipe the "text message database".

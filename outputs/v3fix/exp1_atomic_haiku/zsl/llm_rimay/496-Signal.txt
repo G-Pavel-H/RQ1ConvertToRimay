@@ -1,1 +1,0 @@
-For the App, the Actor must enable the ability to change the maximum size of MMS.

@@ -1,1 +1,0 @@
-For each outgoing "SMS message", <MISSING_CONDITION>, then the App must append the user-defined "short signature" below the "message text".

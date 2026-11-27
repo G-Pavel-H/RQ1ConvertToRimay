@@ -1,3 +1,0 @@
-The Signal App must display a pie chart showing the proportion of the user's contacts who are on Signal.
-The Signal App must display a list of contacts in a category when the user taps an element of the pie chart.
-The Signal App must display a gamification message when most, but not all, of the user's contacts are using Signal.

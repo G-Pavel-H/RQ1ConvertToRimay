@@ -1,1 +1,0 @@
-<MISSING_SCOPE> <MISSING_CONDITION> The App must display the "messages" in the "conversation view" in a "consistent order".

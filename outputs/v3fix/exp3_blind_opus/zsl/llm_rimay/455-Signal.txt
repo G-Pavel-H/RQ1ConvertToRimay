@@ -1,1 +1,0 @@
-The TextSecure App must append a "user-defined short signature" below each outgoing "SMS message".

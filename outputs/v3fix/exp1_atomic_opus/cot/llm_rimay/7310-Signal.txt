@@ -1,1 +1,0 @@
-<MISSING_SCOPE>, <MISSING_CONDITION>, then the App must support the custom URL scheme "signal://" to "allow webpages to point to the App through share buttons".

@@ -1,1 +1,0 @@
-For <MISSING_SCOPE>, if <MISSING_CONDITION>, then the App must display the "posts from the public timeline" to the User.

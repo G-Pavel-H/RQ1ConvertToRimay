@@ -1,1 +1,0 @@
-While the SMS mode is disabled, the App must not display the "count of letters" at the bottom left corner of the message input.

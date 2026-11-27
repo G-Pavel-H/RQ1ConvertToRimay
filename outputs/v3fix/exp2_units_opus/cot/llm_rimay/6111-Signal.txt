@@ -1,3 +1,0 @@
-When the user opens the "Image gallery", then the App must delete the "multiselected images/media" from the "Image gallery".
-When the user opens an "image/media", then the App must delete the "opened image/media" from the "opened view".
-When the user deletes the "selected images/media", then the App must display a "confirmation dialog" to the user.

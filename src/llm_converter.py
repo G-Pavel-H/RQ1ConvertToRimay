@@ -169,20 +169,6 @@ def parse_answer(text: str) -> tuple[List[str], dict]:
     return lines, fmt
 
 
-REFUSAL_ATTEMPTS = 3
-_REFUSAL_RE = re.compile(
-    r"I won['’]t (?:produce|reproduce|write|rephrase)|safety classifier|"
-    r"my previous (?:response|reply) was (?:cut off|stopped)|"
-    r"I can help with a different|I can['’]t help with (?:that|this)",
-    re.I,
-)
-
-
-def is_refusal(text: str, stop_reason: Optional[str]) -> bool:
-    """A refusal or safety-classifier interruption (seen in 3 v2 Opus CoT replies)."""
-    return stop_reason == "refusal" or bool(_REFUSAL_RE.search(text or ""))
-
-
 def _strip_to_rimay(text: str) -> str:
     """Strip the few wrappers a model occasionally emits despite instructions.
 
@@ -214,32 +200,20 @@ def convert(
     start = time.monotonic()
     # cache_system: the system prompt is identical across requirements in a
     # batch, so the api backend caches it. Ignored by the subscription backend.
-    # v3 fix: a safety-classifier interruption ends with stop_reason end_turn
-    # and refusal text, which the Rimay-line filter used to accept. Retry it;
-    # if every attempt refuses, return no Rimay and flag it.
-    for attempt in range(1, REFUSAL_ATTEMPTS + 1):
-        completion = llm_backend.complete(
-            system=prompt.system,
-            prompt=prompt.user,
-            model=run_cfg.model,
-            max_tokens=run_cfg.max_tokens,
-            temperature=run_cfg.temperature,
-            backend=run_cfg.backend,
-            cache_system=True,
-        )
-        refused = is_refusal(completion.text, completion.stop_reason)
-        if not refused:
-            break
+    completion = llm_backend.complete(
+        system=prompt.system,
+        prompt=prompt.user,
+        model=run_cfg.model,
+        max_tokens=run_cfg.max_tokens,
+        temperature=run_cfg.temperature,
+        backend=run_cfg.backend,
+        cache_system=True,
+    )
     latency_ms = int((time.monotonic() - start) * 1000)
 
     raw = _strip_to_rimay(completion.text)
-    if refused:
-        lines, fmt = [], {"block": False, "closed": False, "before": 0, "outside": 0, "dropped": []}
-    else:
-        lines, fmt = parse_answer(raw)
+    lines, fmt = parse_answer(raw)
     fmt["lines"] = len(lines)
-    fmt["refusal"] = refused
-    fmt["attempts"] = attempt
     if n_units is not None or blind:
         units = lines
         rimay = "\n".join(units)
@@ -247,7 +221,7 @@ def convert(
         units = None
         # One requirement expected: the first Rimay line of the block; a second
         # line is recorded as a format issue (fmt["lines"] > 1).
-        rimay = lines[0] if lines else ("" if refused else extract_final_rimay(raw))
+        rimay = lines[0] if lines else extract_final_rimay(raw)
 
     return LLMResponse(
         rimay=rimay,

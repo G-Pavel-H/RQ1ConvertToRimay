@@ -1,2 +1,0 @@
-For each message, if <MISSING_CONDITION>, then the App must provide an option to edit the message from the "Android Context Menu".
-For each message, if <MISSING_CONDITION>, then the App must provide an option to insert a "new message" next to the message.

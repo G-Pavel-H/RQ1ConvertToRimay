@@ -1,1 +1,0 @@
-For <MISSING_SCOPE>, the App must send a "direct sharing target" to contacts by using the ChooserTargetService.

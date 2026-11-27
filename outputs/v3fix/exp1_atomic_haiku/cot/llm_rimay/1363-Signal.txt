@@ -1,1 +1,0 @@
-The System must display an indicator in the conversation overview showing whether the last message is yours or from your conversation partner.

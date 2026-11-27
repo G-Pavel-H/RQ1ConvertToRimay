@@ -1,1 +1,0 @@
-For <MISSING_SCOPE>, if <MISSING_CONDITION>, then the Signal App must support the custom URL scheme "signal://" for opening the Signal App from web pages.

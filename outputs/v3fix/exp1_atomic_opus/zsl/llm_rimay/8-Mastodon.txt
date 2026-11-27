@@ -1,1 +1,0 @@
-The App must provide access to the "local timeline" and the "federated timeline".

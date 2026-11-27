@@ -1,1 +1,0 @@
-The App must display the image description of each image in a post.

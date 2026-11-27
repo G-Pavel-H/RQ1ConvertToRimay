@@ -2,7 +2,7 @@
 
 The following natural language requirement may contain one or several system responses.
 
-Decide how many system responses it contains and convert each into its own atomic Rimay requirement. Follow the Rimay grammar and conversion rules from the system prompt. Force conversion: in each requirement, use `<MISSING_*>` placeholders for any structural slot the source NL neither states nor implies. Do not invent content.
+Decide how many system responses it contains and convert each into its own atomic Rimay requirement. Follow the Rimay grammar and conversion rules from the system prompt. Force conversion: in each requirement, use `<MISSING_*>` placeholders for any structural slot the source NL does not specify. Do not invent content.
 
 ## Examples
 

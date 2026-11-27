@@ -1,1 +1,0 @@
-If the mobile device has "dual SIM", then TextSecure must display the "SIM through which each message was sent".

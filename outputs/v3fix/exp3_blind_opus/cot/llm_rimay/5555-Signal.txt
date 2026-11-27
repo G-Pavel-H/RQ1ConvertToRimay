@@ -1,1 +1,0 @@
-For <MISSING_SCOPE>, if <MISSING_CONDITION>, then the App must allow the user to copy a "selected portion of the text" from a "message".

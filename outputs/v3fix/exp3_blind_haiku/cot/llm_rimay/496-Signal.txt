@@ -1,1 +1,0 @@
-The App must <MISSING_ACTION> to allow changing the maximum size of MMS.

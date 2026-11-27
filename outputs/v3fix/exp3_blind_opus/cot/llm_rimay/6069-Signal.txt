@@ -1,1 +1,0 @@
-For the "Huawei EMUI" launcher, if the App has "unread messages", then the App must display the "unread notifications badge" on the "app icon" in the "home screen".

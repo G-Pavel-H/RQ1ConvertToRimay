@@ -1,1 +1,0 @@
-For TextSecure groups, the system must provide a capability to remove participants after they were added.

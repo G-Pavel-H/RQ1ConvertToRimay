@@ -1,1 +1,0 @@
-The App must allow the user to share calendar events via TextSecure.

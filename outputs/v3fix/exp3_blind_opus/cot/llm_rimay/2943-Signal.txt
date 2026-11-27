@@ -1,1 +1,0 @@
-For <MISSING_SCOPE>, if <MISSING_CONDITION>, then the App must provide the "old text-only smileys" to the user as an alternative to "emojis".

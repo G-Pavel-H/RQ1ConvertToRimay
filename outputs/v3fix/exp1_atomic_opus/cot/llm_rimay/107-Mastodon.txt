@@ -1,1 +1,0 @@
-<MISSING_SCOPE>, <MISSING_CONDITION>, the App must display an "indicator of whether an image has an image description" in the "post".

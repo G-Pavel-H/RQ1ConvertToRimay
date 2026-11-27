@@ -1,1 +1,0 @@
-For each TextSecure group, the App must allow the user to remove "participants" from the group after they were added.

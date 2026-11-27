@@ -1,1 +1,0 @@
-For each user, if the "passphrase" setting is not enabled, then the App must disable "Screen security" by default.

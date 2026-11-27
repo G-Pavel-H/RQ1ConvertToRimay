@@ -1,2 +1,0 @@
-While the App is the default SMS manager, the App must use the "Android notification profile" for "regular SMS/MMS notifications".
-While the App is the default SMS manager, the App must use the "Signal notification settings" for "secure messages and calls".

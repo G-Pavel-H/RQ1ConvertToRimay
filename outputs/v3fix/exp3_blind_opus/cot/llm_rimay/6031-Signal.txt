@@ -1,1 +1,0 @@
-<MISSING_SCOPE>, <MISSING_CONDITION>, then the App must unlock the "app" by using the "user's fingerprint" as an "alternative to the passphrase".

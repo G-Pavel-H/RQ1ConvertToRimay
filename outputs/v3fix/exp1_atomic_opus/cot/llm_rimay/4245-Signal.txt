@@ -1,1 +1,0 @@
-<MISSING_SCOPE> While a call is in progress, then Signal must display the "full resolution contact photo" on the "calling screen".

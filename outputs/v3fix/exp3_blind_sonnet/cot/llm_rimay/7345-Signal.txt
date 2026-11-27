@@ -1,2 +1,0 @@
-For each media item, if the media item has already been saved, then the App must display a "view icon or share icon" on the media screen.
-For each media item, if the media item has not been saved, then the App must display the "save button" on the media screen.

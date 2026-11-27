@@ -1,4 +1,0 @@
-<MISSING_SCOPE>, <MISSING_CONDITION>, the App must display a "screen with a pie chart that indicates how many of the user's contacts are on Signal".
-<MISSING_SCOPE>, <MISSING_CONDITION>, the App must display a "pie chart that indicates how many of the messages the user sends are encrypted".
-<MISSING_SCOPE>, when the user taps an "element of the pie chart", then the App must display the "list of contacts in that category".
-<MISSING_SCOPE>, if the "number of the user's contacts using Signal" is greater than "half of the user's contacts" and is not equal to "the total number of the user's contacts", then the App must display an "Almost there!" message.

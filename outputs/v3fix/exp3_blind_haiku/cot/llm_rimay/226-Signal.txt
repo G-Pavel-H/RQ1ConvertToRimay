@@ -1,2 +1,0 @@
-The App must provide the option to edit any message from the Android Context Menu.
-The App must provide the ability to insert a new message adjacent to an existing message.

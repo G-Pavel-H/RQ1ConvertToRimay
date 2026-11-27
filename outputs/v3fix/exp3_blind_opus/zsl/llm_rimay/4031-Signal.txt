@@ -1,1 +1,0 @@
-The App must provide an option to cancel a "running media download".
