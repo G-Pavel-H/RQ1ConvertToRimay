@@ -1,0 +1,2 @@
+<MISSING_SCOPE>, if the App has sent a "message" to the server and has not delivered it to the recipient after a "timeout", then the App must show a "lack of delivery" notification to the sender.
+<MISSING_SCOPE>, when the App shows the "lack of delivery" notification, then the App must offer the sender the option to resend the "message" via "insecure SMS".

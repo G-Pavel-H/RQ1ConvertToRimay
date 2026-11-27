@@ -70,6 +70,7 @@ def collect(exp: int = 3, outputs_dir: Optional[Path] = None) -> dict:
                     "raw": rec.get("raw", ""), "format": rec.get("format") or {},
                     "stop": rec.get("stop_reason"), "outTok": rec.get("output_tokens"),
                     "latency": rec.get("latency_ms"), "anomalies": items.get(rid, []),
+                    "v3": rec.get("v3"),
                 }
     for g in reqs.values():
         g["units"] = [g["units"][k] for k in sorted(g["units"])]

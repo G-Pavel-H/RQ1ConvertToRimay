@@ -709,7 +709,7 @@
       "count_mismatch": "returned a different number of units than the gold"
     }
   },
-  "scored_at": "2026-10-25T20:01:07+00:00",
+  "scored_at": "2026-11-27T11:50:06+00:00",
   "gold_csv": "data/curated/gold_all_units.csv",
   "meta": {
     "run_id": "exp3_blind_sonnet/fsl",
@@ -724,7 +724,19 @@
     "created_at": "2026-10-25T02:17:28+00:00",
     "n_processed": 50,
     "n_skipped": 0,
-    "skipped_ids": []
+    "skipped_ids": [],
+    "v3": {
+      "rerun": [
+        "1504-Signal",
+        "496-Signal",
+        "592-Signal",
+        "83-Signal"
+      ],
+      "kept": 46,
+      "paska_requoted_units": 82,
+      "paska_verdict_changed": 1
+    },
+    "v2_archive": "outputs/_archive/2026-11-27_v2/exp3_blind_sonnet/fsl"
   },
   "counts": {
     "gold": 77,
@@ -757,23 +769,23 @@
         "support_gold_missing": 35
       },
       "actor": {
-        "tp": 1,
+        "tp": 0,
         "fp": 0,
-        "fn": 0,
+        "fn": 1,
         "tn": 76,
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
         "support_gold_missing": 1
       },
       "modalVerb": {
-        "tp": 1,
+        "tp": 0,
         "fp": 0,
-        "fn": 0,
+        "fn": 1,
         "tn": 76,
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
         "support_gold_missing": 1
       },
       "action": {
@@ -788,14 +800,14 @@
       }
     },
     "micro": {
-      "precision": 0.9262295081967213,
-      "recall": 0.9658119658119658,
-      "f1": 0.9456066945606694
+      "precision": 0.925,
+      "recall": 0.9487179487179487,
+      "f1": 0.9367088607594937
     },
     "macro": {
-      "precision": 0.9593073593073592,
-      "recall": 0.8442857142857143,
-      "f1": 0.855316187080893
+      "precision": 0.5593073593073593,
+      "recall": 0.4442857142857143,
+      "f1": 0.455316187080893
     },
     "implied_analysis": {
       "overall": {
@@ -840,9 +852,9 @@
     "missing_analysis": {
       "overall": {
         "n_missing": 117,
-        "llm_flagged_missing": 113,
-        "llm_silently_filled": 4,
-        "flag_rate": 0.9658119658119658
+        "llm_flagged_missing": 111,
+        "llm_silently_filled": 6,
+        "flag_rate": 0.9487179487179487
       },
       "per_slot": {
         "scope": {
@@ -859,15 +871,15 @@
         },
         "actor": {
           "n_missing": 1,
-          "llm_flagged_missing": 1,
-          "llm_silently_filled": 0,
-          "flag_rate": 1.0
+          "llm_flagged_missing": 0,
+          "llm_silently_filled": 1,
+          "flag_rate": 0.0
         },
         "modalVerb": {
           "n_missing": 1,
-          "llm_flagged_missing": 1,
-          "llm_silently_filled": 0,
-          "flag_rate": 1.0
+          "llm_flagged_missing": 0,
+          "llm_silently_filled": 1,
+          "flag_rate": 0.0
         },
         "action": {
           "n_missing": 4,
@@ -896,27 +908,27 @@
       "llm_vs_human": {
         "seq_ratio": {
           "n": 231,
-          "mean": 0.6973874920489586,
-          "median": 0.7261146496815286,
+          "mean": 0.6937812186217134,
+          "median": 0.7176470588235294,
           "min": 0.06993006993006994,
           "max": 1.0,
-          "std": 0.18887535396757954
+          "std": 0.1855558990369297
         },
         "jaccard": {
           "n": 231,
-          "mean": 0.5536926566804221,
-          "median": 0.55,
+          "mean": 0.54665802464579,
+          "median": 0.5416666666666666,
           "min": 0.0,
           "max": 1.0,
-          "std": 0.2285414463861045
+          "std": 0.22786511897216039
         },
         "cosine": {
           "n": 231,
-          "mean": 0.8298812527494888,
-          "median": 0.8843596309803188,
+          "mean": 0.8265603466488769,
+          "median": 0.8817480350021017,
           "min": -0.05092433161680475,
           "max": 1.0,
-          "std": 0.18818973123621024
+          "std": 0.18570403106190667
         },
         "n_pairs": 231,
         "n_evaluated": 77,
@@ -953,19 +965,19 @@
     },
     "paska": {
       "n": 77,
-      "n_passed": 68,
-      "n_failed": 9,
+      "n_passed": 69,
+      "n_failed": 8,
       "n_error": 0,
       "n_scored": 77,
-      "pass_rate": 0.8831168831168831,
-      "pass_rate_llm_complete": 0.8947368421052632,
+      "pass_rate": 0.8961038961038961,
+      "pass_rate_llm_complete": 0.9078947368421053,
       "by_llm_verdict": {
         "llm_complete": {
           "n": 76,
-          "n_passed": 68,
-          "n_failed": 8,
+          "n_passed": 69,
+          "n_failed": 7,
           "n_scored": 76,
-          "pass_rate": 0.8947368421052632
+          "pass_rate": 0.9078947368421053
         },
         "llm_incomplete": {
           "n": 1,
@@ -975,13 +987,13 @@
           "pass_rate": 0.0
         }
       },
-      "n_with_smells": 9,
+      "n_with_smells": 8,
       "smell_frequency": {
         "Incorrect order requirement": 3,
         "Passive voice": 2,
-        "Non-atomic requirement": 2,
         "Not precise verb": 2,
-        "Not requirement": 1
+        "Incomplete system response": 1,
+        "Non-atomic requirement": 1
       }
     },
     "embedding": {
@@ -1223,7 +1235,7 @@
         "<MISSING_SCOPE>, <MISSING_CONDITION>, <MISSING_ACTOR> <MISSING_MODAL_VERB> <MISSING_ACTION>.",
         "<MISSING_SCOPE>, <MISSING_CONDITION>, <MISSING_ACTOR> <MISSING_MODAL_VERB> <MISSING_ACTION>."
       ],
-      "llm_rimay": "<MISSING_SCOPE>, <MISSING_CONDITION>, <MISSING_ACTOR> <MISSING_MODAL_VERB> <MISSING_ACTION>.",
+      "llm_rimay": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must <MISSING_ACTION>.",
       "gold_slots": {
         "scope": "missing",
         "condition": "missing",
@@ -1234,15 +1246,15 @@
       "llm_slots": {
         "scope": "missing",
         "condition": "missing",
-        "actor": "missing",
-        "modalVerb": "missing",
+        "actor": "filled",
+        "modalVerb": "filled",
         "action": "missing"
       },
       "slot_match": {
         "scope": true,
         "condition": true,
-        "actor": true,
-        "modalVerb": true,
+        "actor": false,
+        "modalVerb": false,
         "action": true
       },
       "gold_overall": true,
@@ -1250,19 +1262,19 @@
       "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.7156862745098039,
-        "seq_ratio_max": 1.0,
-        "jaccard_mean": 0.6666666666666666,
-        "jaccard_max": 1.0,
-        "cosine_mean": 0.6691764342004488,
-        "cosine_max": 1.0
+        "seq_ratio_mean": 0.43800322061191627,
+        "seq_ratio_max": 0.4444444444444444,
+        "jaccard_mean": 0.125,
+        "jaccard_max": 0.375,
+        "cosine_mean": 0.4134666644533387,
+        "cosine_max": 0.448099626531018
       },
       "paska_passed": false,
       "paska_smells": [
         {
           "segment_id": "83-Signal_u1_1",
-          "smell": "Not requirement",
-          "value": "The sentence does not contain a system response nor condition nor a scope phrase."
+          "smell": "Incomplete system response",
+          "value": "Verb is missing in the SR."
         }
       ]
     },
@@ -1401,7 +1413,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "6069-Signal_u1_1",
+          "segment_id": "6069-Signal__1_23",
           "smell": "Passive voice",
           "value": "Passive voice in the condition."
         }
@@ -1632,7 +1644,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "6457-Signal_u1_1",
+          "segment_id": "6457-Signal__1_41",
           "smell": "Non-atomic requirement",
           "value": "The requirement has more than one action in the system response."
         }
@@ -1829,7 +1841,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "695-Signal_u1_1",
+          "segment_id": "695-Signal__1_49",
           "smell": "Incorrect order requirement",
           "value": "The condition clause of the requirement is after the system response."
         }
@@ -2381,7 +2393,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "7310-Signal_u1_1",
+          "segment_id": "7310-Signal__1_74",
           "smell": "Not precise verb",
           "value": "Not precise verb in the system response."
         }
@@ -3059,14 +3071,8 @@
         "cosine_mean": 0.9827130125786537,
         "cosine_max": 0.9846923046925268
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "1065-Signal_u1_1",
-          "smell": "Non-atomic requirement",
-          "value": "The requirement has more than one action in the system response."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "1065-Signal#2",
@@ -3293,7 +3299,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "328-Signal_u6_13",
+          "segment_id": "328-Signal__6_150",
           "smell": "Incorrect order requirement",
           "value": "The condition clause of the requirement is after the system response."
         }
@@ -4515,11 +4521,5 @@
       "paska_smells": []
     }
   ],
-  "verdict": {
-    "text": "## Summary\nFew-shot Sonnet converts at the human-human ceiling and almost never invents content. Its main weaknesses are over-splitting: it never merges, but it splits often, and it fills the action slot from the request title when the gold calls that slot missing. Several slot and similarity errors come from unit misalignment, not conversion quality.\n\n## Missing-slot detection\nTrack 1 is measurable, but most of it is uninformative. Scope accounts for 76 of the 117 missing slots, so the micro-F1 is inflated. Actor and modalVerb have one supporting case each, 83-Signal, so they carry no evidence.\n\nThe meaningful failures are in two slots:\n- **Action.** The model silently filled the action in 3 of 4 gold-missing cases: 496-Signal, 592-Signal and 1504-Signal. Each time it built the action from the request title while the description was empty or off-topic. This drives the requirement-level incompleteness recall of 0.25, but n=4 makes that number unstable. The gold itself is contested: one annotator filled the action on 1504-Signal.\n- **Condition.** The model over-flags rather than fabricates, with 8 false \"missing\" flags. Six of the eight sit on requirements with unit-count mismatches: 801, 175, 328#1, 328#2, 6424#1 and 5904#1. On 328#2, for example, the model's unit concerns opt-out while the gold unit concerns discarding dummy messages. Most of these errors are positional misalignment, not missed conditions.\n\n## Conversion quality\nAll three similarity measures sit at the human-human ceiling, with sequence ratio about 0.02 below it, which is within noise. The lowest per-unit scores, 328#2 at 0.37 and 328#1 at 0.47, are alignment artifacts.\n\nPaska flags 9 units with smells:\n- **Ordering and voice** (828, 695, 328#4, 6069) are style defects that the few-shot examples do not prevent.\n- **Not requirement** on 83-Signal is expected for an all-missing unit.\n- **Non-atomic** on 6457 and 1065#1 shows the model can over-split one requirement yet leave a compound unit inside it.\n\nOnly the 77 scored units are checked, so 22 extra units are unvalidated.\n\n## Units and atomicity\nNon-atomic detection has perfect recall and 0.68 precision. The bias is entirely toward splitting: all 11 count mismatches over-count, and none under-count. Seven atomic requirements were split, with 7345-Signal going from 1 to 4 units. Requirement 328-Signal returned 14 units against 5 expected, which accounts for 9 of the 22 surplus units. Its long, speculative source text invites splitting \"possible extensions\" that the annotators ignored.\n\n## Anomalies\n- Split atomic requirements, mostly 1 → 2: 107-Mastodon, 175-Signal, 316-Signal, 6077-Signal, 7345-Signal, 8-Mastodon, 801-Signal.\n- Over-count on non-atomic requirements: 1065-Signal, 5904-Signal, 6424-Signal, and 328-Signal as the extreme case.\n- Six reordered requirements: these likely contribute to the condition false positives, given positional scoring.\n\n## Next step\n- Replace positional unit matching with similarity-based alignment, then recompute condition flags and similarity for the 11 mismatched requirements.\n- Adjudicate whether a title alone constitutes an action (496, 592, 1504), and state that rule in both the gold guidelines and the prompt.\n- Add a few-shot example of an atomic requirement with a compound-looking description, and one that excludes \"possible extensions.\" Then compare split rates against the zsl and cot runs.",
-    "model": "claude-opus-5-5",
-    "scope": "run",
-    "generated_at": "2026-10-25T20:15:00+00:00",
-    "results_digest": "ece4b170d616"
-  }
+  "verdict": null
 }

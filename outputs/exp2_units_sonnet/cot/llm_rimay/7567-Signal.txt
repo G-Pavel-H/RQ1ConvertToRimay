@@ -1,2 +1,2 @@
-<MISSING_SCOPE> While Signal is the default SMS manager, Signal <MISSING_MODAL_VERB> use the "Android notification profile" for "regular SMS/MMS".
-<MISSING_SCOPE> While Signal is the default SMS manager, Signal <MISSING_MODAL_VERB> use the "Signal notification settings" for "secure messages and calls".
+When Signal is the default SMS manager, the App must use the Android notification settings for regular SMS and MMS messages.
+When Signal is the default SMS manager, the App must use the Signal notification settings only for secure Signal messages and calls.

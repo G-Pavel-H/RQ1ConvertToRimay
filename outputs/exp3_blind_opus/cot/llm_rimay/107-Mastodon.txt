@@ -1,1 +1,1 @@
-<MISSING_SCOPE>, <MISSING_CONDITION>, <MISSING_ACTOR> <MISSING_MODAL_VERB> display the "image description" of an "image in a post" to the "user".
+For each image in a post, <MISSING_CONDITION>, the App must display an indicator showing whether an "image description" is available to the user.

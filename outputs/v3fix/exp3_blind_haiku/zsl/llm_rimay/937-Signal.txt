@@ -1,0 +1,1 @@
+For the conversation view, the App must <MISSING_ACTION> to ensure messages appear in consistent order across all chat participants.

@@ -1,0 +1,1 @@
+Signal shall include the "EXTRA_SUBJECT" portion of the share Intent in the shared message.

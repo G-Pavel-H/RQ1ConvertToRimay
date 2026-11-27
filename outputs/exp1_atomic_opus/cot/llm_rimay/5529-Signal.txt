@@ -1,1 +1,1 @@
-If the User.Passphrase is not available, then Signal-Android <MISSING_MODAL_VERB> disable the "Screen security" setting by default.
+For each user, if the "passphrase" setting is not enabled, then the App must disable "Screen security" by default.

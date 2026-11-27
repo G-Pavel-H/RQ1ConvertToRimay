@@ -1,1 +1,1 @@
-<MISSING_SCOPE>, Where the "mobile device has dual SIM", then TextSecure <MISSING_MODAL_VERB> display the "SIM through which the message was sent" to the user.
+For each sent message, where the mobile device has "dual SIM", then the App must display the "SIM through which the message was sent".

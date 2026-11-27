@@ -1,1 +1,1 @@
-For <MISSING_SCOPE>, if <MISSING_CONDITION>, then <MISSING_ACTOR> <MISSING_MODAL_VERB> improve the "identity key synchronization".
+For <MISSING_SCOPE>, if <MISSING_CONDITION>, then the App must <MISSING_ACTION>.

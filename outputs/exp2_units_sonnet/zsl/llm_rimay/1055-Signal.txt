@@ -1,2 +1,2 @@
-The <MISSING_ACTOR> shall automatically move the "message drafts" to the top of the "message-list".
-The <MISSING_ACTOR> shall mark the "message drafts" by using "another color or a text 'Draft'".
+The App must automatically move the message drafts to the top of the message-list.
+The App must mark the message drafts by using "another color or a text 'Draft'".

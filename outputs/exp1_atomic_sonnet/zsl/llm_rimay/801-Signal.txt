@@ -1,1 +1,1 @@
-<MISSING_ACTOR> <MISSING_MODAL_VERB> provide a "Mute for X minutes/hours" feature for any group or user.
+For each group or user, the App must allow the user to mute notifications for a specified duration.

@@ -1,0 +1,2 @@
+<MISSING_SCOPE>, when the user swipes away the "SMS notification" from the "Android notification drawer", then Signal must not display the "swiped away notification" again.
+<MISSING_SCOPE>, if Signal receives another "message" from the same "contact/number", then Signal must display a new "notification" that contains the "new message".

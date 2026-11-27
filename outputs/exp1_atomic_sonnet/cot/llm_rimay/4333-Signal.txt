@@ -1,1 +1,1 @@
-The <MISSING_ACTOR> <MISSING_MODAL_VERB> allow direct sharing to contacts through the "ChooserTargetService" of Android 6.0.
+The App must allow the user to share content directly to contacts through the "Android 6.0 ChooserTargetService".

@@ -1,0 +1,1 @@
+While <MISSING_CONDITION>, the "Calling screen" must display the "full resolution contact photo".

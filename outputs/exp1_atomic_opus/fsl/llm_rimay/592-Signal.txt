@@ -1,1 +1,1 @@
-<MISSING_SCOPE>, <MISSING_CONDITION>, the app must provide "emoji" support.
+<MISSING_SCOPE>, <MISSING_CONDITION>, the App must support "emoji".

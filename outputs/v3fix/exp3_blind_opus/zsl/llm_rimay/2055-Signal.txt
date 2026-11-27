@@ -1,0 +1,2 @@
+When the user selects the "info button" of an outgoing message, then the App must display the "received time" of the outgoing message in the "message details" based on the "delivery receipt".
+When the user selects the "info button" of an outgoing message, then the App must display the label "Sent" instead of the label "Sent/Received" in the "message details".

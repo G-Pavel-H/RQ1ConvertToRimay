@@ -1,0 +1,1 @@
+When the User sends a message on a dual SIM mobile, then the System shall display the "SIM used to send the message" to the User.

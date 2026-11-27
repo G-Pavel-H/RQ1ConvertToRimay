@@ -232,7 +232,7 @@
       "count_mismatch": "returned a different number of units than the gold"
     }
   },
-  "scored_at": "2026-10-25T20:00:46+00:00",
+  "scored_at": "2026-11-27T11:49:57+00:00",
   "gold_csv": "data/curated/gold_units.csv",
   "meta": {
     "run_id": "exp2_units_haiku/cot",
@@ -247,7 +247,14 @@
     "created_at": "2026-10-24T23:31:38+01:00",
     "n_processed": 15,
     "n_skipped": 0,
-    "skipped_ids": []
+    "skipped_ids": [],
+    "v3": {
+      "rerun": [],
+      "kept": 15,
+      "paska_requoted_units": 23,
+      "paska_verdict_changed": 1
+    },
+    "v2_archive": "outputs/_archive/2026-11-27_v2/exp2_units_haiku/cot"
   },
   "counts": {
     "gold": 42,
@@ -476,19 +483,19 @@
     },
     "paska": {
       "n": 42,
-      "n_passed": 25,
-      "n_failed": 17,
+      "n_passed": 26,
+      "n_failed": 16,
       "n_error": 0,
       "n_scored": 42,
-      "pass_rate": 0.5952380952380952,
-      "pass_rate_llm_complete": 0.5952380952380952,
+      "pass_rate": 0.6190476190476191,
+      "pass_rate_llm_complete": 0.6190476190476191,
       "by_llm_verdict": {
         "llm_complete": {
           "n": 42,
-          "n_passed": 25,
-          "n_failed": 17,
+          "n_passed": 26,
+          "n_failed": 16,
           "n_scored": 42,
-          "pass_rate": 0.5952380952380952
+          "pass_rate": 0.6190476190476191
         },
         "llm_incomplete": {
           "n": 0,
@@ -498,9 +505,9 @@
           "pass_rate": null
         }
       },
-      "n_with_smells": 17,
+      "n_with_smells": 16,
       "smell_frequency": {
-        "Non-atomic requirement": 8,
+        "Non-atomic requirement": 7,
         "Passive voice": 4,
         "Not precise verb": 4,
         "Incomplete condition": 1
@@ -737,7 +744,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "6390-Signal_u1_1",
+          "segment_id": "6390-Signal__1_9",
           "smell": "Passive voice",
           "value": "Passive voice in the condition."
         }
@@ -965,14 +972,8 @@
         "cosine_mean": 0.84128816650265,
         "cosine_max": 0.8452400137021041
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "1065-Signal_u1_1",
-          "smell": "Non-atomic requirement",
-          "value": "The requirement has more than one action in the system response."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "1065-Signal#2",
@@ -1109,7 +1110,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "328-Signal_u2_5",
+          "segment_id": "328-Signal__2_36",
           "smell": "Passive voice",
           "value": "Passive voice in the condition."
         }
@@ -1961,7 +1962,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "7567-Signal_u1_1",
+          "segment_id": "7567-Signal__1_44",
           "smell": "Passive voice",
           "value": "Passive voice in the condition."
         }
@@ -2012,7 +2013,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "7567-Signal_u2_5",
+          "segment_id": "7567-Signal__2_49",
           "smell": "Passive voice",
           "value": "Passive voice in the condition."
         }
@@ -2063,7 +2064,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "802-Signal_u2_3",
+          "segment_id": "802-Signal__2_56",
           "smell": "Non-atomic requirement",
           "value": "The requirement has more than one action in the system response."
         }
@@ -2114,7 +2115,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "802-Signal_u1_1",
+          "segment_id": "802-Signal__1_54",
           "smell": "Non-atomic requirement",
           "value": "The requirement has more than one action in the system response."
         }
@@ -2165,7 +2166,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "802-Signal_u3_5",
+          "segment_id": "802-Signal__3_58",
           "smell": "Non-atomic requirement",
           "value": "The requirement has more than one action in the system response."
         }
@@ -2216,7 +2217,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "802-Signal_u6_11",
+          "segment_id": "802-Signal__6_64",
           "smell": "Non-atomic requirement",
           "value": "The requirement has more than one action in the system response."
         }
@@ -2267,7 +2268,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "802-Signal_u4_7",
+          "segment_id": "802-Signal__4_60",
           "smell": "Non-atomic requirement",
           "value": "The requirement has more than one action in the system response."
         }
@@ -2318,7 +2319,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "802-Signal_u5_9",
+          "segment_id": "802-Signal__5_62",
           "smell": "Non-atomic requirement",
           "value": "The requirement has more than one action in the system response."
         }
@@ -2505,11 +2506,5 @@
       "paska_smells": []
     }
   ],
-  "verdict": {
-    "text": "## Summary\nHaiku/cot returned exactly the requested number of units for all 15 requirements, but it never flagged a missing slot: 0 of 56 gold-missing scope and condition slots were marked missing. Similarity reaches roughly 60–80% of the human-human ceiling, and part of that gap is formatting rather than meaning. The more substantive weakness is unit partitioning: matching counts hide different splits, most clearly in 802-Signal.\n\n## Missing-slot detection\nTrack 1 is measurable for scope (support 42) and condition (support 14). It is not measurable for actor, modalVerb and action, which have zero support. On scope and condition, the flag rate is 0.\n\nThe worst examples suggest \"silently filled\" mostly means the model omitted the slot without a placeholder, not that it invented content. For example, 802-Signal#6 and 222-Signal#1 have no condition, yet they are scored as \"filled\". The scorer appears to treat the absence of `<MISSING_*>` as \"filled\".\n\nReal fabrication does occur. 328-Signal#3 invents the condition \"If the sender defines a quota\", which the source never states.\n\nActor and modalVerb are implied in every unit, and the model filled all 84 of them. This is expected behaviour.\n\n## Conversion quality\nEach llm_vs_human score sits well below its human-human counterpart:\n- seq_ratio: 0.59 vs 0.79\n- Jaccard: 0.37 vs 0.61\n- cosine: 0.73 vs 0.89\n\nThe ceiling is inflated by a shared template. All three annotators write \"`<MISSING_SCOPE>, <MISSING_CONDITION>, the App must…`\", while the model writes \"The System shall…\". Token-level metrics therefore overstate the semantic gap. Cosine, at about 82% of the ceiling, is the fairest of the three.\n\nThe lowest-scoring units cluster in 328-Signal (#2–#5, 0.28–0.42). That source is long, with many candidate units, so alignment with gold is ambiguous.\n\nPaska passes 60% of units, and the smells are concentrated:\n- **Non-atomic:** 6 of 8 come from 802-Signal; the others are 1065-Signal#1 and 6111-Signal#3.\n- **Not-precise verb:** every 6424-Signal unit is flagged.\n- **Passive conditions:** 6390-Signal#1, 328-Signal#2, 7567-Signal#1 and #2.\n\n## Units and atomicity\nCount compliance is perfect and non-atomic detection is 15/15. Both are trivial, because the prompt supplies the unit count.\n\nThe informative failure is the split axis. For 802-Signal, gold splits by direction and channel (import from file, export via channels). The model splits by channel and fuses \"receive and export\" into each unit. The result is unit-level misalignment (802-Signal#4: the model says QR, gold says file) and six non-atomic smells. Four requirements were reordered, so per-unit similarity also depends on how the matcher pairs units.\n\n## Anomalies\nNone.\n\n## Next step\n- Make the slot parser distinguish \"absent\" from \"filled\". Then re-score Track 1 and report true fabrications (such as 328-Signal#3) separately from unflagged omissions.\n- Recompute similarity after stripping `<MISSING_*>` placeholders and normalising must/shall and App/System, so the ceiling comparison reflects content.\n- Add a split-axis check for 802-Signal and 328-Signal across zsl, fsl and cot to see whether the misalignment depends on the prompting strategy.",
-    "model": "claude-opus-5-5",
-    "scope": "run",
-    "generated_at": "2026-10-25T20:07:11+00:00",
-    "results_digest": "34f90e3efb69"
-  }
+  "verdict": null
 }

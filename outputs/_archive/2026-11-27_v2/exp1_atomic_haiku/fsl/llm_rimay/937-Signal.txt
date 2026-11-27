@@ -1,0 +1,1 @@
+For each conversation, when messages are received via SMS or Google Cloud Messaging, then the app must sort messages in the conversation view by "sent" timestamp.

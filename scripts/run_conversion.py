@@ -79,6 +79,8 @@ def parse_args(argv=None) -> argparse.Namespace:
         help="Prompting strategy.",
     )
     p.add_argument("--n-samples", type=int, default=None, help="Limit #requirements.")
+    p.add_argument("--only", default="",
+                   help="Comma-separated reqIds: convert only these (targeted re-runs).")
     p.add_argument("--model", default=config.DEFAULT_MODEL)
     p.add_argument("--temperature", type=float, default=config.DEFAULT_TEMPERATURE)
     p.add_argument("--max-tokens", type=int, default=config.DEFAULT_MAX_TOKENS)
@@ -134,6 +136,12 @@ def main(argv=None) -> int:
     n_units = _units_per_requirement(Path(args.gold)) if args.units else {}
 
     items = [(r.req_id, r.nl_text) for r in gold.values()]
+    if args.only:
+        wanted = {s.strip() for s in args.only.split(",") if s.strip()}
+        unknown = wanted - {rid for rid, _ in items}
+        if unknown:
+            raise SystemExit(f"--only: not in the gold: {sorted(unknown)}")
+        items = [it for it in items if it[0] in wanted]
     if args.n_samples is not None:
         items = items[: args.n_samples]
 
@@ -195,6 +203,7 @@ def main(argv=None) -> int:
         "n_processed": processed,
         "n_skipped": skipped,
         "skipped_ids": skipped_ids,
+        "only": sorted({s.strip() for s in args.only.split(",") if s.strip()}) or None,
     }
     run_paths.meta_path.write_text(
         json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"

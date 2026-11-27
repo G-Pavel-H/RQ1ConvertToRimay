@@ -1,0 +1,1 @@
+When the System receives a "direct sharing request to contacts" via the "ChooserTargetService", the System shall provide a "sharing target" to the user.

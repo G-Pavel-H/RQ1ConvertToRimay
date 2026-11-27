@@ -1,0 +1,1 @@
+For websites, when a website maintainer adds a custom URL scheme signal://, the Signal application shall support the signal:// custom URL scheme to enable sharing to Signal Private Messenger.

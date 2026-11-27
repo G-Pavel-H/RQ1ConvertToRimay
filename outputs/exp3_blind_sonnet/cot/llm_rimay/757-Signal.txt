@@ -1,1 +1,1 @@
-The system <MISSING_MODAL_VERB> allow the user to change the "notification settings for group chats" independently from the "notification settings for personal chats".
+For group chats, the App must allow the user to change the notification settings independently from the notification settings of personal chats.

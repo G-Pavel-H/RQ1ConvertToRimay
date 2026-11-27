@@ -1,0 +1,2 @@
+For all the messages, the User must be able to edit a message from the Android Context Menu.
+For all the messages, the User must be able to insert a new message next to it.

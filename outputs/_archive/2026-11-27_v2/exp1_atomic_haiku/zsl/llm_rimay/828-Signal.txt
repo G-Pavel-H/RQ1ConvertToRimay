@@ -1,0 +1,1 @@
+For TextSecure groups, the Administrator must remove a participant from the group.

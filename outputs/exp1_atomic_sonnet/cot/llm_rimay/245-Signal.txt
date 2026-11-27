@@ -1,1 +1,1 @@
-<MISSING_SCOPE> <MISSING_CONDITION> TextSecure <MISSING_MODAL_VERB> display the "SIM used to send the message" to the user.
+The App must display the "SIM" used to send each "message".

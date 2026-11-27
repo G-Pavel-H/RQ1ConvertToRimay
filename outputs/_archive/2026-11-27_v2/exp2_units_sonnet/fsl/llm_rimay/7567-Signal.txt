@@ -1,0 +1,2 @@
+<MISSING_SCOPE>, if the user has enabled "SMS support" and Signal is the default SMS app, then the App must use the "Android notification profile" for regular "SMS/MMS" messages.
+<MISSING_SCOPE>, if the user has enabled "SMS support" and Signal is the default SMS app, then the App must use the "Signal notification settings" for secure messages and calls.

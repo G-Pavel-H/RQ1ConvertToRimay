@@ -1,1 +1,1 @@
-<MISSING_ACTOR> <MISSING_MODAL_VERB> set a "notification color" for "individual contacts or groups".
+The App must allow the user to set a "notification color" for each individual contact or group.

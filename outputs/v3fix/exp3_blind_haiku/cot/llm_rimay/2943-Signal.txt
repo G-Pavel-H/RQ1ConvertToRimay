@@ -1,0 +1,1 @@
+The System must provide access to the "old text-based smileys" as an alternative to emoji.

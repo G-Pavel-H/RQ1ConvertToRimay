@@ -1,3 +1,3 @@
-When the System receives a message from a <MISSING_ACTOR> specified phone number, then the System shall delete the message upon receipt.
-When the System receives a message from a <MISSING_ACTOR> specified phone number, then the System shall not send a notification.
-<MISSING_SCOPE> the System shall accept a user-specified phone number for blocking.
+When the App receives a message from a user-specified phone number, then the App must delete the message upon receipt.
+When the App receives a message from a user-specified phone number, then the App must not send a notification.
+For the App blocking feature, the App must allow a user to specify a phone number via something like an email filter rule.

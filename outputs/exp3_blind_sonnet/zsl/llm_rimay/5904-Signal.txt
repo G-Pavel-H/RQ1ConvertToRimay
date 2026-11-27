@@ -1,2 +1,4 @@
-<MISSING_ACTOR> <MISSING_MODAL_VERB> include the "archived flag" in the ".xml backup".
-<MISSING_ACTOR> <MISSING_MODAL_VERB> include the "blocked flag" in the ".xml backup".
+The App must include the "archived flag" of each message in the ".xml backup".
+The App must include the "blocked flag" of each message in the ".xml backup".
+When the App imports messages from an ".xml backup", then the App must place each previously archived message in the "archive folder".
+When the App imports messages from an ".xml backup", then the App must restore the "blocked flag" of each previously blocked message.

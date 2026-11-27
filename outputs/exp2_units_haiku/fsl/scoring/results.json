@@ -285,7 +285,7 @@
       "count_mismatch": "returned a different number of units than the gold"
     }
   },
-  "scored_at": "2026-10-25T20:00:47+00:00",
+  "scored_at": "2026-11-27T11:49:57+00:00",
   "gold_csv": "data/curated/gold_units.csv",
   "meta": {
     "run_id": "exp2_units_haiku/fsl",
@@ -300,7 +300,14 @@
     "created_at": "2026-10-24T23:29:34+01:00",
     "n_processed": 15,
     "n_skipped": 0,
-    "skipped_ids": []
+    "skipped_ids": [],
+    "v3": {
+      "rerun": [],
+      "kept": 15,
+      "paska_requoted_units": 39,
+      "paska_verdict_changed": 2
+    },
+    "v2_archive": "outputs/_archive/2026-11-27_v2/exp2_units_haiku/fsl"
   },
   "counts": {
     "gold": 42,
@@ -529,19 +536,19 @@
     },
     "paska": {
       "n": 42,
-      "n_passed": 33,
-      "n_failed": 9,
+      "n_passed": 35,
+      "n_failed": 7,
       "n_error": 0,
       "n_scored": 42,
-      "pass_rate": 0.7857142857142857,
-      "pass_rate_llm_complete": 0.7857142857142857,
+      "pass_rate": 0.8333333333333334,
+      "pass_rate_llm_complete": 0.8333333333333334,
       "by_llm_verdict": {
         "llm_complete": {
           "n": 42,
-          "n_passed": 33,
-          "n_failed": 9,
+          "n_passed": 35,
+          "n_failed": 7,
           "n_scored": 42,
-          "pass_rate": 0.7857142857142857
+          "pass_rate": 0.8333333333333334
         },
         "llm_incomplete": {
           "n": 0,
@@ -551,11 +558,10 @@
           "pass_rate": null
         }
       },
-      "n_with_smells": 9,
+      "n_with_smells": 7,
       "smell_frequency": {
         "Passive voice": 5,
-        "Non-atomic requirement": 2,
-        "Coordination ambiguity": 1,
+        "Non-atomic requirement": 1,
         "Incorrect order requirement": 1,
         "Not precise verb": 1
       }
@@ -791,7 +797,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "6390-Signal_u1_2",
+          "segment_id": "6390-Signal__1_12",
           "smell": "Passive voice",
           "value": "Passive voice in the condition."
         }
@@ -1019,14 +1025,8 @@
         "cosine_mean": 0.9824960669985227,
         "cosine_max": 0.9843175558600533
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "1065-Signal_u1_1",
-          "smell": "Non-atomic requirement",
-          "value": "The requirement has more than one action in the system response."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "1065-Signal#2",
@@ -1118,7 +1118,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "328-Signal_u3_7",
+          "segment_id": "328-Signal__3_43",
           "smell": "Passive voice",
           "value": "Passive voice in the condition."
         }
@@ -1301,14 +1301,8 @@
         "cosine_mean": 0.8362294723095142,
         "cosine_max": 0.9127899757831326
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "328-Signal_u4_11",
-          "smell": "Coordination ambiguity",
-          "value": "Requirement contains multiple conditions separated by conjunction OR."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "6111-Signal#1",
@@ -1355,7 +1349,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "6111-Signal_u1_1",
+          "segment_id": "6111-Signal__1_55",
           "smell": "Non-atomic requirement",
           "value": "The requirement has more than one action in the system response."
         }
@@ -1451,12 +1445,12 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "6111-Signal_u3_9",
+          "segment_id": "6111-Signal__3_63",
           "smell": "Incorrect order requirement",
           "value": "The condition clause of the requirement is after the system response."
         },
         {
-          "segment_id": "6111-Signal_u3_11",
+          "segment_id": "6111-Signal__3_65",
           "smell": "Not precise verb",
           "value": "Not precise verb in the condition."
         }
@@ -2002,7 +1996,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "7567-Signal_u1_3",
+          "segment_id": "7567-Signal__1_99",
           "smell": "Passive voice",
           "value": "Passive voice in the condition."
         }
@@ -2053,7 +2047,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "7567-Signal_u2_8",
+          "segment_id": "7567-Signal__2_105",
           "smell": "Passive voice",
           "value": "Passive voice in the condition."
         }
@@ -2419,7 +2413,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "5751-Signal_u2_5",
+          "segment_id": "5751-Signal__2_125",
           "smell": "Passive voice",
           "value": "Passive voice in the condition."
         }
@@ -2516,11 +2510,5 @@
       "paska_smells": []
     }
   ],
-  "verdict": {
-    "text": "## Summary\nHaiku-fsl returned exactly the requested number of units for all 15 non-atomic requirements and produced conversions close to the human ceiling on embedding similarity. The main weakness is silent filling of missing slots: 13 of 56 gold-missing slots were filled. Most of these are scope fabrications grouped in a few requirements. A secondary weakness is weak format discipline, with commentary in two-thirds of responses.\n\n## Missing-slot detection\nOnly scope (42) and condition (14) have gold-missing support. Actor, modalVerb and action have zero support, so their 0.0 scores are not measurable and say nothing about the model. The same applies to the overall-verdict F1: all 42 gold units are complete, so it is undefined.\n\nAll 9 scope fabrications fall in four requirements, 6424, 7567, 5751 and 5904, and every unit of each is affected. The model decides on \"For all the users\" once per requirement, not per unit. The other 11 requirements are flagged correctly.\n\nCondition errors split both ways:\n- **Filled when missing:** 1055#1, 1055#2, 222#1 and 328#3. In 222#1 the output simply omits the `<MISSING_CONDITION>` token. That is a placeholder omission scored as filling, not an invented condition, so check the slot parser.\n- **Over-flagged:** 1692#2 and 328#4. In 328#4 the model's unit covers opt-in, while the gold unit covers roaming. This is a unit-alignment mismatch, not a detection error.\n\n## Conversion quality\nCosine is 0.86 against a human-human ceiling of 0.89, which is near ceiling. Sequence ratio is 0.70 against 0.79, a gap that is lexical more than semantic.\n\nThe low tail is driven by unit selection on long sources:\n- **328 and 6424:** the model picked different sub-requirements than the annotators. In 6424 it also kept the literal phone-number examples instead of the general calling-code rule.\n- **6390#1:** sequence ratio of 0.39.\n\nPaska passes 79% of units, and the smells cluster in the condition clause:\n- **Passive voice:** five instances, all in conditions (6390#1, 328#1, 7567#1, 7567#2, 5751#2).\n- **OR-coordination:** 328#5.\n- **Order and imprecise verb:** 6111#3.\n\nTwo units remain internally non-atomic despite correct unit counts (1065#1, 6111#1). The model meets the count by leaving two actions in one unit.\n\n## Units and atomicity\nCount compliance is 15/15. Non-atomic detection of 1.0 is trivial here, because the prompt states both non-atomicity and the unit count. Four requirements were returned in a different order from gold. If units are scored positionally, that order mismatch could deflate similarity and slot match, as 328#3 and 328#4 suggest.\n\n## Anomalies\n- **Text outside the answer block** in 10 of 15 requirements: 1692, 226, 328, 4821, 5751, 6111, 6362, 6390, 6424 and 802. The commentary runs from 388 to 1,721 characters, with 802 the largest. All 42 units were still extracted, so headline metrics are not distorted. The few-shot examples evidently do not suppress commentary in Haiku.\n\n## Next step\n- Check whether the four \"reordered\" requirements are matched to gold by content or by position. Re-score 328 and 6424 under content matching before trusting their slot and similarity numbers.\n- Treat an absent placeholder (e.g. 222#1) as \"missing\" or as a distinct format error, not as \"filled\".\n- Compare the scope behaviour of 6424, 7567, 5751 and 5904 across zsl and cot. If \"For all the users\" persists, add a few-shot example where the source has no scope.",
-    "model": "claude-opus-5-5",
-    "scope": "run",
-    "generated_at": "2026-10-25T20:07:37+00:00",
-    "results_digest": "ea729e269cda"
-  }
+  "verdict": null
 }

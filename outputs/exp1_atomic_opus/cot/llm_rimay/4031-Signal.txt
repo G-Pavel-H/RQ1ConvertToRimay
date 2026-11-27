@@ -1,1 +1,1 @@
-<MISSING_SCOPE> <MISSING_CONDITION> <MISSING_ACTOR> <MISSING_MODAL_VERB> provide an "option to cancel running media downloads".
+While a "media download" is running, the App must provide an "option to cancel the running media download".

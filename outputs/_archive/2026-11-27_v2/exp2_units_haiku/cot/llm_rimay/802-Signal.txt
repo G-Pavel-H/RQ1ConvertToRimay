@@ -1,0 +1,6 @@
+The System shall receive and import a "private key" from a file.
+The System shall send and export the "private key" to a file.
+The System shall send and export "public keys" to a file.
+The System shall receive and export "public keys" via Bluetooth.
+The System shall receive and export "public keys" via NFC.
+The System shall receive and export "public keys" via QR code.

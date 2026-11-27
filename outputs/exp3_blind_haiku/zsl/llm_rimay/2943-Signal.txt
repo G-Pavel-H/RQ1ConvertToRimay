@@ -1,1 +1,1 @@
-<MISSING_SCOPE> <MISSING_CONDITION> the? <MISSING_ACTOR> shall <MISSING_MODAL_VERB> restore the "old text-only smileys".
+The App must restore the old text-based smileys.

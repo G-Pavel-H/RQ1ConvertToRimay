@@ -1,1 +1,1 @@
-<MISSING_SCOPE>, <MISSING_CONDITION>, TextSecure <MISSING_MODAL_VERB> add a "short signature" below the "SMS message".
+For each outgoing "SMS message", <MISSING_CONDITION>, then the App must append the user-defined "short signature" below the "message text".

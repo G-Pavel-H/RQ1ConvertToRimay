@@ -1,0 +1,2 @@
+If the "Signal message" has been sent to the server and has not been delivered to the recipient after "a timeout of N minutes", then Signal must display a "lack of delivery notification" on the "sender's phone".
+When the sender selects "resend via insecure SMS" in the "lack of delivery notification", then Signal must resend the "undelivered message" to the recipient through "insecure SMS".

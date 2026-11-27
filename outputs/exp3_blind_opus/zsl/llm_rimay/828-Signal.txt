@@ -1,1 +1,1 @@
-For each "TextSecure group", when <MISSING_ACTOR> requests to "remove a participant", then TextSecure <MISSING_MODAL_VERB> remove the "participant" from the "TextSecure group".
+For each TextSecure group, the App must remove a "participant" from the group after the participant was added.

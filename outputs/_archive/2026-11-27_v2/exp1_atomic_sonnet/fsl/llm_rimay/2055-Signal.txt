@@ -1,0 +1,1 @@
+<MISSING_SCOPE>, when a user selects the info button of an outgoing message, then the app must display the "received time" of the message by using the delivery receipt.

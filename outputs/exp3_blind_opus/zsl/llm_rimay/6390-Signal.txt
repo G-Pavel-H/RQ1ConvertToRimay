@@ -1,1 +1,1 @@
-If the "Signal message" is sent to the server and is not delivered to the recipient after "a timeout", then Signal <MISSING_MODAL_VERB> send a "lack of delivery notification asking whether to resend via insecure SMS" to the sender's phone.
+If a "Signal message" has been sent to the server and the "Signal message" has not been delivered to the recipient after "a timeout of N minutes", then the App must display a "lack of delivery" notification to the sender stating "Your secure message to YYY could not be delivered after N minutes. Would you like to resend via insecure SMS?".

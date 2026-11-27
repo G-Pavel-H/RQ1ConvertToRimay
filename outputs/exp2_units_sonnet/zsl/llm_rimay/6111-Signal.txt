@@ -1,3 +1,3 @@
-When the user opens the "Image gallery", then <MISSING_ACTOR> shall allow the user to "select multiple images and media and delete them".
-When the user opens an "image or media", then <MISSING_ACTOR> shall allow the user to "delete the opened image or media in the opened view".
-When the user requests to delete the "selected images", then <MISSING_ACTOR> shall display a "dialog to confirm the deletion".
+When the user opens the "Image gallery", the App must allow the user to select multiple "images/media" and delete the "selected images/media".
+When the user opens an "image/media", the App must allow the user to delete the "opened image/media" in the "opened view".
+When the user requests to delete the "selected images/media", the App must display a "confirmation dialog" to the user.

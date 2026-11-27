@@ -1,0 +1,1 @@
+When another app sends a share Intent containing an "EXTRA_SUBJECT" to Signal, then Signal shall use the "EXTRA_SUBJECT" of the share Intent in addition to the "EXTRA_TEXT" when sharing the content.

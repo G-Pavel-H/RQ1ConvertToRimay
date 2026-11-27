@@ -1,0 +1,1 @@
+<MISSING_SCOPE>, If the user does not use a passphrase, then the app must not enable "Screen security" by default.

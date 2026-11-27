@@ -11,5 +11,18 @@
   "created_at": "2026-10-25T02:04:31+00:00",
   "n_processed": 15,
   "n_skipped": 0,
-  "skipped_ids": []
+  "skipped_ids": [],
+  "v3": {
+    "rerun": [
+      "1055-Signal",
+      "4821-Signal",
+      "5904-Signal",
+      "6111-Signal",
+      "802-Signal"
+    ],
+    "kept": 10,
+    "paska_requoted_units": 16,
+    "paska_verdict_changed": 2
+  },
+  "v2_archive": "outputs/_archive/2026-11-27_v2/exp2_units_sonnet/zsl"
 }

@@ -1,0 +1,2 @@
+When the user swipes away a "received SMS notification" from the "Android notification drawer", then Signal must not display the "swiped away notification" again.
+If Signal receives another "message" from the "same contact/number", then Signal must display a "new notification" with the "new message".

@@ -1,0 +1,1 @@
+For each group or user, the System must mute the "notifications" for a "user-specified duration in minutes or hours".

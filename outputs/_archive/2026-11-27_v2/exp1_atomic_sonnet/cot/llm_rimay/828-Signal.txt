@@ -1,0 +1,1 @@
+For each TextSecure group, the System shall allow the user to remove a participant from the group after the participant was added.

@@ -1,0 +1,1 @@
+For the calling screen on Signal 3.0.3, when a call is in progress, then the Signal application must display the "full resolution contact photo" on the calling screen.

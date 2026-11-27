@@ -1,1 +1,1 @@
-When a Signal message has been sent to the server but not delivered to the recipient after some timeout, then the system shall send a "lack of delivery notification" to the sender.
+For each Signal message, when the message has been sent to the server but not delivered to the recipient after <MISSING_CONDITION>, then the Signal app must send a "lack of delivery" notification to the sender with the message "Your secure message to [recipient name] could not be delivered after [timeout] minutes. Would you like to resend via insecure SMS?".

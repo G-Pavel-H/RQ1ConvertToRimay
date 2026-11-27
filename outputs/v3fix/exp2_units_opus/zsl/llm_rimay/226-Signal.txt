@@ -1,0 +1,2 @@
+The TextSecure App must allow the user to edit any "message" from the "Android Context Menu".
+The TextSecure App must allow the user to insert a "new message" next to an existing "message" in the conversation.

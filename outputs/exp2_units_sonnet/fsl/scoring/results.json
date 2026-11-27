@@ -232,7 +232,7 @@
       "count_mismatch": "returned a different number of units than the gold"
     }
   },
-  "scored_at": "2026-10-25T20:00:52+00:00",
+  "scored_at": "2026-11-27T11:49:59+00:00",
   "gold_csv": "data/curated/gold_units.csv",
   "meta": {
     "run_id": "exp2_units_sonnet/fsl",
@@ -247,7 +247,14 @@
     "created_at": "2026-10-25T02:05:50+00:00",
     "n_processed": 15,
     "n_skipped": 0,
-    "skipped_ids": []
+    "skipped_ids": [],
+    "v3": {
+      "rerun": [],
+      "kept": 15,
+      "paska_requoted_units": 37,
+      "paska_verdict_changed": 1
+    },
+    "v2_archive": "outputs/_archive/2026-11-27_v2/exp2_units_sonnet/fsl"
   },
   "counts": {
     "gold": 42,
@@ -476,19 +483,19 @@
     },
     "paska": {
       "n": 42,
-      "n_passed": 40,
-      "n_failed": 2,
+      "n_passed": 41,
+      "n_failed": 1,
       "n_error": 0,
       "n_scored": 42,
-      "pass_rate": 0.9523809523809523,
-      "pass_rate_llm_complete": 0.9523809523809523,
+      "pass_rate": 0.9761904761904762,
+      "pass_rate_llm_complete": 0.9761904761904762,
       "by_llm_verdict": {
         "llm_complete": {
           "n": 42,
-          "n_passed": 40,
-          "n_failed": 2,
+          "n_passed": 41,
+          "n_failed": 1,
           "n_scored": 42,
-          "pass_rate": 0.9523809523809523
+          "pass_rate": 0.9761904761904762
         },
         "llm_incomplete": {
           "n": 0,
@@ -498,9 +505,8 @@
           "pass_rate": null
         }
       },
-      "n_with_smells": 2,
+      "n_with_smells": 1,
       "smell_frequency": {
-        "Non-atomic requirement": 1,
         "Incorrect order requirement": 1,
         "Incomplete condition": 1
       }
@@ -958,14 +964,8 @@
         "cosine_mean": 0.9804669916090211,
         "cosine_max": 0.9822825093501251
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "1065-Signal_u1_1",
-          "smell": "Non-atomic requirement",
-          "value": "The requirement has more than one action in the system response."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "1065-Signal#2",
@@ -2419,11 +2419,5 @@
       "paska_smells": []
     }
   ],
-  "verdict": {
-    "text": "## Summary\nSonnet under few-shot reaches about 90% of the human-human similarity ceiling, matches every unit count, and passes Paska on 40 of 42 units. The main weakness is the condition slot. The model invents trigger clauses where the source states none (4 units) and drops conditions the gold contains (4 units). Two of those drops come from choosing different units than the annotators did.\n\n## Missing-slot detection\nOnly scope (42 gold-missing) and condition (14) have support. Actor, modalVerb and action have zero gold-missing units, so their 0.0 scores are artifacts. The macro F1 of 0.34 is meaningless for the same reason. Use per-slot or micro scores instead.\n\nScope is handled almost perfectly. The only fills are both units of 5904-Signal, which suggests one source-level misreading rather than a general tendency.\n\nCondition errors split evenly in both directions:\n- **Invented conditions:** 1055-Signal#1 and #2, 226-Signal#1, 328-Signal#3. These recast the action's object or means as a trigger, as in \"if a message is a draft\" and \"when the user opens the Android Context Menu\". 328#3's \"if the sender has enabled\" is arguably grounded in the source's opt-in sentence. This is restructuring more than fabrication of new requirements content, but it still adds preconditions the source did not state.\n- **Dropped conditions:** 1692-Signal#2, 1065-Signal#2, 6424-Signal#2 and #3. For 1692#2, one of the three annotators also omitted the condition, so the gold label is borderline.\n\nWith 14 condition cases, these 8 errors are too few to separate a systematic bias from noise.\n\n## Conversion quality\nThe model sits about 0.05–0.08 below the human-human ceiling on all three similarity measures. The model's spread is wider than the humans' (seq_ratio std 0.17 vs 0.13), so the gap comes from a low tail rather than uniform drift.\n\nThe tail is concentrated in two places:\n- **6424-Signal#1–#3** (seq ≈ 0.37–0.44). The model converted the worked search examples into units, while all three annotators converted the calling-code prepending rule. This is a disagreement over how to partition the requirement, not a wording difference. It also explains the condition drops on #2 and #3.\n- **226#1, 6390#1, 6362#1** (≈ 0.44–0.48) make up the rest of the tail.\n\nPaska found few smells, and both affected units are informative:\n- **1065-Signal#1:** two actions packed into one unit. Under a fixed unit budget, the model merged content instead of splitting it.\n- **328-Signal#4:** condition placed after the system response, and the condition itself is incomplete.\n\n## Units and atomicity\nCount compliance is perfect: 15 of 15 requirements returned the expected number of units. Non-atomic detection is trivially 1.0 because the prompt states the requirement is non-atomic, so it carries no signal here. Three requirements returned their units reordered; confirm that scoring aligns units by content rather than position. The 6424 case shows that a correct count does not guarantee the same partition as the annotators, and Paska's 1065#1 finding shows hidden merging within that count.\n\n## Anomalies\n- None.\n\n## Next step\n- Inspect the alignment for 6424-Signal and the 3 reordered requirements; if units are matched by position, re-score with content-based alignment.\n- Tighten the condition definition in the prompt with a contrastive example showing that restating the object as a condition does not make it one.\n- Compare this run against the zsl and cot runs on the condition slot before attributing the errors to few-shot prompting.",
-    "model": "claude-opus-5-5",
-    "scope": "run",
-    "generated_at": "2026-10-25T20:09:34+00:00",
-    "results_digest": "382350a239b4"
-  }
+  "verdict": null
 }

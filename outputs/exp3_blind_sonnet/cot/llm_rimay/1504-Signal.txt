@@ -1,1 +1,1 @@
-For "individual contacts or groups", <MISSING_CONDITION> <MISSING_ACTOR> <MISSING_MODAL_VERB> <MISSING_ACTION> the "notification color".
+The App must <MISSING_ACTION>.

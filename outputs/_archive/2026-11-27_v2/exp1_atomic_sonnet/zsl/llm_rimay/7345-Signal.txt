@@ -1,0 +1,1 @@
+For each "media item", if the "media item" has already been saved to the device, then the Signal-Android application must display a "view icon" or a "share icon" in place of the "save button".

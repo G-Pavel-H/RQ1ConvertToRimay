@@ -1,0 +1,1 @@
+When Signal receives a share Intent with the EXTRA_SUBJECT, then Signal shall include the "EXTRA_SUBJECT" field in addition to the "EXTRA_TEXT" field when processing the shared content.

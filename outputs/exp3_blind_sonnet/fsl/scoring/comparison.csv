@@ -4,7 +4,7 @@ fsl,4333-Signal#1,missing,missing,1,missing,missing,1,implied,filled,1,implied,f
 fsl,455-Signal#1,missing,missing,1,missing,missing,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.7171,0.8421,0.4484,1
 fsl,5529-Signal#1,present,missing,0,present,filled,1,present,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.6789,0.7500,0.4493,1
 fsl,107-Mastodon#1,missing,missing,1,missing,missing,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.6603,0.7040,0.5915,1
-fsl,83-Signal#1,missing,missing,1,missing,missing,1,missing,missing,1,missing,missing,1,missing,missing,1,1,1,1,3,0.7157,1.0000,0.6667,0
+fsl,83-Signal#1,missing,missing,1,missing,missing,1,missing,filled,0,missing,filled,0,missing,missing,1,1,1,1,3,0.4380,0.4444,0.1250,0
 fsl,5555-Signal#1,missing,missing,1,present,missing,0,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.6986,1.0000,0.6310,1
 fsl,801-Signal#1,missing,missing,1,present,missing,0,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.4985,0.6092,0.4950,1
 fsl,6069-Signal#1,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.6099,0.6543,0.4136,0
@@ -43,7 +43,7 @@ fsl,6390-Signal#2,missing,missing,1,present,filled,1,implied,filled,1,implied,fi
 fsl,222-Signal#1,missing,missing,1,missing,missing,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.8805,0.9853,0.8222,1
 fsl,222-Signal#2,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.8456,0.9406,0.7827,1
 fsl,222-Signal#3,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.8730,0.9533,0.8028,1
-fsl,1065-Signal#1,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.8615,0.8807,0.7053,0
+fsl,1065-Signal#1,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.8615,0.8807,0.7053,1
 fsl,1065-Signal#2,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.7692,0.8244,0.6908,1
 fsl,328-Signal#1,missing,missing,1,present,missing,0,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.4657,0.5020,0.2464,1
 fsl,328-Signal#2,missing,missing,1,present,missing,0,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.3750,0.4179,0.0682,1

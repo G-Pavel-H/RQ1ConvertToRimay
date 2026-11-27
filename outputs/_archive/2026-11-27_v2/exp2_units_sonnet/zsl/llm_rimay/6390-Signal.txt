@@ -1,0 +1,2 @@
+When a Signal message has been sent but not delivered to the recipient after a timeout, the Signal application shall send a "lack of delivery notification" to the sender's phone.
+When a Signal message has been sent but not delivered to the recipient after a timeout, the Signal application shall ask the sender whether to "resend the message via insecure SMS".

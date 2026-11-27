@@ -1,0 +1,1 @@
+For Android calendar events, TextSecure shall receive the "calendar event" from the Android Calendar app. <NON_ATOMIC>

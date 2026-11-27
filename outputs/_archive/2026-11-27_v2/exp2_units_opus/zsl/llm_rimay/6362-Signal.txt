@@ -1,0 +1,4 @@
+Signal must display a "pie chart that indicates how many of the contacts of the user are on Signal" in a "screen".
+Signal must display a "pie chart that indicates how many of the messages the user sends are encrypted" in a "screen".
+When the user taps an "element of the pie chart", then Signal must display a "list of people in that category".
+If most, but not all, of the contacts of the user are using Signal, then Signal must display a "gamification message" such as "Almost there!".

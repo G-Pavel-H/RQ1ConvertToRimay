@@ -1,0 +1,1 @@
+When a user selects TextSecure to share a "calendar event" from the Android Calendar app, then TextSecure must attach the "calendar event" to the message.

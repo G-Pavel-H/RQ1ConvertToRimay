@@ -1,1 +1,1 @@
-For the "Huawei EMUI launcher", when Signal receives a "new message", then Signal <MISSING_MODAL_VERB> display the "unread notifications badge" on the "app icon on the home screen".
+For the "Huawei EMUI launcher", when the App receives a "new message", then the App must show the "unread notification badge" on the "app icon on the home screen".

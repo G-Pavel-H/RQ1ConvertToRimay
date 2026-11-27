@@ -1,0 +1,1 @@
+<MISSING_SCOPE>, <MISSING_CONDITION>, the app must auto-split oversized text messages into multiple messages instead of truncating them.

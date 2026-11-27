@@ -1,1 +1,1 @@
-For <MISSING_SCOPE>, when the user shares a "calendar event" from the "Android Calendar app" through TextSecure, then TextSecure <MISSING_MODAL_VERB> attach the "calendar event" to the "outgoing message".
+<MISSING_SCOPE>, when the user selects TextSecure to share a "calendar event" from the "Android Calendar app", then the App must attach the "calendar event" to the "outgoing message".

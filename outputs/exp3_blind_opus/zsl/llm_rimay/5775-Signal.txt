@@ -1,1 +1,1 @@
-For the "disappearing messages", Signal <MISSING_MODAL_VERB> provide "further disappearing message periods up to at least one year" in addition to the "30s to 1 week periods".
+The App must provide "additional disappearing message timer periods of up to at least one year" in the "disappearing messages settings".

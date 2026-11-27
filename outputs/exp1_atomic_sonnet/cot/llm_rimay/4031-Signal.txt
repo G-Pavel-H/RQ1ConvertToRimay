@@ -1,1 +1,1 @@
-<MISSING_ACTOR> <MISSING_MODAL_VERB> provide an option to cancel the "running media downloads".
+The App must allow the user to cancel a running "media download".

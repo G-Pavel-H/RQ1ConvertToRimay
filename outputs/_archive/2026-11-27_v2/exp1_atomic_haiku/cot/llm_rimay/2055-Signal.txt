@@ -1,0 +1,1 @@
+For outgoing messages, when a user long presses on a message and selects the info button, the System shall display the "received time" from the "delivery receipt".

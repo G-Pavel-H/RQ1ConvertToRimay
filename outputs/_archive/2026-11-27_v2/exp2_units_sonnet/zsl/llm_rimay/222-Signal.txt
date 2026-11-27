@@ -1,0 +1,3 @@
+The System shall block messages from a user-specified phone number.
+When the System receives a message from a blocked phone number, then the System shall delete the message upon receipt.
+When the System receives a message from a blocked phone number, then the System shall not send a notification.

@@ -1,0 +1,1 @@
+<MISSING_SCOPE>, when the user sends a text that exceeds the maximum message length, then the app must split the "oversized text" into multiple messages.

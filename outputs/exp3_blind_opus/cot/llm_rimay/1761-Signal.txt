@@ -1,1 +1,1 @@
-For all the "incoming SMS from a certain contact", <MISSING_CONDITION>, <MISSING_ACTOR> <MISSING_MODAL_VERB> automatically forward the "incoming SMS" to "another contact".
+When the App receives an "SMS" from the "user-selected source contact", then the App must forward the "SMS" automatically to the "user-selected target contact".

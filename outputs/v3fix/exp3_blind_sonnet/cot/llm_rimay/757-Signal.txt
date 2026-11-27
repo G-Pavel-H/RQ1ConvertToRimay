@@ -1,0 +1,1 @@
+For group chats, the App must allow the user to change the notification settings independently from the notification settings of personal chats.

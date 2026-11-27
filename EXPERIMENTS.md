@@ -41,3 +41,9 @@ Models: `claude-haiku-4-5-20251001`, `claude-sonnet-5-5`, `claude-opus-5-5`; sub
 - **Verdict:** fixed sections (Summary, Missing-slot detection, Conversion quality, Units and atomicity, Anomalies, Next step), terse style, ≤ 400 words; task-aware context (the old note wrongly said non-atomic requirements were excluded); gets anomalies and cross-strategy count disagreements.
 - **Dashboard:** anomalies column in scoreboards, Anomalies card per experiment and run, unit-count matrix (requirements off the gold or disputed between runs).
 - v1 outputs moved to `outputs/_archive/2026-10-24_v1/`.
+
+## v3 — targeted re-runs of setup anomalies (2026-11-26/27)
+- Fixes: refusal detection and retry (`src/llm_converter.py`); implied defined in the system prompt and templates; few-shot example 3 replaced by a missing-action example (the guide's worked example 2); curly quotes for Paska (`src/paska_runner.py`).
+- Re-ran only the requirements hit by a setup anomaly (349 of 2,700 calls; `scripts/run_conversion.py --only`, `bin/rerun_v3.sh`). `scripts/merge_v3.py` builds `outputs/v3/<run>` (v2 plus re-runs plus Paska re-check); `scripts/compare_v3.py` compares them.
+- Results: `reports/v3_rerun/RESULTS.md`. False alarms are almost gone; right-reason hits are unchanged (21 → 22); #592 and #496 are missed because models read the title.
+- **Promoted 2026-11-27** (`scripts/merge_v3.py --no-score`, then `scripts/promote_v3.py`): v3 is now the current set in `outputs/<batch>/<strategy>`. Every run was re-scored in full, and the Results and Anomalies apps were rebuilt; re-run cells carry a "re-run (v3)" tag in the Anomalies app. v2 is archived in `outputs/_archive/2026-11-27_v2/` (README there). The v2 Opus verdicts (`verdict.md`) were not regenerated for v3.

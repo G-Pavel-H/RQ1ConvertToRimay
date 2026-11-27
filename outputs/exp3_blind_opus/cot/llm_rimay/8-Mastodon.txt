@@ -1,2 +1,2 @@
-For <MISSING_SCOPE>, if <MISSING_CONDITION>, then <MISSING_ACTOR> <MISSING_MODAL_VERB> provide access to the "local timeline".
-For <MISSING_SCOPE>, if <MISSING_CONDITION>, then <MISSING_ACTOR> <MISSING_MODAL_VERB> provide access to the "federated timeline".
+For <MISSING_SCOPE>, if <MISSING_CONDITION>, then the App must provide access to the "local timeline".
+For <MISSING_SCOPE>, if <MISSING_CONDITION>, then the App must provide access to the "federated timeline".

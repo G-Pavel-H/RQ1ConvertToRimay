@@ -1,0 +1,1 @@
+The TextSecure application shall attach the selected calendar event to the message when a user shares the calendar event from the Android Calendar application via TextSecure.

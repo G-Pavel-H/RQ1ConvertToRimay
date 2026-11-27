@@ -1,1 +1,1 @@
-The <MISSING_ACTOR> shall allow the user to change the "notification settings" for "group chats" independently from "personal chats".
+For group chats, the App must allow the user to change the "notification settings" independently from the "personal chats".

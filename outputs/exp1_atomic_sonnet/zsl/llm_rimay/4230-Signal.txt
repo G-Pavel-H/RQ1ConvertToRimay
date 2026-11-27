@@ -1,1 +1,1 @@
-<MISSING_ACTOR> <MISSING_MODAL_VERB> split the "oversized texts" into multiple "messages".
+If the text of a message exceeds the maximum message length, then the App must split the "oversized text" over multiple messages.

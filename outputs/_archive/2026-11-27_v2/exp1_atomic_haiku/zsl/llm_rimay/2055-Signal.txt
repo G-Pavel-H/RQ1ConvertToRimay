@@ -1,0 +1,1 @@
+For outgoing messages, when delivery receipts are received, the System shall display the received time for outgoing messages by taking the sent time from the receipt.

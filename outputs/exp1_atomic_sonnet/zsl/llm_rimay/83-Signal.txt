@@ -1,1 +1,1 @@
-<MISSING_ACTOR> <MISSING_MODAL_VERB> <MISSING_ACTION> "Better identity key synchronization".
+The App must <MISSING_ACTION>.

@@ -1,0 +1,1 @@
+The System shall display the posts from the timeline to the user.

@@ -1,0 +1,1 @@
+For each TextSecure group, after "a participant is added to the group", then the TextSecure App must allow the user to remove the "participant" from the "group".

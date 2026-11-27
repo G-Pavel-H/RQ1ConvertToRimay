@@ -1,1 +1,1 @@
-For all the non-passphrase users, <MISSING_ACTOR> <MISSING_MODAL_VERB> disable the "Screen security" feature by default.
+The App must disable the "Screen security" feature by default.

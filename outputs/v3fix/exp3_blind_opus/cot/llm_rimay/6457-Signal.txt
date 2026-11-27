@@ -1,0 +1,1 @@
+For the conversation window, if <MISSING_CONDITION>, then the App must provide only one "control to open and close the attachment window".

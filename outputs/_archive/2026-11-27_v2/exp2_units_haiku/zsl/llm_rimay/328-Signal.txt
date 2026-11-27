@@ -1,0 +1,5 @@
+The TextSecure system shall send a "dummy random message" to a "random recipient" where <MISSING_CONDITION> the recipient is a contact that knowingly uses TextSecure.
+The TextSecure system shall mask meaningful communication by leveling legitimate messages against dummy messages to prevent traffic analysis of traffic retention data.
+For a sender, when the sender enables the dummy messaging feature and defines desired quantity parameters, then the TextSecure system shall store the "opt-in configuration" including "max dummy messages per month", "dummy to legitimate message ratio", and "max total messages".
+When the TextSecure system detects roaming is enabled or battery level is below a threshold, then the TextSecure system shall not send a "dummy message".
+When a recipient opts out from receiving dummy messages, the TextSecure system shall exclude the recipient from "dummy message recipients list".

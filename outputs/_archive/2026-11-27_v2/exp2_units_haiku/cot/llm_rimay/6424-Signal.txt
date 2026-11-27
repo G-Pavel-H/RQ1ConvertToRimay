@@ -1,0 +1,3 @@
+When the user searches for a US phone number, then the system shall support search entry in full international format, national format, or short format.
+When the user searches for a non-US phone number, then the system shall support search entry in full international format or national format.
+When the user performs a phone number search, then the system shall prepend both the user's calling code and the calling code corresponding to the default device region to resolve the phone number.

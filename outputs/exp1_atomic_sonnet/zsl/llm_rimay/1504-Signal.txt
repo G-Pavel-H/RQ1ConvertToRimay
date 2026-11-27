@@ -1,1 +1,1 @@
-For individual contacts or groups, <MISSING_ACTOR> <MISSING_MODAL_VERB> <MISSING_ACTION>.
+For each individual contact or group, the App must <MISSING_ACTION>.

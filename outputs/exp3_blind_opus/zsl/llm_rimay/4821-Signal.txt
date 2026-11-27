@@ -1,2 +1,2 @@
-When the user long-presses a "received message", then Signal <MISSING_MODAL_VERB> display the "acknowledge message" option.
-When the user selects the "acknowledge message" option for a "received message", then Signal <MISSING_MODAL_VERB> replace the "received" indicator with an "acknowledgement" indicator for the "message" to the conversation partner.
+When the user long-presses a "received message", then the App must display an "acknowledge message" option for the "received message".
+When the user selects the "acknowledge message" option for a "received message", then the App must replace the "received" indicator of the message with an "acknowledgement" indicator for the conversation partner.

@@ -1,0 +1,1 @@
+When the App receives an "SMS" from the "user-selected source contact", then the App must forward the "SMS" automatically to the "user-selected target contact".

@@ -1,1 +1,1 @@
-TextSecure <MISSING_MODAL_VERB> allow the user to add a "short signature" below the "SMS message".
+<MISSING_SCOPE> <MISSING_CONDITION> the App must allow the user to add a "short signature" below the "SMS message".

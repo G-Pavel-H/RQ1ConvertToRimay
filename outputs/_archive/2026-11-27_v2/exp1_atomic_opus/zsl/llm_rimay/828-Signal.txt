@@ -1,0 +1,1 @@
+For each "TextSecure group", <MISSING_CONDITION>, then <MISSING_ACTOR> must remove the "participants" from the "TextSecure group".

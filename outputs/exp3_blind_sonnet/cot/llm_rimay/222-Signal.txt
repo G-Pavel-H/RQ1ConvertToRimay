@@ -1,2 +1,2 @@
-When a "message" from a "user-specified blocked phone number" is received, then <MISSING_ACTOR> <MISSING_MODAL_VERB> delete the "message".
-When a "message" from a "user-specified blocked phone number" is received, then <MISSING_ACTOR> <MISSING_MODAL_VERB> not give a "notification".
+When the App receives a "message" from a "phone number specified by the user for blocking", then the App must delete the "message".
+When the App receives a "message" from a "phone number specified by the user for blocking", then the App must not send a "notification" to the user.

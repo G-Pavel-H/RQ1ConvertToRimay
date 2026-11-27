@@ -1,1 +1,1 @@
-For the conservation overview, when the system displays the last message, the system shall indicate whether the last message is from <MISSING_ACTOR> or from the conversation partner.
+When the App displays the conservation overview, the App must indicate whether the last message is from the user or from the conversation partner.

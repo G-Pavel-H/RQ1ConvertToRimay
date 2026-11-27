@@ -1,14 +1,16 @@
-# Experiment status — 2026-10-25 (v2)
+# Experiment status — 2026-11-27 (v3)
 
 Mac apps (Dock): `bin/make_apps.sh` → `~/Applications/Rimay {Curation,Results,Anomalies,Pragyan}.app`; `--stop` stops the servers. Details and changes: `EXPERIMENTS.md`. Results: `bin/dashboard.sh` (opens `outputs/dashboard.html`). Prompts sent: dashboard sidebar → each experiment → **Prompts** (read from MLflow). Exp 3 unit anomalies: `bin/anomalies.sh` (opens `outputs/anomalies.html`; built from saved replies). Embeddings need Ollama running (`ollama serve`); without it cosine is blank and units are matched by seq_ratio.
 
 | # | Data | Prompt says | State |
 |---|---|---|---|
-| 1 | 35 atomic | — | v2 done, 9/9 |
-| 2 | 15 non-atomic → 42 units | non-atomic + unit count | v2 done, 9/9 |
-| 3 | all 50 (35 + 15) → 77 units | atomicity defined; neither which nor how many | v2 done, 9/9 |
+| 1 | 35 atomic | — | v3 current, 9/9 |
+| 2 | 15 non-atomic → 42 units | non-atomic + unit count | v3 current, 9/9 |
+| 3 | all 50 (35 + 15) → 77 units | atomicity defined; neither which nor how many | v3 current, 9/9 |
 
 v2 = answer block `<rimay>…</rimay>`, Rimay-line filter, atomicity definition, anomaly tracking, sectioned verdicts. Converted 2026-10-24/25; re-scored with cosine 2026-10-25 20:00. v1 archived in `outputs/_archive/2026-10-24_v1/`.
+
+**v3 (current, 2026-11-27)** = v2 with the setup anomalies fixed (refusal retry, implied defined, a missing-action few-shot example, curly quotes for Paska). Only the affected requirements were re-run (349 of 2,700 calls), then every run was re-scored in full. Results: `reports/v3_rerun/RESULTS.md`. **v2 is archived in `outputs/_archive/2026-11-27_v2/`**; the v2 headline below is kept for reference.
 
 ## v2 headline (agreement / slot accuracy / median cosine / Paska pass)
 

@@ -1,4 +1,4 @@
-When the user opens the "Image gallery", then <MISSING_ACTOR> <MISSING_MODAL_VERB> allow the user to "multiselect images/media".
-When the user opens the "Image gallery", then <MISSING_ACTOR> <MISSING_MODAL_VERB> allow the user to delete the "selected images/media".
-When the user opens an "image/media", then <MISSING_ACTOR> <MISSING_MODAL_VERB> allow the user to delete the "image/media" in the opened view.
-When the user deletes the "selected images/media", then <MISSING_ACTOR> <MISSING_MODAL_VERB> display a "confirmation dialog" for the deletion.
+When the user opens the "Image gallery", then the App must allow the user to multiselect "images and media".
+When the user opens the "Image gallery", then the App must allow the user to delete the selected "images and media".
+When the user opens an "image or media", then the App must allow the user to delete the "image or media" in the opened view.
+Before the App deletes the selected "images and media", then the App must display a "confirmation dialog" to the user.

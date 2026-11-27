@@ -1,1 +1,1 @@
-TextSecure <MISSING_MODAL_VERB> display the "SIM used to send the message".
+The App must display the SIM used to send each message.

@@ -1,0 +1,1 @@
+If the media item has already been saved, then the System shall display a "view" or "share" icon, otherwise the System shall display the "save" button.

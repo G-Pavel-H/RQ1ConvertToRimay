@@ -1,0 +1,5 @@
+<MISSING_SCOPE>, if the sender has enabled the dummy messaging feature, then TextSecure must send dummy random messages to random recipients at random times.
+<MISSING_SCOPE>, when TextSecure receives a dummy message, then TextSecure must automatically discard the dummy message after decryption.
+<MISSING_SCOPE>, if the sender has enabled the dummy messaging feature, then TextSecure must let the sender define the desired "quantity of dummy messages".
+<MISSING_SCOPE>, if the device is roaming, then TextSecure must not send dummy messages unless the sender has enabled dummy messaging while roaming.
+<MISSING_SCOPE>, if the battery level is below a "threshold", then TextSecure must not send dummy messages.

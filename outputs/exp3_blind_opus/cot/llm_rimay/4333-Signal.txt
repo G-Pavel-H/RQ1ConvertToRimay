@@ -1,1 +1,1 @@
-For <MISSING_SCOPE>, if <MISSING_CONDITION>, then <MISSING_ACTOR> <MISSING_MODAL_VERB> allow the "direct sharing to contacts" through the "6.0 ChooserTargetService".
+For <MISSING_SCOPE>, if <MISSING_CONDITION>, then the App must allow the user to "share content directly to contacts" by using the "Android 6.0 ChooserTargetService".

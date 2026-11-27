@@ -1,0 +1,1 @@
+When the calling screen displays a contact photo on Signal 3.0.3, the System shall show the contact photo in full resolution.

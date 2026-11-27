@@ -1,1 +1,1 @@
-For <MISSING_SCOPE>, if <MISSING_CONDITION>, then <MISSING_ACTOR> <MISSING_MODAL_VERB> provide a "quick way to wipe the text message database" by using a "button combination and confirmation dialog".
+When the user presses the "button combination" and confirms the "confirmation dialogue", then the App must delete all the "text messages" from the "text message database".

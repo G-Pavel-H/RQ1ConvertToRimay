@@ -1,0 +1,1 @@
+<MISSING_SCOPE>, when the user views a saved media item, then the app must show a "view icon" or "share icon" instead of the "save button" if the item already exists in the file system.

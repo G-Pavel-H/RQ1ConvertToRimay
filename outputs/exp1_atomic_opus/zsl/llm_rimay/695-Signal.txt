@@ -1,1 +1,1 @@
-While the "SMS mode" is disabled, <MISSING_ACTOR> must not display the "letter count" in the "bottom left corner".
+While "SMS mode" is disabled, the App must not display the "letter count" at the "bottom left corner".

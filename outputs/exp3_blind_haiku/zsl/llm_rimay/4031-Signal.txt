@@ -1,1 +1,1 @@
-If the following condition is satisfied: media downloads are running, then the <MISSING_ACTOR> must cancel the media downloads.
+For large media downloads, the App must provide an option to cancel the running media download.

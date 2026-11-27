@@ -1,5 +1,5 @@
-If the sender has enabled the "dummy messaging feature", then TextSecure <MISSING_MODAL_VERB> send "dummy random messages" at "random times" to "random contacts that knowingly use TextSecure".
-When the recipient TextSecure decrypts a "dummy message", then the recipient TextSecure <MISSING_MODAL_VERB> discard the "dummy message" automatically.
-<MISSING_CONDITION>, TextSecure must allow the sender to define the "desired quantity of dummy messages".
-If the device is roaming and the sender has not enabled "dummy messaging during roaming", then TextSecure must not send "dummy messages".
-If the battery level is less than "30%", then TextSecure must not send "dummy messages".
+If the user enables "dummy messaging", then the App must send "dummy random messages" to "random contacts that use TextSecure" at "random times".
+When the App receives a "dummy message" from a contact, then the App must discard the "dummy message" after decryption.
+The App must allow the user to define the "desired quantity of dummy messages".
+While the device is roaming, the App must disable "dummy messaging" by default.
+If the battery level is less than the "battery level threshold", then the App must not send "dummy messages".

@@ -1,0 +1,1 @@
+When the user presses a button combination and confirms a dialogue, the System shall wipe the text message database.

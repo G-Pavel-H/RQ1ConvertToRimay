@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import csv
 import hashlib
+import re
 import shutil
 import subprocess
 import time
@@ -90,6 +91,16 @@ class PaskaResult:
         }
 
 
+_STRAIGHT_QUOTED_RE = re.compile(r'"([^"\n]*)"')
+
+
+def to_curly_quotes(text: str) -> str:
+    """``"x"`` -> ``“x”``. Paska's preprocessing merges a quoted span into one
+    token only for typographic quotes; with straight quotes a name such as
+    ``"archive and blocked"`` is parsed as coordinated actions (v3 fix)."""
+    return _STRAIGHT_QUOTED_RE.sub(r"“\1”", text)
+
+
 def _hash_csv_content(rows: Sequence[Tuple[str, str]]) -> str:
     h = hashlib.sha256()
     for req_id, text in rows:
@@ -142,7 +153,7 @@ def run_paska(
     codebase) attached as a span input so the MLflow Traces UI can
     distinguish the two invocations.
     """
-    items_list = list(items)
+    items_list = [(rid, to_curly_quotes(text)) for rid, text in items]
     if not items_list:
         return {}
 

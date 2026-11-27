@@ -1,2 +1,2 @@
-TextSecure <MISSING_MODAL_VERB> provide an "option to edit any message" in the "Android Context Menu".
-TextSecure <MISSING_MODAL_VERB> provide an "option to insert a new message next to an existing message".
+The TextSecure App must allow the user to edit any "message" from the "Android Context Menu".
+The TextSecure App must allow the user to insert a "new message" next to an existing "message" in the conversation.

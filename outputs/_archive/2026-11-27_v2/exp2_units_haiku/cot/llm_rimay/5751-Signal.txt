@@ -1,0 +1,2 @@
+When the user swipes away a notification, the Signal application shall not redisplay the notification.
+When a new message arrives from the same contact, the Signal application shall display a new notification for the received message.

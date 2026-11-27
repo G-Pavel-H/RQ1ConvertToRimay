@@ -1,0 +1,4 @@
+<MISSING_SCOPE>, when the user opens the "Image gallery", then the App must allow the user to delete the "multiselected images or media" from the "Image gallery".
+<MISSING_SCOPE>, when the user opens an "image or media", then the App must allow the user to delete the "opened image or media" in the "opened view".
+<MISSING_SCOPE>, before the App deletes the "selected images or media", then the App must display a "deletion confirmation dialog" to the user.
+<MISSING_SCOPE>, when the user deletes an "image or media" in the "Image gallery" or in the "opened view", then the App must keep the "corresponding message text" with a "hint to the deleted image or media" in the conversation.

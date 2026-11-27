@@ -1,5 +1,7 @@
 # Meeting pack — 2026-11-13
 
+> These numbers are **v2**. v2 outputs are archived in `outputs/_archive/2026-11-27_v2/`; the current results (v3, setup anomalies fixed) are in `reports/v3_rerun/RESULTS.md`.
+
 RQ1: can LLMs convert NL feature requests into Rimay and flag incompleteness, and does a cheap model do as well as an expensive one?
 Data: 50 Signal/Mastodon feature requests (35 atomic, 15 non-atomic → 77 units), 3 annotators, curated majority gold. 3 models (Haiku 4.5, Sonnet 5.5, Opus 5.5) × 3 strategies (zero-shot, few-shot, chain-of-thought) × 3 experiments = 27 runs.
 

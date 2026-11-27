@@ -1,0 +1,1 @@
+The System shall display whether an image description exists for each image.

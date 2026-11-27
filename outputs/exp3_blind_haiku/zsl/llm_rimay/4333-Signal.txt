@@ -1,1 +1,1 @@
-<MISSING_ACTOR> shall allow direct sharing to contacts via ChooserTargetService.
+For <MISSING_SCOPE>, the App must send a "direct sharing target" to contacts by using the ChooserTargetService.

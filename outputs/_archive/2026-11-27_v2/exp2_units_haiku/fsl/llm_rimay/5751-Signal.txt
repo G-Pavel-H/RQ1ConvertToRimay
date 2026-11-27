@@ -1,0 +1,2 @@
+When the user swipes away a "notification" from the "Android notification drawer", then the App must not display that "notification" again.
+When a new "message" is received from a "contact", then the App must display a new "notification" for that "message".

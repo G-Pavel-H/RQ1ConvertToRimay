@@ -4,7 +4,7 @@ fsl,4333-Signal#1,missing,missing,1,missing,missing,1,implied,filled,1,implied,f
 fsl,455-Signal#1,missing,missing,1,missing,missing,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.7052,0.8175,0.4222,1
 fsl,5529-Signal#1,present,missing,0,present,filled,1,present,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.7107,0.8457,0.4834,1
 fsl,107-Mastodon#1,missing,missing,1,missing,filled,0,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.4915,0.5176,0.4561,1
-fsl,83-Signal#1,missing,missing,1,missing,missing,1,missing,filled,0,missing,filled,0,missing,filled,0,1,0,0,3,0.3679,0.7037,0.1333,1
+fsl,83-Signal#1,missing,missing,1,missing,missing,1,missing,filled,0,missing,filled,0,missing,missing,1,1,1,1,3,0.4380,0.4444,0.1250,0
 fsl,5555-Signal#1,missing,missing,1,present,missing,0,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.6965,0.9844,0.6310,1
 fsl,801-Signal#1,missing,missing,1,present,missing,0,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.4764,0.5860,0.4921,1
 fsl,6069-Signal#1,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.6623,0.7594,0.4667,1
@@ -39,11 +39,11 @@ fsl,1055-Signal#2,missing,missing,1,missing,missing,1,implied,filled,1,implied,f
 fsl,1692-Signal#1,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.8479,0.9295,0.7827,1
 fsl,1692-Signal#2,missing,missing,1,present,missing,0,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.6541,0.7904,0.5833,1
 fsl,6390-Signal#1,missing,missing,1,present,missing,0,implied,missing,0,implied,missing,0,present,missing,0,0,1,0,3,0.0000,0.0000,0.0000,
-fsl,6390-Signal#2,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.5721,0.5756,0.4615,0
+fsl,6390-Signal#2,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.5878,0.5915,0.4737,0
 fsl,222-Signal#1,missing,missing,1,missing,missing,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.5860,0.6667,0.5481,1
 fsl,222-Signal#2,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.8701,0.9697,0.7827,1
 fsl,222-Signal#3,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.8875,0.9717,0.8028,1
-fsl,1065-Signal#1,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.8748,0.8958,0.7230,0
+fsl,1065-Signal#1,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.8748,0.8958,0.7230,1
 fsl,1065-Signal#2,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.8395,0.9120,0.7351,1
 fsl,328-Signal#1,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.6827,0.8464,0.6721,1
 fsl,328-Signal#2,missing,missing,1,present,missing,0,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.3286,0.3684,0.0760,1
@@ -68,10 +68,10 @@ fsl,7567-Signal#1,missing,missing,1,present,filled,1,implied,filled,1,implied,fi
 fsl,7567-Signal#2,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.5128,0.5695,0.3691,1
 fsl,802-Signal#1,missing,missing,1,missing,missing,1,implied,missing,0,implied,missing,0,present,missing,0,0,1,0,3,0.0000,0.0000,0.0000,
 fsl,802-Signal#2,missing,missing,1,missing,missing,1,implied,missing,0,implied,missing,0,present,missing,0,0,1,0,3,0.0000,0.0000,0.0000,
-fsl,802-Signal#3,missing,missing,1,missing,missing,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.6983,0.7194,0.5462,1
-fsl,802-Signal#4,missing,missing,1,missing,missing,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.7054,0.7273,0.5601,1
-fsl,802-Signal#5,missing,missing,1,missing,missing,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.7872,0.8070,0.5602,1
-fsl,802-Signal#6,missing,missing,1,missing,missing,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.7812,0.8070,0.5896,1
+fsl,802-Signal#3,missing,missing,1,missing,missing,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.7188,0.7407,0.5462,1
+fsl,802-Signal#4,missing,missing,1,missing,missing,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.7256,0.7482,0.5601,1
+fsl,802-Signal#5,missing,missing,1,missing,missing,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.8097,0.8834,0.5963,1
+fsl,802-Signal#6,missing,missing,1,missing,missing,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.8111,0.8834,0.6257,1
 fsl,5751-Signal#1,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.6846,0.8018,0.3972,1
 fsl,5751-Signal#2,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.6259,0.7327,0.5036,1
 fsl,5904-Signal#1,missing,missing,1,present,filled,1,implied,filled,1,implied,filled,1,present,filled,1,0,0,1,3,0.7480,0.7737,0.3862,1

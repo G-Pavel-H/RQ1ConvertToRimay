@@ -1,2 +1,2 @@
-<MISSING_ACTOR> <MISSING_MODAL_VERB> provide the ability to edit a message from the Android Context Menu.
-<MISSING_ACTOR> <MISSING_MODAL_VERB> provide the ability to insert a new message next to an existing message.
+The App must provide the option to edit any message from the Android Context Menu.
+The App must provide the ability to insert a new message adjacent to an existing message.

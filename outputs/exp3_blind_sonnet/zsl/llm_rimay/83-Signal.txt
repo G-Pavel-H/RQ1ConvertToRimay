@@ -1,1 +1,1 @@
-<MISSING_ACTOR> <MISSING_MODAL_VERB> <MISSING_ACTION> "identity key synchronization" better.
+The App must synchronize the "identity keys".

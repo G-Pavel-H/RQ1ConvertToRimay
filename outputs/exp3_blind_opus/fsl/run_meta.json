@@ -11,5 +11,19 @@
   "created_at": "2026-10-25T03:07:16+00:00",
   "n_processed": 50,
   "n_skipped": 0,
-  "skipped_ids": []
+  "skipped_ids": [],
+  "v3": {
+    "rerun": [
+      "1504-Signal",
+      "496-Signal",
+      "592-Signal",
+      "6390-Signal",
+      "802-Signal",
+      "83-Signal"
+    ],
+    "kept": 44,
+    "paska_requoted_units": 73,
+    "paska_verdict_changed": 1
+  },
+  "v2_archive": "outputs/_archive/2026-11-27_v2/exp3_blind_opus/fsl"
 }

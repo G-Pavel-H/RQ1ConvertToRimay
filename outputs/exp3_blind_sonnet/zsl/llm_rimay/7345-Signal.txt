@@ -1,3 +1,2 @@
-<MISSING_ACTOR> <MISSING_MODAL_VERB> detect that the "media item" has already been saved by using a "file system check".
-If the "media item" has already been saved, then <MISSING_ACTOR> <MISSING_MODAL_VERB> show a "view icon" or a "share icon" to visually indicate that the "media item" has been saved.
-If the "media item" has not been saved, then <MISSING_ACTOR> <MISSING_MODAL_VERB> show the "save button".
+For each media, if the media has already been saved, then the App must show a "view icon or share icon" to indicate that the media has already been saved.
+For each media, if the media has not already been saved, then the App must show the "save button".

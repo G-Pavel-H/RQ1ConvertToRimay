@@ -1,0 +1,2 @@
+<MISSING_SCOPE>, when the user starts the App for the first time, then the App must ask the user to specify the "desired behaviour" from "only use push", "use SMS fallback" and "use as default SMS/MMS-App" right before or after the user sets the "passphrase".
+<MISSING_SCOPE>, when the App asks the user to specify the "desired behaviour", then the App must display a "what does that mean?" button that opens a "pop-up that explains in simple words what every mode does".

@@ -1,0 +1,2 @@
+<MISSING_SCOPE> <MISSING_CONDITION> the System shall move the message drafts to the top of the message-list.
+<MISSING_SCOPE> <MISSING_CONDITION> the System shall mark the message drafts with another color or a text "Draft".

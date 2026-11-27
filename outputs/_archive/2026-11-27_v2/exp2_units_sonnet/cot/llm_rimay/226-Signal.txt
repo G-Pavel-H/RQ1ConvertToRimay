@@ -1,0 +1,2 @@
+The TextSecure app shall provide an option to edit any message from the "Android Context Menu".
+The TextSecure app shall provide the ability to insert a new message next to a message.

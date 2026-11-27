@@ -1,0 +1,1 @@
+For users without a passphrase, the System must disable the "Screen security" feature by default.

@@ -1,1 +1,1 @@
-For <MISSING_SCOPE>, while the "SMS mode" is disabled, when the user starts typing, then <MISSING_ACTOR> <MISSING_MODAL_VERB> not display the "letter count" in the "bottom left corner".
+For <MISSING_SCOPE>, if SMS_Mode is equal to "disabled" and when the user starts typing a message, then the App must not display the "letter count" in the "bottom left corner".

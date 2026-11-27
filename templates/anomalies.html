@@ -192,6 +192,7 @@ function runCard(id, r) {
   const f = c.format, bad = offCount(c) || c.anomalies.length;
   return `<div class="card" id="r-${r.key.replace("/", "-")}"><h3>${sw(r.model)} ${esc(runName(r.key))}
       <span class="tag ${c.returned === c.expected ? "ok" : c.returned > c.expected ? "warn" : "bad"}">${c.returned} of ${c.expected} units</span>
+      ${c.v3 === "rerun" ? `<span class="tag ok" title="Re-run on 2026-11-27 with the v3 setup fixes; the v2 reply is archived in outputs/_archive/2026-11-27_v2/">re-run (v3)</span>` : ""}
       ${c.anomalies.map(a => `<span class="tag ${COUNT_KINDS.has(a.kind) ? "warn" : "fmt"}" title="${esc(KINDS[a.kind] || "")}${a.detail ? " — " + esc(a.detail) : ""}">${esc(a.kind.replace(/_/g, " "))}</span>`).join("")}</h3>
     <div style="overflow-x:auto"><table><tr><th class="n">gold</th><th>Gold unit (annotator 1)</th><th class="n">model</th><th>Model line</th><th class="n">cosine</th></tr>${rows}${extras}</table></div>
     <details ${bad ? "open" : ""} style="margin-top:8px"><summary class="hint">Full reply · stop ${esc(c.stop || "—")} · ${c.outTok ?? "—"} output tokens · ${c.latency != null ? (c.latency / 1000).toFixed(1) + " s" : "—"}

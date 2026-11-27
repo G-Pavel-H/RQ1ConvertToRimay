@@ -8,7 +8,7 @@
     "exactCount": 15,
     "expectedUnits": 42,
     "returnedUnits": 42,
-    "reordered": 1,
+    "reordered": 2,
     "nonAtomicDetection": {
       "tp": 15,
       "fp": 0,
@@ -176,14 +176,14 @@
         "expected": 6,
         "returned": 6,
         "mapping": {
-          "1": 1,
-          "2": 2,
-          "3": 3,
-          "4": 4,
-          "5": 5,
-          "6": 6
+          "1": 2,
+          "2": 1,
+          "3": 4,
+          "4": 3,
+          "5": 6,
+          "6": 5
         },
-        "reordered": false,
+        "reordered": true,
         "missingGoldUnits": [],
         "extraLlmUnits": []
       },
@@ -232,7 +232,7 @@
       "count_mismatch": "returned a different number of units than the gold"
     }
   },
-  "scored_at": "2026-10-25T20:00:53+00:00",
+  "scored_at": "2026-11-27T11:49:58+00:00",
   "gold_csv": "data/curated/gold_units.csv",
   "meta": {
     "run_id": "exp2_units_sonnet/zsl",
@@ -247,7 +247,20 @@
     "created_at": "2026-10-25T02:04:31+00:00",
     "n_processed": 15,
     "n_skipped": 0,
-    "skipped_ids": []
+    "skipped_ids": [],
+    "v3": {
+      "rerun": [
+        "1055-Signal",
+        "4821-Signal",
+        "5904-Signal",
+        "6111-Signal",
+        "802-Signal"
+      ],
+      "kept": 10,
+      "paska_requoted_units": 16,
+      "paska_verdict_changed": 2
+    },
+    "v2_archive": "outputs/_archive/2026-11-27_v2/exp2_units_sonnet/zsl"
   },
   "counts": {
     "gold": 42,
@@ -281,9 +294,9 @@
       },
       "actor": {
         "tp": 0,
-        "fp": 13,
+        "fp": 0,
         "fn": 0,
-        "tn": 29,
+        "tn": 42,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -291,9 +304,9 @@
       },
       "modalVerb": {
         "tp": 0,
-        "fp": 10,
+        "fp": 0,
         "fn": 0,
-        "tn": 32,
+        "tn": 42,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -323,9 +336,9 @@
     "implied_analysis": {
       "overall": {
         "n_implied": 84,
-        "llm_filled": 61,
-        "llm_flagged_missing": 23,
-        "fill_rate": 0.7261904761904762
+        "llm_filled": 84,
+        "llm_flagged_missing": 0,
+        "fill_rate": 1.0
       },
       "per_slot": {
         "scope": {
@@ -342,15 +355,15 @@
         },
         "actor": {
           "n_implied": 42,
-          "llm_filled": 29,
-          "llm_flagged_missing": 13,
-          "fill_rate": 0.6904761904761905
+          "llm_filled": 42,
+          "llm_flagged_missing": 0,
+          "fill_rate": 1.0
         },
         "modalVerb": {
           "n_implied": 42,
-          "llm_filled": 32,
-          "llm_flagged_missing": 10,
-          "fill_rate": 0.7619047619047619
+          "llm_filled": 42,
+          "llm_flagged_missing": 0,
+          "fill_rate": 1.0
         },
         "action": {
           "n_implied": 0,
@@ -403,11 +416,11 @@
     "overall_verdict": {
       "confusion": {
         "both_incomplete": 0,
-        "llm_incomplete_gold_complete": 15,
+        "llm_incomplete_gold_complete": 0,
         "gold_incomplete_llm_complete": 0,
-        "both_complete": 27
+        "both_complete": 42
       },
-      "agreement_rate": 0.6428571428571429,
+      "agreement_rate": 1.0,
       "n": 42,
       "precision": 0.0,
       "recall": 0.0,
@@ -419,27 +432,27 @@
       "llm_vs_human": {
         "seq_ratio": {
           "n": 126,
-          "mean": 0.6241999461736519,
-          "median": 0.6456979358266912,
+          "mean": 0.6431504403854257,
+          "median": 0.6734253875968992,
           "min": 0.25787965616045844,
-          "max": 0.9017341040462428,
-          "std": 0.1413012425510137
+          "max": 0.9418604651162791,
+          "std": 0.15087456129276208
         },
         "jaccard": {
           "n": 126,
-          "mean": 0.44724281588045445,
-          "median": 0.4642857142857143,
+          "mean": 0.4787791443476517,
+          "median": 0.5,
           "min": 0.07692307692307693,
-          "max": 0.75,
-          "std": 0.15646137944334232
+          "max": 1.0,
+          "std": 0.1803424220422704
         },
         "cosine": {
           "n": 126,
-          "mean": 0.7626994372311868,
-          "median": 0.771771455830764,
+          "mean": 0.8017730355182705,
+          "median": 0.8273878642090771,
           "min": 0.3818135026315516,
-          "max": 0.972285562121429,
-          "std": 0.11133646974941702
+          "max": 0.9853643969792574,
+          "std": 0.13035410698201144
         },
         "n_pairs": 126,
         "n_evaluated": 42,
@@ -476,37 +489,32 @@
     },
     "paska": {
       "n": 42,
-      "n_passed": 27,
-      "n_failed": 15,
+      "n_passed": 38,
+      "n_failed": 4,
       "n_error": 0,
       "n_scored": 42,
-      "pass_rate": 0.6428571428571429,
-      "pass_rate_llm_complete": 0.8148148148148148,
+      "pass_rate": 0.9047619047619048,
+      "pass_rate_llm_complete": 0.9047619047619048,
       "by_llm_verdict": {
         "llm_complete": {
-          "n": 27,
-          "n_passed": 22,
-          "n_failed": 5,
-          "n_scored": 27,
-          "pass_rate": 0.8148148148148148
+          "n": 42,
+          "n_passed": 38,
+          "n_failed": 4,
+          "n_scored": 42,
+          "pass_rate": 0.9047619047619048
         },
         "llm_incomplete": {
-          "n": 15,
-          "n_passed": 5,
-          "n_failed": 10,
-          "n_scored": 15,
-          "pass_rate": 0.3333333333333333
+          "n": 0,
+          "n_passed": 0,
+          "n_failed": 0,
+          "n_scored": 0,
+          "pass_rate": null
         }
       },
-      "n_with_smells": 15,
+      "n_with_smells": 4,
       "smell_frequency": {
-        "Not requirement": 6,
-        "Incomplete requirement": 4,
         "Passive voice": 2,
-        "Non-atomic requirement": 2,
-        "Incomplete system response": 2,
-        "Incomplete condition": 2,
-        "Coordination ambiguity": 1
+        "Non-atomic requirement": 2
       }
     },
     "embedding": {
@@ -523,7 +531,7 @@
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must automatically move the message drafts to the top of the list.",
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must automatically move the \"message drafts\" to the top of the list."
       ],
-      "llm_rimay": "The <MISSING_ACTOR> shall automatically move the \"message drafts\" to the top of the \"message-list\".",
+      "llm_rimay": "The App must automatically move the message drafts to the top of the message-list.",
       "gold_slots": {
         "scope": "missing",
         "condition": "missing",
@@ -534,28 +542,28 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
+        "actor": "filled",
         "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": false,
-        "actor": false,
+        "actor": true,
         "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.8551191806323416,
-        "seq_ratio_max": 0.9017341040462428,
-        "jaccard_mean": 0.75,
-        "jaccard_max": 0.75,
-        "cosine_mean": 0.8663683055043779,
-        "cosine_max": 0.9177079620135311
+        "seq_ratio_mean": 0.9091555085741132,
+        "seq_ratio_max": 0.9418604651162791,
+        "jaccard_mean": 0.9444444444444445,
+        "jaccard_max": 1.0,
+        "cosine_mean": 0.9404825259885726,
+        "cosine_max": 0.9853643969792574
       },
       "paska_passed": true,
       "paska_smells": []
@@ -568,7 +576,7 @@
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must mark the \"message drafts\", with a different color or a \"Draft\" label.",
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must highlight \"message drafts\", for example with a distinct colour or a \"Draft\" tag."
       ],
-      "llm_rimay": "The <MISSING_ACTOR> shall mark the \"message drafts\" by using \"another color or a text 'Draft'\".",
+      "llm_rimay": "The App must mark the message drafts by using \"another color or a text 'Draft'\".",
       "gold_slots": {
         "scope": "missing",
         "condition": "missing",
@@ -579,28 +587,28 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
+        "actor": "filled",
         "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": false,
-        "actor": false,
+        "actor": true,
         "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.6428876678876679,
-        "seq_ratio_max": 0.6787878787878788,
-        "jaccard_mean": 0.366041366041366,
-        "jaccard_max": 0.4444444444444444,
-        "cosine_mean": 0.7829889419540197,
-        "cosine_max": 0.7919234592360781
+        "seq_ratio_mean": 0.6741114685657514,
+        "seq_ratio_max": 0.7349397590361446,
+        "jaccard_mean": 0.4897292250233427,
+        "jaccard_max": 0.5882352941176471,
+        "cosine_mean": 0.9413115172334255,
+        "cosine_max": 0.9574770107812522
       },
       "paska_passed": true,
       "paska_smells": []
@@ -740,7 +748,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "6390-Signal_u1_1",
+          "segment_id": "6390-Signal__1_9",
           "smell": "Passive voice",
           "value": "Passive voice in the condition."
         }
@@ -791,7 +799,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "6390-Signal_u2_5",
+          "segment_id": "6390-Signal__2_13",
           "smell": "Passive voice",
           "value": "Passive voice in the condition."
         }
@@ -974,14 +982,8 @@
         "cosine_mean": 0.9662815366890896,
         "cosine_max": 0.972285562121429
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "1065-Signal_u1_1",
-          "smell": "Non-atomic requirement",
-          "value": "The requirement has more than one action in the system response."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "1065-Signal#2",
@@ -1163,7 +1165,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "328-Signal_u4_9",
+          "segment_id": "328-Signal__4_32",
           "smell": "Non-atomic requirement",
           "value": "The requirement has more than one action in the system response."
         }
@@ -1267,7 +1269,7 @@
         "<MISSING_SCOPE>, when the user is in the gallery, then the App must allow the user to pick several images or media files and delete them.",
         "<MISSING_SCOPE>, when the user views the \"image gallery\", then the App must let the user multi-select \"images/media\" and remove them."
       ],
-      "llm_rimay": "When the user opens the \"Image gallery\", then <MISSING_ACTOR> shall allow the user to \"select multiple images and media and delete them\".",
+      "llm_rimay": "When the user opens the \"Image gallery\", the App must allow the user to select multiple \"images/media\" and delete the \"selected images/media\".",
       "gold_slots": {
         "scope": "missing",
         "condition": "present",
@@ -1278,31 +1280,37 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
+        "actor": "filled",
         "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": true,
-        "actor": false,
+        "actor": true,
         "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.7622376126384128,
-        "seq_ratio_max": 0.859504132231405,
+        "seq_ratio_mean": 0.7649448565798376,
+        "seq_ratio_max": 0.8517110266159695,
         "jaccard_mean": 0.5527536231884058,
         "jaccard_max": 0.7,
-        "cosine_mean": 0.8603394254699778,
-        "cosine_max": 0.9206789252062538
+        "cosine_mean": 0.9378169443275,
+        "cosine_max": 0.9812155835182391
       },
-      "paska_passed": true,
-      "paska_smells": []
+      "paska_passed": false,
+      "paska_smells": [
+        {
+          "segment_id": "6111-Signal_u1_1",
+          "smell": "Non-atomic requirement",
+          "value": "The requirement has more than one action in the system response."
+        }
+      ]
     },
     {
       "reqId": "6111-Signal#2",
@@ -1312,7 +1320,7 @@
         "<MISSING_SCOPE>, when the user has an image or media file open, then the App must allow the user to delete it.",
         "<MISSING_SCOPE>, when the user views a single \"image/media\", then the App must provide a delete option for it."
       ],
-      "llm_rimay": "When the user opens an \"image or media\", then <MISSING_ACTOR> shall allow the user to \"delete the opened image or media in the opened view\".",
+      "llm_rimay": "When the user opens an \"image/media\", the App must allow the user to delete the \"opened image/media\" in the \"opened view\".",
       "gold_slots": {
         "scope": "missing",
         "condition": "present",
@@ -1323,28 +1331,28 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
+        "actor": "filled",
         "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": true,
-        "actor": false,
+        "actor": true,
         "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.6192968779002858,
-        "seq_ratio_max": 0.6341463414634146,
-        "jaccard_mean": 0.41,
-        "jaccard_max": 0.5,
-        "cosine_mean": 0.7890787801636883,
-        "cosine_max": 0.8107209862517734
+        "seq_ratio_mean": 0.6540600667408232,
+        "seq_ratio_max": 0.6995073891625616,
+        "jaccard_mean": 0.47573038877386703,
+        "jaccard_max": 0.5555555555555556,
+        "cosine_mean": 0.8661249705420935,
+        "cosine_max": 0.8848032977836552
       },
       "paska_passed": true,
       "paska_smells": []
@@ -1357,7 +1365,7 @@
         "<MISSING_SCOPE>, when the user deletes images or media, then the App must ask the user to confirm.",
         "<MISSING_SCOPE>, when the user removes \"images/media\", then the App must display a \"confirmation dialog\" first."
       ],
-      "llm_rimay": "When the user requests to delete the \"selected images\", then <MISSING_ACTOR> shall display a \"dialog to confirm the deletion\".",
+      "llm_rimay": "When the user requests to delete the \"selected images/media\", the App must display a \"confirmation dialog\" to the user.",
       "gold_slots": {
         "scope": "missing",
         "condition": "present",
@@ -1368,28 +1376,28 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
+        "actor": "filled",
         "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": true,
-        "actor": false,
+        "actor": true,
         "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.5599200033297899,
-        "seq_ratio_max": 0.5825242718446602,
-        "jaccard_mean": 0.34920634920634913,
-        "jaccard_max": 0.38095238095238093,
-        "cosine_mean": 0.7386180774699452,
-        "cosine_max": 0.77002091294667
+        "seq_ratio_mean": 0.6949377303953019,
+        "seq_ratio_max": 0.7627906976744186,
+        "jaccard_mean": 0.5222222222222223,
+        "jaccard_max": 0.6111111111111112,
+        "cosine_mean": 0.9037576013248727,
+        "cosine_max": 0.9448274716260711
       },
       "paska_passed": true,
       "paska_smells": []
@@ -1492,7 +1500,7 @@
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user acknowledge a received message.",
         "<MISSING_SCOPE>, when the user long-presses a \"received message\", then the System must show an option to \"acknowledge\" that message."
       ],
-      "llm_rimay": "When the user long-presses a \"received message\", Signal <MISSING_MODAL_VERB> display the \"acknowledge message\" option.",
+      "llm_rimay": "When the user long-presses a received message, then the App must display the \"acknowledge message\" option for the message.",
       "gold_slots": {
         "scope": "missing",
         "condition": "present",
@@ -1504,41 +1512,30 @@
         "scope": "filled",
         "condition": "filled",
         "actor": "filled",
-        "modalVerb": "missing",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": true,
         "actor": true,
-        "modalVerb": false,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.6589492534266753,
-        "seq_ratio_max": 0.8235294117647058,
-        "jaccard_mean": 0.5048503611971104,
-        "jaccard_max": 0.5882352941176471,
-        "cosine_mean": 0.8303683742863442,
-        "cosine_max": 0.9251806269853399
+        "seq_ratio_mean": 0.6608159616503556,
+        "seq_ratio_max": 0.8384279475982532,
+        "jaccard_mean": 0.6215686274509804,
+        "jaccard_max": 0.7647058823529411,
+        "cosine_mean": 0.9115481495080303,
+        "cosine_max": 0.9839219119975272
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "4821-Signal_u1_1",
-          "smell": "Incomplete requirement",
-          "value": "The requirement does not have a system response."
-        },
-        {
-          "segment_id": "4821-Signal_u1_2",
-          "smell": "Incomplete system response",
-          "value": "Modal verb is missing in the SR."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "4821-Signal#2",
@@ -1548,7 +1545,7 @@
         "<MISSING_SCOPE>, when the user selects \"acknowledge message\", then the App must replace the \"received\" indicator with an \"acknowledgement\" indicator.",
         "<MISSING_SCOPE>, when the user chooses \"acknowledge message\", then the System must change the \"received\" indicator to an \"acknowledged\" indicator."
       ],
-      "llm_rimay": "When the user selects \"acknowledge message\" for a \"received message\", Signal <MISSING_MODAL_VERB> replace the \"received\" or \"seen\" indicator with an \"acknowledgement indicator\".",
+      "llm_rimay": "When the user selects \"acknowledge message\" for a received message, then the App must replace the \"received\" or \"seen\" indicator of the message with an \"acknowledgement\" indicator.",
       "gold_slots": {
         "scope": "missing",
         "condition": "present",
@@ -1560,41 +1557,30 @@
         "scope": "filled",
         "condition": "filled",
         "actor": "filled",
-        "modalVerb": "missing",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": true,
         "actor": true,
-        "modalVerb": false,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.7787426204411837,
-        "seq_ratio_max": 0.8137931034482758,
-        "jaccard_mean": 0.5429951690821256,
-        "jaccard_max": 0.6956521739130435,
-        "cosine_mean": 0.8359065301407616,
-        "cosine_max": 0.8526669329417926
+        "seq_ratio_mean": 0.7985967695878274,
+        "seq_ratio_max": 0.8407643312101911,
+        "jaccard_mean": 0.658695652173913,
+        "jaccard_max": 0.8260869565217391,
+        "cosine_mean": 0.9269112638584583,
+        "cosine_max": 0.9693010539323983
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "4821-Signal_u2_3",
-          "smell": "Incomplete requirement",
-          "value": "The requirement does not have a system response."
-        },
-        {
-          "segment_id": "4821-Signal_u2_4",
-          "smell": "Incomplete system response",
-          "value": "Modal verb is missing in the SR."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "6362-Signal#1",
@@ -1863,14 +1849,8 @@
         "cosine_mean": 0.6400495311568101,
         "cosine_max": 0.6809089926622359
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "6424-Signal_u2_5",
-          "smell": "Coordination ambiguity",
-          "value": "Requirement contains multiple conditions separated by conjunction OR."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "6424-Signal#3",
@@ -2015,7 +1995,7 @@
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to export the private key to a file.",
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user save the \"private key\" into a \"file\"."
       ],
-      "llm_rimay": "The <MISSING_ACTOR> <MISSING_MODAL_VERB> export the \"private key\" to a \"file\".",
+      "llm_rimay": "The App must export the \"private key\" to a file.",
       "gold_slots": {
         "scope": "missing",
         "condition": "missing",
@@ -2026,37 +2006,31 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
-        "modalVerb": "missing",
+        "actor": "filled",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": false,
-        "actor": false,
-        "modalVerb": false,
+        "actor": true,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.7016083361649111,
-        "seq_ratio_max": 0.7592592592592593,
-        "jaccard_mean": 0.5524475524475524,
-        "jaccard_max": 0.6363636363636364,
-        "cosine_mean": 0.7777856751964615,
-        "cosine_max": 0.786793382156212
+        "seq_ratio_mean": 0.7742671037362675,
+        "seq_ratio_max": 0.8347826086956521,
+        "jaccard_mean": 0.6883116883116883,
+        "jaccard_max": 0.8181818181818182,
+        "cosine_mean": 0.8565360698169299,
+        "cosine_max": 0.9411485919629498
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "802-Signal_u1_1",
-          "smell": "Not requirement",
-          "value": "The sentence does not contain a system response nor condition nor a scope phrase."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "802-Signal#2",
@@ -2066,7 +2040,7 @@
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to import the private key from a file.",
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user load the \"private key\" from a \"file\"."
       ],
-      "llm_rimay": "The <MISSING_ACTOR> <MISSING_MODAL_VERB> import the \"private key\" from a \"file\".",
+      "llm_rimay": "The App must import the \"private key\" from a file.",
       "gold_slots": {
         "scope": "missing",
         "condition": "missing",
@@ -2077,37 +2051,31 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
-        "modalVerb": "missing",
+        "actor": "filled",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": false,
-        "actor": false,
-        "modalVerb": false,
+        "actor": true,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.7161293721028233,
-        "seq_ratio_max": 0.7678571428571429,
-        "jaccard_mean": 0.5732323232323232,
-        "jaccard_max": 0.6363636363636364,
-        "cosine_mean": 0.744550794590996,
-        "cosine_max": 0.7537039299631669
+        "seq_ratio_mean": 0.7801120448179272,
+        "seq_ratio_max": 0.8403361344537815,
+        "jaccard_mean": 0.7022144522144522,
+        "jaccard_max": 0.8181818181818182,
+        "cosine_mean": 0.8489226377923136,
+        "cosine_max": 0.9327692736741688
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "802-Signal_u2_2",
-          "smell": "Not requirement",
-          "value": "The sentence does not contain a system response nor condition nor a scope phrase."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "802-Signal#3",
@@ -2117,7 +2085,7 @@
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to export public keys to a file.",
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user save \"public keys\" into a \"file\"."
       ],
-      "llm_rimay": "The <MISSING_ACTOR> <MISSING_MODAL_VERB> export the \"public keys\" to a \"file\".",
+      "llm_rimay": "The App must export the \"public keys\" to files.",
       "gold_slots": {
         "scope": "missing",
         "condition": "missing",
@@ -2128,37 +2096,31 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
-        "modalVerb": "missing",
+        "actor": "filled",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": false,
-        "actor": false,
-        "modalVerb": false,
+        "actor": true,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.677232891718873,
-        "seq_ratio_max": 0.7115384615384616,
-        "jaccard_mean": 0.5524475524475524,
-        "jaccard_max": 0.6363636363636364,
-        "cosine_mean": 0.745288153245558,
-        "cosine_max": 0.7564742055533786
+        "seq_ratio_mean": 0.724874190360916,
+        "seq_ratio_max": 0.7636363636363637,
+        "jaccard_mean": 0.4777777777777778,
+        "jaccard_max": 0.5833333333333334,
+        "cosine_mean": 0.8547430868247136,
+        "cosine_max": 0.9372540593369033
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "802-Signal_u3_3",
-          "smell": "Not requirement",
-          "value": "The sentence does not contain a system response nor condition nor a scope phrase."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "802-Signal#4",
@@ -2168,7 +2130,7 @@
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to import public keys from a file.",
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user load \"public keys\" from a \"file\"."
       ],
-      "llm_rimay": "The <MISSING_ACTOR> <MISSING_MODAL_VERB> import the \"public keys\" from a \"file\".",
+      "llm_rimay": "The App must import the \"public keys\" from files.",
       "gold_slots": {
         "scope": "missing",
         "condition": "missing",
@@ -2179,37 +2141,31 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
-        "modalVerb": "missing",
+        "actor": "filled",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": false,
-        "actor": false,
-        "modalVerb": false,
+        "actor": true,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.6933401291199456,
-        "seq_ratio_max": 0.7222222222222222,
-        "jaccard_mean": 0.5732323232323232,
-        "jaccard_max": 0.6363636363636364,
-        "cosine_mean": 0.7359788445264508,
-        "cosine_max": 0.7430749370804473
+        "seq_ratio_mean": 0.7326722603610475,
+        "seq_ratio_max": 0.7719298245614035,
+        "jaccard_mean": 0.492979242979243,
+        "jaccard_max": 0.5833333333333334,
+        "cosine_mean": 0.8485510551476955,
+        "cosine_max": 0.9211568487784664
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "802-Signal_u4_4",
-          "smell": "Not requirement",
-          "value": "The sentence does not contain a system response nor condition nor a scope phrase."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "802-Signal#5",
@@ -2219,7 +2175,7 @@
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to share public keys over Bluetooth, NFC or a QR code.",
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user send \"public keys\" using \"Bluetooth\", \"NFC\" or a \"QR code\"."
       ],
-      "llm_rimay": "The <MISSING_ACTOR> <MISSING_MODAL_VERB> export the \"public keys\" through \"Bluetooth, NFC, and QR code\".",
+      "llm_rimay": "The App must export the \"public keys\" via \"Bluetooth, NFC, or QR code\".",
       "gold_slots": {
         "scope": "missing",
         "condition": "missing",
@@ -2230,37 +2186,31 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
-        "modalVerb": "missing",
+        "actor": "filled",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": false,
-        "actor": false,
-        "modalVerb": false,
+        "actor": true,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.6660026371458114,
-        "seq_ratio_max": 0.717948717948718,
-        "jaccard_mean": 0.45243664717348925,
-        "jaccard_max": 0.6,
-        "cosine_mean": 0.6704970853929301,
-        "cosine_max": 0.782792388589756
+        "seq_ratio_mean": 0.7708528714522033,
+        "seq_ratio_max": 0.8125,
+        "jaccard_mean": 0.5962962962962962,
+        "jaccard_max": 0.7333333333333333,
+        "cosine_mean": 0.8330681696158958,
+        "cosine_max": 0.9635135869189352
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "802-Signal_u5_5",
-          "smell": "Not requirement",
-          "value": "The sentence does not contain a system response nor condition nor a scope phrase."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "802-Signal#6",
@@ -2270,7 +2220,7 @@
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to receive public keys over Bluetooth, NFC or a QR code.",
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user import \"public keys\" using \"Bluetooth\", \"NFC\" or a \"QR code\"."
       ],
-      "llm_rimay": "The <MISSING_ACTOR> <MISSING_MODAL_VERB> import the \"public keys\" through \"Bluetooth, NFC, and QR code\".",
+      "llm_rimay": "The App must import the \"public keys\" via \"Bluetooth, NFC, or QR code\".",
       "gold_slots": {
         "scope": "missing",
         "condition": "missing",
@@ -2281,37 +2231,31 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
-        "modalVerb": "missing",
+        "actor": "filled",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": false,
-        "actor": false,
-        "modalVerb": false,
+        "actor": true,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.6606078976345456,
-        "seq_ratio_max": 0.717948717948718,
-        "jaccard_mean": 0.47966976264189887,
-        "jaccard_max": 0.6,
-        "cosine_mean": 0.7298513751028732,
-        "cosine_max": 0.7735219987148579
+        "seq_ratio_mean": 0.7646774347246046,
+        "seq_ratio_max": 0.8125,
+        "jaccard_mean": 0.6257080610021787,
+        "jaccard_max": 0.7333333333333333,
+        "cosine_mean": 0.8871236190141346,
+        "cosine_max": 0.9537678139827437
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "802-Signal_u6_6",
-          "smell": "Not requirement",
-          "value": "The sentence does not contain a system response nor condition nor a scope phrase."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "5751-Signal#1",
@@ -2411,7 +2355,7 @@
         "<MISSING_SCOPE>, when the App creates an XML backup, then the App must store the archived and blocked flags of every message.",
         "<MISSING_SCOPE>, when the System writes an \".xml backup\", then the System must save the \"archive\" and \"blocked\" flags for each message."
       ],
-      "llm_rimay": "When importing messages from an \".xml backup\", the <MISSING_ACTOR> <MISSING_MODAL_VERB> restore the \"archived flag\" of each previously archived message so that the message is placed in the \"archive folder\".",
+      "llm_rimay": "When the App imports messages from an \".xml backup\", the App must include the \"archive flag\" of each message that was part of the backup in the \".xml backup\".",
       "gold_slots": {
         "scope": "missing",
         "condition": "present",
@@ -2422,42 +2366,31 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
-        "modalVerb": "missing",
+        "actor": "filled",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": true,
-        "actor": false,
-        "modalVerb": false,
+        "actor": true,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.501210368717903,
-        "seq_ratio_max": 0.5104895104895105,
-        "jaccard_mean": 0.26093189964157704,
-        "jaccard_max": 0.26666666666666666,
-        "cosine_mean": 0.7201483876329138,
-        "cosine_max": 0.7260258082284158
+        "seq_ratio_mean": 0.5968377862160746,
+        "seq_ratio_max": 0.6472727272727272,
+        "jaccard_mean": 0.36095238095238097,
+        "jaccard_max": 0.44,
+        "cosine_mean": 0.8270427106294814,
+        "cosine_max": 0.9055629535964834
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "5904-Signal_u1_1",
-          "smell": "Incomplete requirement",
-          "value": "The requirement does not have a system response."
-        },
-        {
-          "segment_id": "5904-Signal_u1_1",
-          "smell": "Incomplete condition",
-          "value": "Actor is missing in the condition."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "5904-Signal#2",
@@ -2467,7 +2400,7 @@
         "<MISSING_SCOPE>, when the user imports messages from an .xml backup, then the App must keep the archive and blocked flags.",
         "<MISSING_SCOPE>, when the App imports messages from an \".xml backup\", then the App must restore the \"archive\" and \"blocked\" flags."
       ],
-      "llm_rimay": "When importing messages from an \".xml backup\", the <MISSING_ACTOR> <MISSING_MODAL_VERB> restore the \"blocked flag\" of each previously blocked conversation.",
+      "llm_rimay": "When the App imports messages from an \".xml backup\", the App must include the \"blocked flag\" of each message that was part of the backup in the \".xml backup\".",
       "gold_slots": {
         "scope": "missing",
         "condition": "present",
@@ -2478,49 +2411,32 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
-        "modalVerb": "missing",
+        "actor": "filled",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": true,
-        "actor": false,
-        "modalVerb": false,
+        "actor": true,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.6149001149859519,
-        "seq_ratio_max": 0.6437768240343348,
-        "jaccard_mean": 0.3634167764602547,
-        "jaccard_max": 0.4090909090909091,
-        "cosine_mean": 0.8263872240558872,
-        "cosine_max": 0.8426097015790478
+        "seq_ratio_mean": 0.6031896669785689,
+        "seq_ratio_max": 0.6373626373626373,
+        "jaccard_mean": 0.3988034188034188,
+        "jaccard_max": 0.44,
+        "cosine_mean": 0.9113067811665773,
+        "cosine_max": 0.9377027444338316
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "5904-Signal_u2_3",
-          "smell": "Incomplete requirement",
-          "value": "The requirement does not have a system response."
-        },
-        {
-          "segment_id": "5904-Signal_u2_3",
-          "smell": "Incomplete condition",
-          "value": "Actor is missing in the condition."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     }
   ],
-  "verdict": {
-    "text": "## Summary\nSonnet zero-shot matched the requested unit count on all 15 requirements, and its conversions reach roughly 80–86% of the human ceiling. Track 1 shows a 0% flag rate on missing scope and condition. That looks like a scoring artifact, not fabrication. The real weakness is the opposite of fabrication: the model flags implied actors and modal verbs as missing, and those placeholders cause most of the Paska failures.\n\n## Missing-slot detection\nTrack 1 is measurable here because scope has 42 gold-missing slots and condition has 14. In the 802 outputs, though, the model writes no scope or condition text at all, yet the scorer marks both slots \"filled\". The scorer appears to treat an absent optional clause as filled rather than as an unflagged omission. The 0/56 flag rate therefore cannot be read as invented content. Check the other condition-missing units (1055#1–2, 222#1, 328#3, 226#1–2, 6362#1–2) before claiming either way.\n\nActor and modal verb show the reverse error. The model flagged 13 implied actors and 10 implied modal verbs as missing, which made 15 units incomplete where the gold is complete. These cluster in a few requirements:\n- 802 #1–6: both actor and modal flagged.\n- 5904 #1–2: both actor and modal flagged.\n- 1055 #1–2 and 6111 #1–3: actor only.\n- 4821 #1–2: modal only.\n\nThe model reads \"the user wants X\" literally and does not supply \"the App must\". The annotators did supply it.\n\n## Conversion quality\nLLM-vs-human similarity sits at 0.79× the human ceiling on seq_ratio, 0.86× on cosine and 0.74× on Jaccard. Part of the gap is formatting: humans prefix every unit with `<MISSING_SCOPE>, <MISSING_CONDITION>,` and the model omits it. As a result, 802 units score only 0.66–0.72 despite near-identical content. The lowest scores (6424#2, 328#4, 6390#1, 328#1, all below 0.40) need manual inspection for genuine divergence.\n\nPaska failures follow the model's own incomplete verdicts. It passes 81% of units the model marked complete but only 33% of those it marked incomplete. The six \"Not requirement\" smells (802) and the four \"Incomplete requirement\" smells (4821, 5904) come from the placeholders.\n\nFive smells remain on outputs the model considered complete:\n- 1065#1 and 328#3 still bundle multiple actions, which is a real splitting error inside a units task.\n- 6390#1–2 use passive conditions.\n- 6424#2 has an OR-coordinated condition.\n\n## Units and atomicity\nCount compliance is perfect (42/42 units) with one reordering. Non-atomic detection of 1.0 is uninformative because the prompt states non-atomicity and there are no negatives (tn = 0).\n\n## Anomalies\nNone.\n\n## Next step\n- Fix the slot parser so an omitted scope or condition clause is scored as \"missing-unflagged\", distinct from \"filled with content\". Then recompute Track 1 and confirm whether any conditions were actually invented.\n- Decide whether the prompt should state that the system is the default actor and \"must\" the default modal. If yes, rerun zsl and check that 802, 5904, 4821, 6111 and 1055 recover.\n- Strip `<MISSING_*>` placeholders from both sides before computing similarity, so that formatting does not depress Track 2.",
-    "model": "claude-opus-5-5",
-    "scope": "run",
-    "generated_at": "2026-10-25T20:10:01+00:00",
-    "results_digest": "de6d7e8d1539"
-  }
+  "verdict": null
 }

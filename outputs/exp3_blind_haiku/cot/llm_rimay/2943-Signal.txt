@@ -1,1 +1,1 @@
-<MISSING_SCOPE> <MISSING_CONDITION> <MISSING_ACTOR> <MISSING_MODAL_VERB> <MISSING_ACTION>.
+The System must provide access to the "old text-based smileys" as an alternative to emoji.

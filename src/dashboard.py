@@ -64,9 +64,13 @@ def collect_prompts() -> dict:
         con.close()
     latest = {}
     for uri, start, out, req in rows:
+        # v3 targeted re-runs were logged as "v3fix/<batch>/<strategy>"; they
+        # replace the v2 prompt for the requirements they re-ran.
+        out = out.removeprefix("v3fix/")
         if (out, req) not in latest or start > latest[(out, req)][0]:
             latest[(out, req)] = (start, uri)
     prompts: dict = {}
+    sys_start: dict = {}
     for (out, req), (start, uri) in sorted(latest.items()):
         batch, _, strat = out.partition("/")
         prefix, _, model = batch.rpartition("_")
@@ -78,7 +82,10 @@ def collect_prompts() -> dict:
         if not (sys_p.exists() and user_p.exists()):
             continue
         slot = prompts.setdefault(str(exp), {}).setdefault(strat, {"system": "", "users": {}, "from": out})
-        slot["system"] = slot["system"] or sys_p.read_text(encoding="utf-8")
+        # Show the most recent system prompt (the current setup).
+        if start > sys_start.get((exp, strat), -1):
+            sys_start[(exp, strat)] = start
+            slot["system"] = sys_p.read_text(encoding="utf-8")
         slot["users"][req] = user_p.read_text(encoding="utf-8")
     return prompts
 

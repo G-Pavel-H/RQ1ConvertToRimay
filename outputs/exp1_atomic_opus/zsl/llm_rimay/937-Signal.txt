@@ -1,1 +1,1 @@
-The <MISSING_ACTOR> <MISSING_MODAL_VERB> sort the "messages" in the "Conversation View" based on a "consistent message order".
+The App must display the "messages" in the "Conversation View" in a "consistent order across all chat participants".

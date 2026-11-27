@@ -22,7 +22,7 @@
       "count_mismatch": "returned a different number of units than the gold"
     }
   },
-  "scored_at": "2026-10-25T20:00:42+00:00",
+  "scored_at": "2026-11-27T11:49:55+00:00",
   "gold_csv": "data/curated/gold_atomic.csv",
   "meta": {
     "run_id": "exp1_atomic_opus/fsl",
@@ -37,7 +37,19 @@
     "created_at": "2026-10-25T02:36:30+00:00",
     "n_processed": 35,
     "n_skipped": 0,
-    "skipped_ids": []
+    "skipped_ids": [],
+    "v3": {
+      "rerun": [
+        "1504-Signal",
+        "496-Signal",
+        "592-Signal",
+        "83-Signal"
+      ],
+      "kept": 31,
+      "paska_requoted_units": 31,
+      "paska_verdict_changed": 0
+    },
+    "v2_archive": "outputs/_archive/2026-11-27_v2/exp1_atomic_opus/fsl"
   },
   "counts": {
     "gold": 35,
@@ -90,25 +102,25 @@
         "support_gold_missing": 1
       },
       "action": {
-        "tp": 0,
+        "tp": 1,
         "fp": 0,
-        "fn": 4,
+        "fn": 3,
         "tn": 31,
-        "precision": 0.0,
-        "recall": 0.0,
-        "f1": 0.0,
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1": 0.4,
         "support_gold_missing": 4
       }
     },
     "micro": {
-      "precision": 0.9285714285714286,
-      "recall": 0.8524590163934426,
-      "f1": 0.888888888888889
+      "precision": 0.9298245614035088,
+      "recall": 0.8688524590163934,
+      "f1": 0.8983050847457625
     },
     "macro": {
-      "precision": 0.3678524374176548,
-      "recall": 0.3787114845938375,
-      "f1": 0.3728629579375848
+      "precision": 0.5678524374176548,
+      "recall": 0.4287114845938375,
+      "f1": 0.4528629579375848
     },
     "implied_analysis": {
       "overall": {
@@ -153,9 +165,9 @@
     "missing_analysis": {
       "overall": {
         "n_missing": 61,
-        "llm_flagged_missing": 52,
-        "llm_silently_filled": 9,
-        "flag_rate": 0.8524590163934426
+        "llm_flagged_missing": 53,
+        "llm_silently_filled": 8,
+        "flag_rate": 0.8688524590163934
       },
       "per_slot": {
         "scope": {
@@ -184,24 +196,24 @@
         },
         "action": {
           "n_missing": 4,
-          "llm_flagged_missing": 0,
-          "llm_silently_filled": 4,
-          "flag_rate": 0.0
+          "llm_flagged_missing": 1,
+          "llm_silently_filled": 3,
+          "flag_rate": 0.25
         }
       }
     },
     "overall_verdict": {
       "confusion": {
-        "both_incomplete": 0,
+        "both_incomplete": 1,
         "llm_incomplete_gold_complete": 0,
-        "gold_incomplete_llm_complete": 4,
+        "gold_incomplete_llm_complete": 3,
         "both_complete": 31
       },
-      "agreement_rate": 0.8857142857142857,
+      "agreement_rate": 0.9142857142857143,
       "n": 35,
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4
     }
   },
   "conversion_quality": {
@@ -209,27 +221,27 @@
       "llm_vs_human": {
         "seq_ratio": {
           "n": 105,
-          "mean": 0.6401194828081458,
-          "median": 0.6621160409556314,
+          "mean": 0.6435270543878762,
+          "median": 0.6636363636363637,
           "min": 0.08695652173913043,
           "max": 0.9857142857142858,
-          "std": 0.21739985249222987
+          "std": 0.20835206872385958
         },
         "jaccard": {
           "n": 105,
-          "mean": 0.4905916811048939,
-          "median": 0.48,
+          "mean": 0.48948245963852954,
+          "median": 0.47619047619047616,
           "min": 0.0,
           "max": 1.0,
-          "std": 0.244229179866306
+          "std": 0.24419908648568583
         },
         "cosine": {
           "n": 105,
-          "mean": 0.7706393823908763,
-          "median": 0.8768326162169251,
+          "mean": 0.7735071399504577,
+          "median": 0.8741654429978961,
           "min": -0.048585338871586344,
           "max": 0.999050424211607,
-          "std": 0.2570934170112156
+          "std": 0.24164764450200904
         },
         "n_pairs": 105,
         "n_evaluated": 35,
@@ -266,34 +278,35 @@
     },
     "paska": {
       "n": 35,
-      "n_passed": 31,
-      "n_failed": 4,
+      "n_passed": 29,
+      "n_failed": 6,
       "n_error": 0,
       "n_scored": 35,
-      "pass_rate": 0.8857142857142857,
-      "pass_rate_llm_complete": 0.8857142857142857,
+      "pass_rate": 0.8285714285714286,
+      "pass_rate_llm_complete": 0.8529411764705882,
       "by_llm_verdict": {
         "llm_complete": {
-          "n": 35,
-          "n_passed": 31,
-          "n_failed": 4,
-          "n_scored": 35,
-          "pass_rate": 0.8857142857142857
+          "n": 34,
+          "n_passed": 29,
+          "n_failed": 5,
+          "n_scored": 34,
+          "pass_rate": 0.8529411764705882
         },
         "llm_incomplete": {
-          "n": 0,
+          "n": 1,
           "n_passed": 0,
-          "n_failed": 0,
-          "n_scored": 0,
-          "pass_rate": null
+          "n_failed": 1,
+          "n_scored": 1,
+          "pass_rate": 0.0
         }
       },
-      "n_with_smells": 4,
+      "n_with_smells": 6,
       "smell_frequency": {
         "Incorrect order requirement": 2,
+        "Not precise verb": 2,
+        "Incomplete system response": 1,
         "Non-atomic requirement": 1,
-        "Passive voice": 1,
-        "Not precise verb": 1
+        "Passive voice": 1
       }
     },
     "embedding": {
@@ -535,7 +548,7 @@
         "<MISSING_SCOPE>, <MISSING_CONDITION>, <MISSING_ACTOR> <MISSING_MODAL_VERB> <MISSING_ACTION>.",
         "<MISSING_SCOPE>, <MISSING_CONDITION>, <MISSING_ACTOR> <MISSING_MODAL_VERB> <MISSING_ACTION>."
       ],
-      "llm_rimay": "<MISSING_SCOPE>, <MISSING_CONDITION>, the app must improve the \"identity key synchronization\".",
+      "llm_rimay": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must <MISSING_ACTION>.",
       "gold_slots": {
         "scope": "missing",
         "condition": "missing",
@@ -548,29 +561,35 @@
         "condition": "missing",
         "actor": "filled",
         "modalVerb": "filled",
-        "action": "filled"
+        "action": "missing"
       },
       "slot_match": {
         "scope": true,
         "condition": true,
         "actor": false,
         "modalVerb": false,
-        "action": false
+        "action": true
       },
       "gold_overall": true,
-      "llm_overall": false,
-      "verdict_match": false,
+      "llm_overall": true,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.3952470293933709,
-        "seq_ratio_max": 0.8780487804878049,
-        "jaccard_mean": 0.2222222222222222,
-        "jaccard_max": 0.6666666666666666,
-        "cosine_mean": 0.34175058852979734,
-        "cosine_max": 0.9717150717839497
+        "seq_ratio_mean": 0.43800322061191627,
+        "seq_ratio_max": 0.4444444444444444,
+        "jaccard_mean": 0.125,
+        "jaccard_max": 0.375,
+        "cosine_mean": 0.4134666644533387,
+        "cosine_max": 0.448099626531018
       },
-      "paska_passed": true,
-      "paska_smells": []
+      "paska_passed": false,
+      "paska_smells": [
+        {
+          "segment_id": "83-Signal_rimay_1",
+          "smell": "Incomplete system response",
+          "value": "Verb is missing in the SR."
+        }
+      ]
     },
     {
       "reqId": "5555-Signal",
@@ -932,7 +951,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "6457-Signal_rimay_1",
+          "segment_id": "6457-Signal__1_34",
           "smell": "Non-atomic requirement",
           "value": "The requirement has more than one action in the system response."
         }
@@ -983,12 +1002,12 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "828-Signal_rimay_1",
+          "segment_id": "828-Signal__1_36",
           "smell": "Incorrect order requirement",
           "value": "The condition clause of the requirement is after the system response."
         },
         {
-          "segment_id": "828-Signal_rimay_2",
+          "segment_id": "828-Signal__1_37",
           "smell": "Passive voice",
           "value": "Passive voice in the condition."
         }
@@ -1129,7 +1148,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "695-Signal_rimay_1",
+          "segment_id": "695-Signal__1_47",
           "smell": "Incorrect order requirement",
           "value": "The condition clause of the requirement is after the system response."
         }
@@ -1278,7 +1297,7 @@
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user set a notification color for a contact or a group.",
         "<MISSING_SCOPE>, <MISSING_CONDITION>, <MISSING_ACTOR> <MISSING_MODAL_VERB> <MISSING_ACTION>."
       ],
-      "llm_rimay": "<MISSING_SCOPE>, <MISSING_CONDITION>, the app must provide an option to set a \"notification color\" for individual contacts or groups.",
+      "llm_rimay": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to set a \"notification color\" for individual contacts or groups.",
       "gold_slots": {
         "scope": "missing",
         "condition": "missing",
@@ -1305,12 +1324,12 @@
       "verdict_match": false,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.387874230053001,
-        "seq_ratio_max": 0.7597765363128491,
-        "jaccard_mean": 0.2125,
-        "jaccard_max": 0.45,
-        "cosine_mean": 0.4248709123473527,
-        "cosine_max": 0.9313995089057885
+        "seq_ratio_mean": 0.42614524610355775,
+        "seq_ratio_max": 0.8636363636363636,
+        "jaccard_mean": 0.2518518518518518,
+        "jaccard_max": 0.5555555555555556,
+        "cosine_mean": 0.44210217253065526,
+        "cosine_max": 0.9472946114517631
       },
       "paska_passed": true,
       "paska_smells": []
@@ -1368,7 +1387,7 @@
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must <MISSING_ACTION>.",
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must provide emojis."
       ],
-      "llm_rimay": "<MISSING_SCOPE>, <MISSING_CONDITION>, the app must provide \"emoji\" support.",
+      "llm_rimay": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must support \"emoji\".",
       "gold_slots": {
         "scope": "missing",
         "condition": "missing",
@@ -1395,15 +1414,21 @@
       "verdict_match": false,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.6990171039393237,
-        "seq_ratio_max": 0.8767123287671232,
-        "jaccard_mean": 0.5238095238095238,
-        "jaccard_max": 0.5714285714285714,
-        "cosine_mean": 0.6984055424809119,
-        "cosine_max": 0.9448789431656461
+        "seq_ratio_mean": 0.7372549019607844,
+        "seq_ratio_max": 0.8,
+        "jaccard_mean": 0.5428571428571428,
+        "jaccard_max": 0.6,
+        "cosine_mean": 0.7098297209594214,
+        "cosine_max": 0.9431223823691528
       },
-      "paska_passed": true,
-      "paska_smells": []
+      "paska_passed": false,
+      "paska_smells": [
+        {
+          "segment_id": "592-Signal_rimay_1",
+          "smell": "Not precise verb",
+          "value": "Not precise verb in the system response."
+        }
+      ]
     },
     {
       "reqId": "6031-Signal",
@@ -1458,7 +1483,7 @@
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must <MISSING_ACTION>.",
         "<MISSING_SCOPE>, <MISSING_CONDITION>, <MISSING_ACTOR> <MISSING_MODAL_VERB> <MISSING_ACTION>."
       ],
-      "llm_rimay": "<MISSING_SCOPE>, <MISSING_CONDITION>, the app must provide an option to change the \"maximum size of MMS\".",
+      "llm_rimay": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must provide an option to change the \"maximum size of MMS\".",
       "gold_slots": {
         "scope": "missing",
         "condition": "missing",
@@ -1675,7 +1700,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "7310-Signal_rimay_1",
+          "segment_id": "7310-Signal__1_74",
           "smell": "Not precise verb",
           "value": "Not precise verb in the system response."
         }
@@ -1907,11 +1932,5 @@
       "paska_smells": []
     }
   ],
-  "verdict": {
-    "text": "## Summary\nFSL conversions match human annotators about as closely as the annotators match each other. The main weakness is that the model never declares a requirement incomplete. On all four gold-incomplete requirements it invents a full actor/modal/action rather than emitting placeholders.\n\n## Missing-slot detection\nTrack 1 is measurable here, but the headline micro-F1 of 0.89 is misleading. It comes almost entirely from scope (34 gold-missing) and condition (21). Flagging these slots as missing is the default output, so they test little.\n\nOn the slots that matter, the flag rate is 0 of 6. These are actor, modalVerb and action across 83-Signal, 496-Signal, 592-Signal and 1504-Signal. The requirement-level verdict is therefore 0/4 recall, and none of the 35 outputs were marked incomplete.\n\nThe evidence for fabrication varies by requirement:\n- **496-Signal:** the clearest case. All three annotators withheld the action, yet the model wrote a concrete \"option to change maximum size of MMS\".\n- **83-Signal and 1504-Signal:** one annotator also filled the slots, so the gold there is a 2–1 majority and the model sided with the minority.\n\nWith n=4, each requirement moves incomplete-F1 by 25 points.\n\nErrors on the optional slots run in both directions:\n- **Dropped conditions:** 5555-Signal, 801-Signal and 175-Signal. Gold marks the condition present, but the model folded it into the action or omitted it. 801 shows this: the trigger became part of the action text.\n- **Invented content:** scope was added in 6069-Signal and 7345-Signal, and a condition in 245-Signal (\"dual SIM\"). One annotator did the same on 245.\n- **Dropped scope:** 5529-Signal (\"non-passphrase users\").\n\n## Conversion quality\nSimilarity sits at the ceiling. Sequence ratio and Jaccard are within 0.01 of the human-human values, and cosine is slightly above them (0.77 vs 0.74). That gap is within noise given standard deviations of about 0.25.\n\nThe lowest per-requirement scores are exactly the gold-incomplete items: 496 (0.31), 1504 (0.39) and 83 (0.40). The similarity metric therefore registers the same fabrication that Track 1 does.\n\nPaska passes 31 of 35 outputs. The four smells occur on requirements that are slot-correct, so they are independent of the fabrication problem:\n- **Incorrect order:** 828-Signal and 695-Signal, where the condition appears after the response.\n- **Non-atomic:** 6457-Signal, which packs two actions into one response.\n- **Imprecise verb:** 7310-Signal.\n\n## Anomalies\n- None listed by the pipeline.\n- 828-Signal has Paska segments `rimay_1` and `rimay_2`. This suggests two Rimay sentences on an atomic requirement, which the anomaly detector did not catch. Its slot and similarity scores may be computed on a merged string.\n\n## Next step\n- Inspect the raw 828-Signal output and fix the anomaly check so it counts Rimay sentences per atomic answer.\n- Add a few-shot example whose source lacks a stated action, for instance a title-only request like 83-Signal, rendered with `<MISSING_ACTION>`. Then re-run and track the core-slot flag rate on 83, 496, 592 and 1504.\n- Report the core-slot flag rate (actor/modal/action) separately from scope and condition in cross-strategy comparisons. The micro average hides the failure that this experiment is meant to probe.",
-    "model": "claude-opus-5-5",
-    "scope": "run",
-    "generated_at": "2026-10-25T20:05:47+00:00",
-    "results_digest": "d465f4f09937"
-  }
+  "verdict": null
 }

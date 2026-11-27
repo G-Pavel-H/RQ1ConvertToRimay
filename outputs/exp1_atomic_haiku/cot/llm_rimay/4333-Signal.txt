@@ -1,1 +1,1 @@
-<MISSING_ACTOR> <MISSING_MODAL_VERB> enable direct sharing to contacts via "ChooserTargetService".
+The App must enable direct sharing to contacts by using the ChooserTargetService.

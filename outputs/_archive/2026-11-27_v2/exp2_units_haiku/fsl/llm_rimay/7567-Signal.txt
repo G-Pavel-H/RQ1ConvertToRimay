@@ -1,0 +1,2 @@
+For all Signal users, when Signal is set as the default SMS manager, then the App must apply Android notification settings to "regular SMS/MMS" messages.
+For all Signal users, when Signal is set as the default SMS manager, then the App must apply Signal notification settings to "secure messages" and "calls".

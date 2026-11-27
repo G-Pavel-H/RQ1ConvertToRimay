@@ -1,4 +1,3 @@
-Signal <MISSING_MODAL_VERB> display a "screen with a pie chart that indicates how many of the contacts are on Signal".
-Signal <MISSING_MODAL_VERB> display a "pie chart that indicates how many of the messages sent are encrypted".
-When the user taps an "element of the pie chart", then Signal <MISSING_MODAL_VERB> display a "list of people in that category".
-If most but not all of the contacts are using Signal, then Signal <MISSING_MODAL_VERB> display the message "Almost there!".
+The App must display a screen with a "pie chart" that indicates how many of the contacts are on Signal or how many of the sent messages are encrypted.
+When the user taps an element of the "pie chart", then the App must display a "list of people in that category".
+While most but not all of the contacts are using Signal, the App must display the message "Almost there!".

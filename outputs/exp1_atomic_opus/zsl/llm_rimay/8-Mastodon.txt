@@ -1,1 +1,1 @@
-<MISSING_ACTOR> <MISSING_MODAL_VERB> provide access to the "local timeline" and the "federated timeline".
+The App must provide access to the "local timeline" and the "federated timeline".

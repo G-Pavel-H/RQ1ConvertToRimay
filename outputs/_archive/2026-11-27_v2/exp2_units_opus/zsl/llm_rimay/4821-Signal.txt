@@ -1,0 +1,2 @@
+When the User selects "acknowledge message" for a "received message" through a long-press, then the System must <MISSING_MODAL_VERB> replace the "received" indicator of the message with an "acknowledgement indicator".
+When <MISSING_CONDITION>, then the System must send the "acknowledgement of the message" to the "conversation partner".

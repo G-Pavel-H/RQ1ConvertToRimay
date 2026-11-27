@@ -1,0 +1,1 @@
+For each website, when a user clicks a "share button" on a webpage, then the Signal app must support the "signal://" custom URL scheme to receive the share intent.

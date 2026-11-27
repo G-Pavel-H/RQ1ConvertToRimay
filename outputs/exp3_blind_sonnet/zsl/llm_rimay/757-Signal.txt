@@ -1,1 +1,1 @@
-For each group chat, the <MISSING_ACTOR> <MISSING_MODAL_VERB> allow the user to change the "notification settings" independently from the "personal chats".
+For group chats, the App must allow the user to change the notification settings independently from the notification settings of personal chats.

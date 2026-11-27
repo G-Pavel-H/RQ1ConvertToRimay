@@ -1,1 +1,1 @@
-<MISSING_ACTOR> shall provide an option to cancel running media downloads.
+The App must provide an option to cancel running media downloads.

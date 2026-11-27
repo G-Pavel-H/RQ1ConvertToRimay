@@ -232,7 +232,7 @@
       "count_mismatch": "returned a different number of units than the gold"
     }
   },
-  "scored_at": "2026-10-25T20:00:50+00:00",
+  "scored_at": "2026-11-27T11:50:01+00:00",
   "gold_csv": "data/curated/gold_units.csv",
   "meta": {
     "run_id": "exp2_units_opus/fsl",
@@ -247,7 +247,14 @@
     "created_at": "2026-10-25T02:54:11+00:00",
     "n_processed": 15,
     "n_skipped": 0,
-    "skipped_ids": []
+    "skipped_ids": [],
+    "v3": {
+      "rerun": [],
+      "kept": 15,
+      "paska_requoted_units": 42,
+      "paska_verdict_changed": 1
+    },
+    "v2_archive": "outputs/_archive/2026-11-27_v2/exp2_units_opus/fsl"
   },
   "counts": {
     "gold": 42,
@@ -476,19 +483,19 @@
     },
     "paska": {
       "n": 42,
-      "n_passed": 37,
-      "n_failed": 5,
+      "n_passed": 38,
+      "n_failed": 4,
       "n_error": 0,
       "n_scored": 42,
-      "pass_rate": 0.8809523809523809,
-      "pass_rate_llm_complete": 0.8809523809523809,
+      "pass_rate": 0.9047619047619048,
+      "pass_rate_llm_complete": 0.9047619047619048,
       "by_llm_verdict": {
         "llm_complete": {
           "n": 42,
-          "n_passed": 37,
-          "n_failed": 5,
+          "n_passed": 38,
+          "n_failed": 4,
           "n_scored": 42,
-          "pass_rate": 0.8809523809523809
+          "pass_rate": 0.9047619047619048
         },
         "llm_incomplete": {
           "n": 0,
@@ -498,11 +505,11 @@
           "pass_rate": null
         }
       },
-      "n_with_smells": 5,
+      "n_with_smells": 4,
       "smell_frequency": {
         "Passive voice": 2,
-        "Non-atomic requirement": 2,
-        "Incorrect order requirement": 2
+        "Incorrect order requirement": 2,
+        "Non-atomic requirement": 1
       }
     },
     "embedding": {
@@ -736,7 +743,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "6390-Signal_u1_1",
+          "segment_id": "6390-Signal__1_13",
           "smell": "Passive voice",
           "value": "Passive voice in the condition."
         }
@@ -964,14 +971,8 @@
         "cosine_mean": 0.9840187788994489,
         "cosine_max": 0.9883060958052063
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "1065-Signal_u1_1",
-          "smell": "Non-atomic requirement",
-          "value": "The requirement has more than one action in the system response."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "1065-Signal#2",
@@ -1153,7 +1154,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "328-Signal_u3_9",
+          "segment_id": "328-Signal__3_46",
           "smell": "Non-atomic requirement",
           "value": "The requirement has more than one action in the system response."
         }
@@ -1204,7 +1205,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "328-Signal_u4_11",
+          "segment_id": "328-Signal__4_48",
           "smell": "Incorrect order requirement",
           "value": "The condition clause of the requirement is after the system response."
         }
@@ -1795,12 +1796,12 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "6424-Signal_u1_1",
+          "segment_id": "6424-Signal__1_97",
           "smell": "Incorrect order requirement",
           "value": "The condition clause of the requirement is after the system response."
         },
         {
-          "segment_id": "6424-Signal_u1_4",
+          "segment_id": "6424-Signal__1_100",
           "smell": "Passive voice",
           "value": "Passive voice in the condition."
         }
@@ -2437,11 +2438,5 @@
       "paska_smells": []
     }
   ],
-  "verdict": {
-    "text": "## Summary\nOpus under few-shot converts the 15 non-atomic requirements at the human ceiling, returns the prescribed unit count for every one, and fabricates content in only two units. Both fabrications come from one source requirement (226-Signal). The more systematic weakness is structural: 5 of 42 units carry Paska smells, and two of those smells are non-atomicity inside units that were supposed to be atomic.\n\n## Missing-slot detection\nOnly condition is a real test here. Scope's perfect flag rate is trivial, because scope is gold-missing in all 42 units. Actor, modalVerb and action have zero gold-missing support, so their 0.0 F1 is an artifact, and that artifact also drags the macro F1 (0.38) down. The micro F1 (0.98) is inflated by scope. The incomplete-verdict F1 is undefined because all gold units are complete.\n\nOn condition, the model flagged 12 of 14 genuinely missing conditions and never over-flagged a present one. The two silent fills are 226-Signal#1 and #2. For both, the model invented the trigger \"when the user opens the Android Context Menu\", while all three annotators wrote `<MISSING_CONDITION>`. This looks like one interpretive choice applied to both units of the same source, not two independent failures. A sample of 14 is too small to call the flag rate stable.\n\n## Conversion quality\nSimilarity is at the ceiling:\n- Jaccard (0.62 vs 0.61) and cosine (0.89 vs 0.89) match the human-human agreement.\n- seq_ratio trails it slightly (0.74 vs 0.79), which is within one standard deviation.\n\nThe lowest-scoring units are 226-Signal#1 and #2, 6390-Signal#1 and 6424-Signal#1. In 226 the gap comes from the invented condition. In 6390#1 and 6424#1 the model kept source detail (\"N minutes\", \"lack of delivery\", \"+\" sign) that the annotators abstracted away, so these are differences in specificity rather than errors.\n\nPaska found three smell types:\n- **Non-atomic requirement:** 1065-Signal#1 and 328-Signal#3. These matter most, because the model was told the unit count and still packed two actions into one unit.\n- **Passive voice in the condition:** 6390-Signal#1 and 6424-Signal#1.\n- **Condition placed after the response:** 328-Signal#4 and 6424-Signal#1. In 6424#1 the trailing \"whether … entered\" clause is likely what triggered this.\n\nWithout a Paska baseline on the human conversions, the 88% pass rate cannot be judged against the ceiling.\n\n## Units and atomicity\nCount compliance is 15/15, but the prompt supplied the counts, so this tests obedience rather than detection. The non-atomic detection score of 1.0 is likewise uninformative: every case was positive and there were no negatives. One requirement had its units returned in a different order, and the output does not say which. The Paska non-atomic smells in 1065-Signal and 328-Signal suggest the model met the count while partitioning the actions differently from gold.\n\n## Anomalies\n- None flagged by the anomaly detector.\n- One reorder is not attributed to a reqId, so it cannot be cross-checked against the 1065 and 328 smells.\n\n## Next step\n- Compare against the zsl and cot runs on 226-Signal, and check whether the few-shot exemplars all contain explicit conditions that bias the model toward inventing one.\n- Run Paska on the three human conversions per unit to get a smell-rate ceiling.\n- Log the reordered reqId, then inspect the unit boundaries of 1065-Signal and 328-Signal against the gold units.",
-    "model": "claude-opus-5-5",
-    "scope": "run",
-    "generated_at": "2026-10-25T20:11:21+00:00",
-    "results_digest": "acf3d1d3b944"
-  }
+  "verdict": null
 }

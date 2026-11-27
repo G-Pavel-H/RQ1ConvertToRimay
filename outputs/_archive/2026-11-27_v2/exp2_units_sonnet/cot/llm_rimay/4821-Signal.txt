@@ -1,0 +1,2 @@
+When the user selects "acknowledge message" for a received message, then Signal shall replace the "received" or "seen" indicator with an "indicator for acknowledgement of the message".
+When the conversation partner opens Signal, then Signal shall deliver the "acknowledgement of the message" to the conversation partner.

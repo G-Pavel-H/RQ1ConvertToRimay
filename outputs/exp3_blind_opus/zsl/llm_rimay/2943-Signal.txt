@@ -1,1 +1,1 @@
-The <MISSING_ACTOR> <MISSING_MODAL_VERB> provide the "old text-only smileys".
+The App must restore the "old text-based smileys".

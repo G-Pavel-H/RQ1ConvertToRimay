@@ -8,7 +8,7 @@
     "exactCount": 15,
     "expectedUnits": 42,
     "returnedUnits": 42,
-    "reordered": 3,
+    "reordered": 2,
     "nonAtomicDetection": {
       "tp": 15,
       "fp": 0,
@@ -125,10 +125,10 @@
         "expected": 2,
         "returned": 2,
         "mapping": {
-          "1": 2,
-          "2": 1
+          "1": 1,
+          "2": 2
         },
-        "reordered": true,
+        "reordered": false,
         "missingGoldUnits": [],
         "extraLlmUnits": []
       },
@@ -232,7 +232,7 @@
       "count_mismatch": "returned a different number of units than the gold"
     }
   },
-  "scored_at": "2026-10-25T20:00:51+00:00",
+  "scored_at": "2026-11-27T11:50:00+00:00",
   "gold_csv": "data/curated/gold_units.csv",
   "meta": {
     "run_id": "exp2_units_opus/zsl",
@@ -247,7 +247,22 @@
     "created_at": "2026-10-25T02:52:38+00:00",
     "n_processed": 15,
     "n_skipped": 0,
-    "skipped_ids": []
+    "skipped_ids": [],
+    "v3": {
+      "rerun": [
+        "1055-Signal",
+        "1065-Signal",
+        "1692-Signal",
+        "222-Signal",
+        "226-Signal",
+        "4821-Signal",
+        "6111-Signal"
+      ],
+      "kept": 8,
+      "paska_requoted_units": 26,
+      "paska_verdict_changed": 0
+    },
+    "v2_archive": "outputs/_archive/2026-11-27_v2/exp2_units_opus/zsl"
   },
   "counts": {
     "gold": 42,
@@ -271,9 +286,9 @@
       },
       "condition": {
         "tp": 0,
-        "fp": 1,
+        "fp": 0,
         "fn": 14,
-        "tn": 27,
+        "tn": 28,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -281,9 +296,9 @@
       },
       "actor": {
         "tp": 0,
-        "fp": 10,
+        "fp": 0,
         "fn": 0,
-        "tn": 32,
+        "tn": 42,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -291,9 +306,9 @@
       },
       "modalVerb": {
         "tp": 0,
-        "fp": 13,
+        "fp": 0,
         "fn": 0,
-        "tn": 29,
+        "tn": 42,
         "precision": 0.0,
         "recall": 0.0,
         "f1": 0.0,
@@ -323,9 +338,9 @@
     "implied_analysis": {
       "overall": {
         "n_implied": 84,
-        "llm_filled": 61,
-        "llm_flagged_missing": 23,
-        "fill_rate": 0.7261904761904762
+        "llm_filled": 84,
+        "llm_flagged_missing": 0,
+        "fill_rate": 1.0
       },
       "per_slot": {
         "scope": {
@@ -342,15 +357,15 @@
         },
         "actor": {
           "n_implied": 42,
-          "llm_filled": 32,
-          "llm_flagged_missing": 10,
-          "fill_rate": 0.7619047619047619
+          "llm_filled": 42,
+          "llm_flagged_missing": 0,
+          "fill_rate": 1.0
         },
         "modalVerb": {
           "n_implied": 42,
-          "llm_filled": 29,
-          "llm_flagged_missing": 13,
-          "fill_rate": 0.6904761904761905
+          "llm_filled": 42,
+          "llm_flagged_missing": 0,
+          "fill_rate": 1.0
         },
         "action": {
           "n_implied": 0,
@@ -403,11 +418,11 @@
     "overall_verdict": {
       "confusion": {
         "both_incomplete": 0,
-        "llm_incomplete_gold_complete": 15,
+        "llm_incomplete_gold_complete": 0,
         "gold_incomplete_llm_complete": 0,
-        "both_complete": 27
+        "both_complete": 42
       },
-      "agreement_rate": 0.6428571428571429,
+      "agreement_rate": 1.0,
       "n": 42,
       "precision": 0.0,
       "recall": 0.0,
@@ -419,27 +434,27 @@
       "llm_vs_human": {
         "seq_ratio": {
           "n": 126,
-          "mean": 0.6031165648197603,
-          "median": 0.625,
+          "mean": 0.6357878207671531,
+          "median": 0.7022824858757062,
           "min": 0.125,
-          "max": 0.8663101604278075,
-          "std": 0.1731983481093389
+          "max": 0.9591836734693877,
+          "std": 0.18220480807750497
         },
         "jaccard": {
           "n": 126,
-          "mean": 0.4800814173764215,
-          "median": 0.46862745098039216,
+          "mean": 0.5320525879286859,
+          "median": 0.5303308823529411,
           "min": 0.10714285714285714,
-          "max": 0.8181818181818182,
-          "std": 0.1700273695521074
+          "max": 1.0,
+          "std": 0.18555055716854374
         },
         "cosine": {
           "n": 126,
-          "mean": 0.7667481917295741,
-          "median": 0.7693011025378274,
+          "mean": 0.8070896939353356,
+          "median": 0.8299399908955496,
           "min": 0.41111392692278526,
-          "max": 0.9762157982779298,
-          "std": 0.11693718845524877
+          "max": 0.9908178375494263,
+          "std": 0.1327361796080475
         },
         "n_pairs": 126,
         "n_evaluated": 42,
@@ -476,36 +491,32 @@
     },
     "paska": {
       "n": 42,
-      "n_passed": 27,
-      "n_failed": 15,
+      "n_passed": 40,
+      "n_failed": 2,
       "n_error": 0,
       "n_scored": 42,
-      "pass_rate": 0.6428571428571429,
-      "pass_rate_llm_complete": 0.8888888888888888,
+      "pass_rate": 0.9523809523809523,
+      "pass_rate_llm_complete": 0.9523809523809523,
       "by_llm_verdict": {
         "llm_complete": {
-          "n": 27,
-          "n_passed": 24,
-          "n_failed": 3,
-          "n_scored": 27,
-          "pass_rate": 0.8888888888888888
+          "n": 42,
+          "n_passed": 40,
+          "n_failed": 2,
+          "n_scored": 42,
+          "pass_rate": 0.9523809523809523
         },
         "llm_incomplete": {
-          "n": 15,
-          "n_passed": 3,
-          "n_failed": 12,
-          "n_scored": 15,
-          "pass_rate": 0.2
+          "n": 0,
+          "n_passed": 0,
+          "n_failed": 0,
+          "n_scored": 0,
+          "pass_rate": null
         }
       },
-      "n_with_smells": 15,
+      "n_with_smells": 2,
       "smell_frequency": {
-        "Incomplete requirement": 7,
-        "Not requirement": 6,
-        "Incomplete system response": 4,
         "Passive voice": 1,
-        "Coordination ambiguity": 1,
-        "Incomplete condition": 1
+        "Coordination ambiguity": 1
       }
     },
     "embedding": {
@@ -522,7 +533,7 @@
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must automatically move the message drafts to the top of the list.",
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must automatically move the \"message drafts\" to the top of the list."
       ],
-      "llm_rimay": "<MISSING_ACTOR> <MISSING_MODAL_VERB> move the \"message drafts\" to the \"top of the message-list\" automatically.",
+      "llm_rimay": "The App must move the \"message drafts\" to the \"top of the message-list\" automatically.",
       "gold_slots": {
         "scope": "missing",
         "condition": "missing",
@@ -533,37 +544,31 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
-        "modalVerb": "missing",
+        "actor": "filled",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": false,
-        "actor": false,
-        "modalVerb": false,
+        "actor": true,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.6500360625213345,
-        "seq_ratio_max": 0.6993865030674846,
-        "jaccard_mean": 0.8181818181818182,
-        "jaccard_max": 0.8181818181818182,
-        "cosine_mean": 0.8833787324925056,
-        "cosine_max": 0.9325845091221842
+        "seq_ratio_mean": 0.7417955715329073,
+        "seq_ratio_max": 0.7954545454545454,
+        "jaccard_mean": 0.9444444444444445,
+        "jaccard_max": 1.0,
+        "cosine_mean": 0.9231013232401288,
+        "cosine_max": 0.9881126856235007
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "1055-Signal_u1_1",
-          "smell": "Not requirement",
-          "value": "The sentence does not contain a system response nor condition nor a scope phrase."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "1055-Signal#2",
@@ -573,7 +578,7 @@
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must mark the \"message drafts\", with a different color or a \"Draft\" label.",
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must highlight \"message drafts\", for example with a distinct colour or a \"Draft\" tag."
       ],
-      "llm_rimay": "<MISSING_ACTOR> <MISSING_MODAL_VERB> mark the \"message drafts\" by using \"another color or a text \"Draft\"\".",
+      "llm_rimay": "The App must mark the \"message drafts\" with \"another color\" or the text \"Draft\" in the \"message-list\".",
       "gold_slots": {
         "scope": "missing",
         "condition": "missing",
@@ -584,37 +589,31 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
-        "modalVerb": "missing",
+        "actor": "filled",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": false,
-        "actor": false,
-        "modalVerb": false,
+        "actor": true,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.613536215379146,
-        "seq_ratio_max": 0.6580645161290323,
-        "jaccard_mean": 0.38543417366946775,
-        "jaccard_max": 0.47058823529411764,
-        "cosine_mean": 0.8086588408754922,
-        "cosine_max": 0.8224760157470866
+        "seq_ratio_mean": 0.6801263713481784,
+        "seq_ratio_max": 0.7340425531914894,
+        "jaccard_mean": 0.4897292250233427,
+        "jaccard_max": 0.5882352941176471,
+        "cosine_mean": 0.9332731198342025,
+        "cosine_max": 0.9495354250692195
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "1055-Signal_u2_2",
-          "smell": "Not requirement",
-          "value": "The sentence does not contain a system response nor condition nor a scope phrase."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "1692-Signal#1",
@@ -624,7 +623,7 @@
         "<MISSING_SCOPE>, when the App receives an \"SMS delivery report\", then the App must save the time at which the recipient received the message.",
         "<MISSING_SCOPE>, when the App receives an \"SMS delivery report\", then the App must save the time at which the user received the message."
       ],
-      "llm_rimay": "When the <MISSING_ACTOR> receives an \"SMS delivery report\", then the <MISSING_ACTOR> should save the \"time the other user received the message (done date)\".",
+      "llm_rimay": "When the App receives an \"SMS delivery report\", then the App must save the \"time the other user received the message (done date)\" from the \"SMS delivery report\".",
       "gold_slots": {
         "scope": "missing",
         "condition": "present",
@@ -635,28 +634,28 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
+        "actor": "filled",
         "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": true,
-        "actor": false,
+        "actor": true,
         "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.7437785596997419,
-        "seq_ratio_max": 0.8081632653061225,
-        "jaccard_mean": 0.5786435786435786,
-        "jaccard_max": 0.6190476190476191,
-        "cosine_mean": 0.8633293783972537,
-        "cosine_max": 0.8679543805297417
+        "seq_ratio_mean": 0.7316438082291356,
+        "seq_ratio_max": 0.7801418439716312,
+        "jaccard_mean": 0.6724386724386724,
+        "jaccard_max": 0.7142857142857143,
+        "cosine_mean": 0.9440429588538367,
+        "cosine_max": 0.9532136838683073
       },
       "paska_passed": true,
       "paska_smells": []
@@ -669,7 +668,7 @@
         "<MISSING_SCOPE>, when the App receives an \"SMS delivery report\", the App must show the saved \"received time\" in the \"message details\".",
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must show the saved \"received time\" in the \"message details\"."
       ],
-      "llm_rimay": "For each \"message details\" view, the <MISSING_ACTOR> must display the \"time the other user received the message\" in the \"message details\".",
+      "llm_rimay": "The App must display the \"time the other user received the message\" in the \"message details\".",
       "gold_slots": {
         "scope": "missing",
         "condition": "present",
@@ -680,28 +679,28 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
+        "actor": "filled",
         "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": true,
-        "actor": false,
+        "actor": true,
         "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.4588589372821738,
-        "seq_ratio_max": 0.5948717948717949,
-        "jaccard_mean": 0.3579545454545454,
-        "jaccard_max": 0.4375,
-        "cosine_mean": 0.7030942477885992,
-        "cosine_max": 0.7460538182009219
+        "seq_ratio_mean": 0.5830408465830129,
+        "seq_ratio_max": 0.7108433734939759,
+        "jaccard_mean": 0.48582995951417,
+        "jaccard_max": 0.6153846153846154,
+        "cosine_mean": 0.8497873344728152,
+        "cosine_max": 0.9072201542754132
       },
       "paska_passed": true,
       "paska_smells": []
@@ -751,7 +750,7 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "6390-Signal_u1_1",
+          "segment_id": "6390-Signal__1_1",
           "smell": "Passive voice",
           "value": "Passive voice in the condition."
         }
@@ -810,7 +809,7 @@
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user block a user-specified \"phone number\".",
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to block any \"phone number\" that the user specifies."
       ],
-      "llm_rimay": "The <MISSING_ACTOR> <MISSING_MODAL_VERB> block the \"messages\" from a \"user-specified phone number\".",
+      "llm_rimay": "The App must allow the user to block a \"user-specified phone number\" through a \"filter rule\".",
       "gold_slots": {
         "scope": "missing",
         "condition": "missing",
@@ -821,37 +820,31 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
-        "modalVerb": "missing",
+        "actor": "filled",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": false,
-        "actor": false,
-        "modalVerb": false,
+        "actor": true,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.5373112047769583,
-        "seq_ratio_max": 0.6307692307692307,
-        "jaccard_mean": 0.4930555555555556,
-        "jaccard_max": 0.5833333333333334,
-        "cosine_mean": 0.7270108894226954,
-        "cosine_max": 0.7331882733825407
+        "seq_ratio_mean": 0.7376819760129224,
+        "seq_ratio_max": 0.7577639751552795,
+        "jaccard_mean": 0.5764705882352942,
+        "jaccard_max": 0.6,
+        "cosine_mean": 0.952748430548381,
+        "cosine_max": 0.9603881607204817
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "222-Signal_u1_1",
-          "smell": "Not requirement",
-          "value": "The sentence does not contain a system response nor condition nor a scope phrase."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "222-Signal#2",
@@ -861,7 +854,7 @@
         "<MISSING_SCOPE>, when the user receives a message from a blocked number, then the App must delete it.",
         "<MISSING_SCOPE>, when a message arrives from a \"blocked number\", then the App must remove that message."
       ],
-      "llm_rimay": "When the <MISSING_ACTOR> receives a \"message\" from a \"blocked phone number\", then the <MISSING_ACTOR> <MISSING_MODAL_VERB> delete the \"message\".",
+      "llm_rimay": "When the App receives a message from a \"blocked phone number\", then the App must delete the message.",
       "gold_slots": {
         "scope": "missing",
         "condition": "present",
@@ -872,37 +865,31 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
-        "modalVerb": "missing",
+        "actor": "filled",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": true,
-        "actor": false,
-        "modalVerb": false,
+        "actor": true,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.7832939306340333,
-        "seq_ratio_max": 0.8663101604278075,
-        "jaccard_mean": 0.6452991452991453,
-        "jaccard_max": 0.7692307692307693,
-        "cosine_mean": 0.7729179924221148,
-        "cosine_max": 0.8039830094456956
+        "seq_ratio_mean": 0.858201161956432,
+        "seq_ratio_max": 0.9591836734693877,
+        "jaccard_mean": 0.7826923076923077,
+        "jaccard_max": 0.9230769230769231,
+        "cosine_mean": 0.9361689515157413,
+        "cosine_max": 0.9655396166904128
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "222-Signal_u2_2",
-          "smell": "Incomplete requirement",
-          "value": "The requirement does not have a system response."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "222-Signal#3",
@@ -912,7 +899,7 @@
         "<MISSING_SCOPE>, when the user receives a message from a blocked number, then the App must not show a notification.",
         "<MISSING_SCOPE>, when a message arrives from a \"blocked number\", then the App must not display any \"notification\" for it."
       ],
-      "llm_rimay": "When the <MISSING_ACTOR> receives a \"message\" from a \"blocked phone number\", then the <MISSING_ACTOR> <MISSING_MODAL_VERB> not send a \"notification\" to the \"user\".",
+      "llm_rimay": "When the App receives a message from a \"blocked phone number\", then the App must not display a \"notification\" for the message.",
       "gold_slots": {
         "scope": "missing",
         "condition": "present",
@@ -923,37 +910,31 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
-        "modalVerb": "missing",
+        "actor": "filled",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": true,
-        "actor": false,
-        "modalVerb": false,
+        "actor": true,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.7515786074471521,
-        "seq_ratio_max": 0.7981220657276995,
-        "jaccard_mean": 0.5774410774410774,
-        "jaccard_max": 0.6666666666666666,
-        "cosine_mean": 0.7513306467596857,
-        "cosine_max": 0.7816394238144048
+        "seq_ratio_mean": 0.8209763563169531,
+        "seq_ratio_max": 0.8558951965065502,
+        "jaccard_mean": 0.7412567366127737,
+        "jaccard_max": 0.7647058823529411,
+        "cosine_mean": 0.9541778812271762,
+        "cosine_max": 0.9660719570881604
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "222-Signal_u3_4",
-          "smell": "Incomplete requirement",
-          "value": "The requirement does not have a system response."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "1065-Signal#1",
@@ -963,7 +944,7 @@
         "<MISSING_SCOPE>, when the user starts the App for the first time, then the App must provide the user a choice between \"only use push\" / \"use SMS fallback\" / \"use as default SMS/MMS app\".",
         "<MISSING_SCOPE>, when the user starts the App for the first time, then the App must allow the user to choose between \"only use push\" / \"use SMS fallback\" / \"use as default SMS/MMS app\"."
       ],
-      "llm_rimay": "When the user starts the app for the first time, then the app <MISSING_MODAL_VERB> ask the user to specify the \"desired behaviour\" from \"only use push\", \"use SMS fallback\" and \"use as default SMS/MMS-App\".",
+      "llm_rimay": "When the user starts the App for the first time, then the App must ask the user to specify the \"desired behaviour\" from \"only use push\", \"use SMS fallback\" or \"use as default SMS/MMS-App\" right before or after the user sets the passphrase.",
       "gold_slots": {
         "scope": "missing",
         "condition": "present",
@@ -975,41 +956,30 @@
         "scope": "filled",
         "condition": "filled",
         "actor": "filled",
-        "modalVerb": "missing",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": true,
         "actor": true,
-        "modalVerb": false,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.823800550262713,
-        "seq_ratio_max": 0.8409090909090909,
-        "jaccard_mean": 0.6442559143708569,
-        "jaccard_max": 0.7037037037037037,
-        "cosine_mean": 0.9708665335721985,
-        "cosine_max": 0.9762157982779298
+        "seq_ratio_mean": 0.7357674102143063,
+        "seq_ratio_max": 0.7518427518427518,
+        "jaccard_mean": 0.5767231134878193,
+        "jaccard_max": 0.625,
+        "cosine_mean": 0.8666794569365187,
+        "cosine_max": 0.8707692226169865
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "1065-Signal_u1_1",
-          "smell": "Incomplete requirement",
-          "value": "The requirement does not have a system response."
-        },
-        {
-          "segment_id": "1065-Signal_u1_2",
-          "smell": "Incomplete system response",
-          "value": "Modal verb is missing in the SR."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "1065-Signal#2",
@@ -1019,7 +989,7 @@
         "<MISSING_SCOPE>, when the user taps the what does that mean? button, then the App must open a pop-up describing every mode.",
         "<MISSING_SCOPE>, when the user presses the \"what does that mean?\" button, then the App must explain each mode in a \"pop-up\"."
       ],
-      "llm_rimay": "When the user starts the app for the first time, then the app <MISSING_MODAL_VERB> display a \"what does that mean?\" button that opens a \"pop-up that explains in simple words what every mode does\".",
+      "llm_rimay": "When the user selects the \"what does that mean?\" button, then the App must open a \"pop-up that explains in simple words what every mode does\".",
       "gold_slots": {
         "scope": "missing",
         "condition": "present",
@@ -1031,41 +1001,30 @@
         "scope": "filled",
         "condition": "filled",
         "actor": "filled",
-        "modalVerb": "missing",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": true,
         "actor": true,
-        "modalVerb": false,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.570025977378705,
-        "seq_ratio_max": 0.6164383561643836,
-        "jaccard_mean": 0.5172413793103449,
-        "jaccard_max": 0.5172413793103449,
-        "cosine_mean": 0.8404399839692461,
-        "cosine_max": 0.8803875377109944
+        "seq_ratio_mean": 0.7573565916514123,
+        "seq_ratio_max": 0.8108108108108109,
+        "jaccard_mean": 0.6627777777777778,
+        "jaccard_max": 0.7083333333333334,
+        "cosine_mean": 0.9093530154186276,
+        "cosine_max": 0.9509722555454458
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "1065-Signal_u2_3",
-          "smell": "Incomplete requirement",
-          "value": "The requirement does not have a system response."
-        },
-        {
-          "segment_id": "1065-Signal_u2_4",
-          "smell": "Incomplete system response",
-          "value": "Modal verb is missing in the SR."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "328-Signal#1",
@@ -1247,14 +1206,9 @@
       "paska_passed": false,
       "paska_smells": [
         {
-          "segment_id": "328-Signal_u5_11",
+          "segment_id": "328-Signal__5_19",
           "smell": "Coordination ambiguity",
           "value": "Requirement contains multiple conditions separated by conjunction OR."
-        },
-        {
-          "segment_id": "328-Signal_u5_11",
-          "smell": "Incomplete condition",
-          "value": "Verb is missing in the condition."
         }
       ]
     },
@@ -1311,7 +1265,7 @@
         "<MISSING_SCOPE>, when the user is in the gallery, then the App must allow the user to pick several images or media files and delete them.",
         "<MISSING_SCOPE>, when the user views the \"image gallery\", then the App must let the user multi-select \"images/media\" and remove them."
       ],
-      "llm_rimay": "When the user opens the \"Image gallery\", then <MISSING_ACTOR> <MISSING_MODAL_VERB> allow the user to \"multiselect and delete images/media\" in the \"Image gallery\".",
+      "llm_rimay": "When the user opens the \"Image gallery\", then the App must allow the user to delete multiple selected \"images/media\" in the \"Image gallery\".",
       "gold_slots": {
         "scope": "missing",
         "condition": "present",
@@ -1322,37 +1276,31 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
-        "modalVerb": "missing",
+        "actor": "filled",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": true,
-        "actor": false,
-        "modalVerb": false,
+        "actor": true,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.682349118188038,
-        "seq_ratio_max": 0.7242798353909465,
-        "jaccard_mean": 0.47895100069013113,
-        "jaccard_max": 0.5238095238095238,
-        "cosine_mean": 0.8278437084068105,
-        "cosine_max": 0.8701971960050733
+        "seq_ratio_mean": 0.7276641774581868,
+        "seq_ratio_max": 0.8122605363984674,
+        "jaccard_mean": 0.5257936507936508,
+        "jaccard_max": 0.6190476190476191,
+        "cosine_mean": 0.9313626301851666,
+        "cosine_max": 0.9803808377386581
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "6111-Signal_u1_1",
-          "smell": "Incomplete requirement",
-          "value": "The requirement does not have a system response."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "6111-Signal#2",
@@ -1362,7 +1310,7 @@
         "<MISSING_SCOPE>, when the user has an image or media file open, then the App must allow the user to delete it.",
         "<MISSING_SCOPE>, when the user views a single \"image/media\", then the App must provide a delete option for it."
       ],
-      "llm_rimay": "When the user opens an \"image/media\", then <MISSING_ACTOR> <MISSING_MODAL_VERB> allow the user to delete the \"opened image/media\" in the \"opened view\".",
+      "llm_rimay": "When the user opens an \"image/media\", then the App must allow the user to delete the opened \"image/media\" in the \"opened view\".",
       "gold_slots": {
         "scope": "missing",
         "condition": "present",
@@ -1373,37 +1321,31 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
-        "modalVerb": "missing",
+        "actor": "filled",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": true,
-        "actor": false,
-        "modalVerb": false,
+        "actor": true,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.6207172944015049,
-        "seq_ratio_max": 0.6564102564102564,
-        "jaccard_mean": 0.42684610075914425,
-        "jaccard_max": 0.5,
-        "cosine_mean": 0.767299450703233,
-        "cosine_max": 0.7909829513037483
+        "seq_ratio_mean": 0.6880341880341879,
+        "seq_ratio_max": 0.7307692307692307,
+        "jaccard_mean": 0.5246146767885899,
+        "jaccard_max": 0.6111111111111112,
+        "cosine_mean": 0.8693341307530371,
+        "cosine_max": 0.8894875708709455
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "6111-Signal_u2_3",
-          "smell": "Incomplete requirement",
-          "value": "The requirement does not have a system response."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "6111-Signal#3",
@@ -1413,7 +1355,7 @@
         "<MISSING_SCOPE>, when the user deletes images or media, then the App must ask the user to confirm.",
         "<MISSING_SCOPE>, when the user removes \"images/media\", then the App must display a \"confirmation dialog\" first."
       ],
-      "llm_rimay": "When the user requests to delete the \"selected images/media\", then <MISSING_ACTOR> <MISSING_MODAL_VERB> display a \"deletion confirmation dialog\" to the user.",
+      "llm_rimay": "Before the App deletes the selected \"images/media\", then the App must display a \"confirmation dialog\" to the user.",
       "gold_slots": {
         "scope": "missing",
         "condition": "present",
@@ -1424,37 +1366,31 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "missing",
-        "modalVerb": "missing",
+        "actor": "filled",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": true,
-        "actor": false,
-        "modalVerb": false,
+        "actor": true,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.6313047180113647,
-        "seq_ratio_max": 0.6851851851851852,
-        "jaccard_mean": 0.4444444444444444,
-        "jaccard_max": 0.5263157894736842,
-        "cosine_mean": 0.7986850974944413,
-        "cosine_max": 0.8451807947610814
+        "seq_ratio_mean": 0.6924432707143519,
+        "seq_ratio_max": 0.7523809523809524,
+        "jaccard_mean": 0.577284715055613,
+        "jaccard_max": 0.6470588235294118,
+        "cosine_mean": 0.926354706557072,
+        "cosine_max": 0.9605678373370204
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "6111-Signal_u3_5",
-          "smell": "Incomplete requirement",
-          "value": "The requirement does not have a system response."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
       "reqId": "226-Signal#1",
@@ -1464,7 +1400,7 @@
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to edit any message through the Android context menu.",
         "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user modify any message via the \"Android context menu\"."
       ],
-      "llm_rimay": "TextSecure <MISSING_MODAL_VERB> provide an \"option to edit any message\" in the \"Android Context Menu\".",
+      "llm_rimay": "The TextSecure App must allow the user to edit any \"message\" from the \"Android Context Menu\".",
       "gold_slots": {
         "scope": "missing",
         "condition": "missing",
@@ -1475,118 +1411,6 @@
       "llm_slots": {
         "scope": "filled",
         "condition": "filled",
-        "actor": "filled",
-        "modalVerb": "missing",
-        "action": "filled"
-      },
-      "slot_match": {
-        "scope": false,
-        "condition": false,
-        "actor": true,
-        "modalVerb": false,
-        "action": true
-      },
-      "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
-      "similarity": {
-        "n_humans": 3,
-        "seq_ratio_mean": 0.6532495837006563,
-        "seq_ratio_max": 0.675,
-        "jaccard_mean": 0.3830409356725146,
-        "jaccard_max": 0.4444444444444444,
-        "cosine_mean": 0.7414473720551956,
-        "cosine_max": 0.7500488706543724
-      },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "226-Signal_u1_1",
-          "smell": "Not requirement",
-          "value": "The sentence does not contain a system response nor condition nor a scope phrase."
-        },
-        {
-          "segment_id": "226-Signal_u1_1",
-          "smell": "Incomplete system response",
-          "value": "Modal verb is missing in the SR."
-        }
-      ]
-    },
-    {
-      "reqId": "226-Signal#2",
-      "nl_text": "Request Number - 226 | Request Title - Ability to edit messages for security | Request Description - My understanding of OTR protocol is that you are guarantied to be the sender of a message when it is received but the protocol also guaranties that nobody can prove a message was sent by you at a later point. Like a real life conversation. \"If know you said something to me, but I can not prove it at a later point\". This is great but unless TextSecure somehow allows people to alter the past of a conversation the app itself does provide a reasonable proof/indication that I said something in the past. Example: My friends phone is ceased and he is compromised to unlock TextSecure. OTR does not in any way guarantee I had our long conversation but since my friend is not a skilled hacker/developer able to alter the TextSecure database the conversation itself it a pretty good indicator/proof of the conversation being authentic. Solution: Add the option to edit a message (any message) from the Android Context Menu just like you can delete a message. Maybe also add the ability to insert a new message next to it.",
-      "human_rimays": [
-        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user insert a new message next to an existing message.",
-        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to add a new message next to an existing one.",
-        "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user insert a message beside any existing message."
-      ],
-      "llm_rimay": "TextSecure <MISSING_MODAL_VERB> provide an \"option to insert a new message next to an existing message\".",
-      "gold_slots": {
-        "scope": "missing",
-        "condition": "missing",
-        "actor": "implied",
-        "modalVerb": "implied",
-        "action": "present"
-      },
-      "llm_slots": {
-        "scope": "filled",
-        "condition": "filled",
-        "actor": "filled",
-        "modalVerb": "missing",
-        "action": "filled"
-      },
-      "slot_match": {
-        "scope": false,
-        "condition": false,
-        "actor": true,
-        "modalVerb": false,
-        "action": true
-      },
-      "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
-      "similarity": {
-        "n_humans": 3,
-        "seq_ratio_mean": 0.6291593180482069,
-        "seq_ratio_max": 0.7160493827160493,
-        "jaccard_mean": 0.3703703703703704,
-        "jaccard_max": 0.5,
-        "cosine_mean": 0.6420658360233965,
-        "cosine_max": 0.6550323180921392
-      },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "226-Signal_u2_2",
-          "smell": "Not requirement",
-          "value": "The sentence does not contain a system response nor condition nor a scope phrase."
-        },
-        {
-          "segment_id": "226-Signal_u2_2",
-          "smell": "Incomplete system response",
-          "value": "Modal verb is missing in the SR."
-        }
-      ]
-    },
-    {
-      "reqId": "4821-Signal#1",
-      "nl_text": "Request Number - 4821 | Request Title - Manual read receipts | Request Description - I am aware of your view on (automatic) read receipts from #2667 . That's what e.g. WhatsApp does with its blue checkmarks. However I would like to use \"manual read receipts\" in the manner Threema has implemented them (they call it \"acknowledge\"): Long-press a received message Select \"acknowledge message\" (I guess so, I use the german translation) Then the \"received\" (or \"seen\") indicator is replaced by an indicator for acknowledgement of the message I choose this to say that I read something over writing \"Ok.\" because it doesn't annoy my conversation partner. Most of the time it's sufficient that the partner gets this information the next time he opens Signal and not immediately.",
-      "human_rimays": [
-        "<MISSING_SCOPE>, when the user long-presses a \"received message\", then the App must offer an \"acknowledge message\" option.",
-        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user acknowledge a received message.",
-        "<MISSING_SCOPE>, when the user long-presses a \"received message\", then the System must show an option to \"acknowledge\" that message."
-      ],
-      "llm_rimay": "When <MISSING_CONDITION>, then the System must send the \"acknowledgement of the message\" to the \"conversation partner\".",
-      "gold_slots": {
-        "scope": "missing",
-        "condition": "present",
-        "actor": "implied",
-        "modalVerb": "implied",
-        "action": "present"
-      },
-      "llm_slots": {
-        "scope": "filled",
-        "condition": "missing",
         "actor": "filled",
         "modalVerb": "filled",
         "action": "filled"
@@ -1603,31 +1427,70 @@
       "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.5155798956640472,
-        "seq_ratio_max": 0.5253456221198156,
-        "jaccard_mean": 0.23737373737373738,
-        "jaccard_max": 0.3181818181818182,
-        "cosine_mean": 0.653878971706836,
-        "cosine_max": 0.6874281740674595
+        "seq_ratio_mean": 0.8213778099785416,
+        "seq_ratio_max": 0.8539325842696629,
+        "jaccard_mean": 0.6592592592592593,
+        "jaccard_max": 0.8,
+        "cosine_mean": 0.7774112953632047,
+        "cosine_max": 0.8009516065789983
       },
-      "paska_passed": false,
-      "paska_smells": [
-        {
-          "segment_id": "4821-Signal_u2_5",
-          "smell": "Not requirement",
-          "value": "The sentence does not contain a system response nor condition nor a scope phrase."
-        }
-      ]
+      "paska_passed": true,
+      "paska_smells": []
     },
     {
-      "reqId": "4821-Signal#2",
+      "reqId": "226-Signal#2",
+      "nl_text": "Request Number - 226 | Request Title - Ability to edit messages for security | Request Description - My understanding of OTR protocol is that you are guarantied to be the sender of a message when it is received but the protocol also guaranties that nobody can prove a message was sent by you at a later point. Like a real life conversation. \"If know you said something to me, but I can not prove it at a later point\". This is great but unless TextSecure somehow allows people to alter the past of a conversation the app itself does provide a reasonable proof/indication that I said something in the past. Example: My friends phone is ceased and he is compromised to unlock TextSecure. OTR does not in any way guarantee I had our long conversation but since my friend is not a skilled hacker/developer able to alter the TextSecure database the conversation itself it a pretty good indicator/proof of the conversation being authentic. Solution: Add the option to edit a message (any message) from the Android Context Menu just like you can delete a message. Maybe also add the ability to insert a new message next to it.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user insert a new message next to an existing message.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to add a new message next to an existing one.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user insert a message beside any existing message."
+      ],
+      "llm_rimay": "The TextSecure App must allow the user to insert a \"new message\" next to an existing \"message\" in the conversation.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "missing",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": false,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.7080770109621399,
+        "seq_ratio_max": 0.7525773195876289,
+        "jaccard_mean": 0.5741830065359478,
+        "jaccard_max": 0.7058823529411765,
+        "cosine_mean": 0.6715456504851293,
+        "cosine_max": 0.7203212472272891
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "4821-Signal#1",
       "nl_text": "Request Number - 4821 | Request Title - Manual read receipts | Request Description - I am aware of your view on (automatic) read receipts from #2667 . That's what e.g. WhatsApp does with its blue checkmarks. However I would like to use \"manual read receipts\" in the manner Threema has implemented them (they call it \"acknowledge\"): Long-press a received message Select \"acknowledge message\" (I guess so, I use the german translation) Then the \"received\" (or \"seen\") indicator is replaced by an indicator for acknowledgement of the message I choose this to say that I read something over writing \"Ok.\" because it doesn't annoy my conversation partner. Most of the time it's sufficient that the partner gets this information the next time he opens Signal and not immediately.",
       "human_rimays": [
-        "<MISSING_SCOPE>, when the user selects \"acknowledge message\" after long-pressing a \"received message\", then the App must replace the \"received or seen indicator\" with an \"indicator for acknowledgement\".",
-        "<MISSING_SCOPE>, when the user selects \"acknowledge message\", then the App must replace the \"received\" indicator with an \"acknowledgement\" indicator.",
-        "<MISSING_SCOPE>, when the user chooses \"acknowledge message\", then the System must change the \"received\" indicator to an \"acknowledged\" indicator."
+        "<MISSING_SCOPE>, when the user long-presses a \"received message\", then the App must offer an \"acknowledge message\" option.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user acknowledge a received message.",
+        "<MISSING_SCOPE>, when the user long-presses a \"received message\", then the System must show an option to \"acknowledge\" that message."
       ],
-      "llm_rimay": "When the User selects \"acknowledge message\" for a \"received message\" through a long-press, then the System must <MISSING_MODAL_VERB> replace the \"received\" indicator of the message with an \"acknowledgement indicator\".",
+      "llm_rimay": "When the user long-presses a \"received message\", then the App must display an \"acknowledge message\" option.",
       "gold_slots": {
         "scope": "missing",
         "condition": "present",
@@ -1639,27 +1502,72 @@
         "scope": "filled",
         "condition": "filled",
         "actor": "filled",
-        "modalVerb": "missing",
+        "modalVerb": "filled",
         "action": "filled"
       },
       "slot_match": {
         "scope": false,
         "condition": true,
         "actor": true,
-        "modalVerb": false,
+        "modalVerb": true,
         "action": true
       },
       "gold_overall": false,
-      "llm_overall": true,
-      "verdict_match": false,
+      "llm_overall": false,
+      "verdict_match": true,
       "similarity": {
         "n_humans": 3,
-        "seq_ratio_mean": 0.7480688021373579,
-        "seq_ratio_max": 0.7757575757575758,
-        "jaccard_mean": 0.5767365967365967,
-        "jaccard_max": 0.6538461538461539,
-        "cosine_mean": 0.8407376676876729,
-        "cosine_max": 0.8868810526633069
+        "seq_ratio_mean": 0.7182725114968106,
+        "seq_ratio_max": 0.9345794392523364,
+        "jaccard_mean": 0.6864035087719298,
+        "jaccard_max": 0.875,
+        "cosine_mean": 0.9173114604819923,
+        "cosine_max": 0.9908178375494263
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "4821-Signal#2",
+      "nl_text": "Request Number - 4821 | Request Title - Manual read receipts | Request Description - I am aware of your view on (automatic) read receipts from #2667 . That's what e.g. WhatsApp does with its blue checkmarks. However I would like to use \"manual read receipts\" in the manner Threema has implemented them (they call it \"acknowledge\"): Long-press a received message Select \"acknowledge message\" (I guess so, I use the german translation) Then the \"received\" (or \"seen\") indicator is replaced by an indicator for acknowledgement of the message I choose this to say that I read something over writing \"Ok.\" because it doesn't annoy my conversation partner. Most of the time it's sufficient that the partner gets this information the next time he opens Signal and not immediately.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when the user selects \"acknowledge message\" after long-pressing a \"received message\", then the App must replace the \"received or seen indicator\" with an \"indicator for acknowledgement\".",
+        "<MISSING_SCOPE>, when the user selects \"acknowledge message\", then the App must replace the \"received\" indicator with an \"acknowledgement\" indicator.",
+        "<MISSING_SCOPE>, when the user chooses \"acknowledge message\", then the System must change the \"received\" indicator to an \"acknowledged\" indicator."
+      ],
+      "llm_rimay": "When the user selects the \"acknowledge message\" option for a \"received message\", then the App must replace the \"received\" indicator of the message with an \"acknowledgement\" indicator.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.7823824628341497,
+        "seq_ratio_max": 0.832807570977918,
+        "jaccard_mean": 0.6381578947368421,
+        "jaccard_max": 0.7894736842105263,
+        "cosine_mean": 0.9246760965463313,
+        "cosine_max": 0.9869510396174277
       },
       "paska_passed": true,
       "paska_smells": []
@@ -2520,11 +2428,5 @@
       "paska_smells": []
     }
   ],
-  "verdict": {
-    "text": "## Summary\n\nOpus zero-shot split all 15 non-atomic requirements into exactly the right number of units. Its main weakness is the actor and modal verb: in 15 of 42 units it emits `<MISSING_ACTOR>` or `<MISSING_MODAL_VERB>` where the annotators inferred \"the App must\". The 0.0 missing-slot flag rate looks like a scoring artifact rather than fabrication.\n\n## Missing-slot detection\n\nThe scope (42) and condition (14) counts are measurable, but the zero flag rate is probably a parser artifact. The visible outputs, such as 222-Signal#1 and 1055-Signal#1/#2, contain no scope or condition text at all, yet are scored \"filled\". The model *omits* optional slots. The humans tag them `<MISSING_SCOPE>, <MISSING_CONDITION>`. The scorer treats an omitted slot as invented content, so these numbers cannot support a fabrication claim until the parser is checked.\n\nActor and modal verb have no gold-missing support, so their F1 of 0.0 is undefined, not a failure. Their errors are over-flags of implied slots:\n- Actor is over-flagged in 10 units: 1055#1–2, 1692#1–2, 222#1–3 and 6111#1–3.\n- Modal verb is over-flagged in 13 units, adding 1065#1–2, 226#1–2 and 4821#2.\n\nThe over-flags cluster by requirement, which suggests a per-prompt mode switch rather than random noise. 4821#1 is the lone false positive on condition.\n\n## Conversion quality\n\nSimilarity reaches about 77% of the human-human ceiling on sequence ratio and 86% on cosine. Part of the lexical gap is the missing `<MISSING_SCOPE>, <MISSING_CONDITION>,` prefix that every human conversion carries.\n\nSome units are fully slotted but still score low, so the divergence there is in content: 6390#2 (0.23), 6424#1–3 (≈0.30), 5904#2 (0.30) and 328#5 (0.37). The 802 family sits near 0.75–0.79.\n\nPaska's smells are almost entirely caused by the placeholders. LLM-incomplete units pass 20% of the time, against 89% for complete ones. \"Not requirement\", \"Incomplete requirement\" and \"Incomplete system response\" account for 12 of the 15 failures. Only three smells reflect real wording problems: passive voice in 6390#1, an OR-coordinated condition with no verb in 328#4, and \"Not requirement\" on 4821#1.\n\n## Units and atomicity\n\nCount compliance is perfect at 15/15. Non-atomic detection of 1.0 tells us nothing, because the prompt gives the unit count and there are no negatives. Three requirements came back reordered, but they are not itemised. If unit alignment is positional, their similarity scores are deflated.\n\n## Anomalies\n\nNone.\n\n## Next step\n\n- Fix the slot parser so an omitted scope or condition counts as \"missing\", or require explicit tags in the prompt. Then rescore Track 1 before drawing any conclusion about fabrication.\n- Tell the prompt that a system actor and \"must\" may be inferred as implied, then rerun. Expect the Paska pass rate to approach roughly 0.89.\n- Log the reqIds of reordered units and confirm alignment is content-based. Then manually inspect 6424, 5904 and 6390-Signal#2.",
-    "model": "claude-opus-5-5",
-    "scope": "run",
-    "generated_at": "2026-10-25T20:11:49+00:00",
-    "results_digest": "4a16d1374e55"
-  }
+  "verdict": null
 }
