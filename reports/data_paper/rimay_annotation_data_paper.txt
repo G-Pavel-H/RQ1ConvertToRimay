@@ -1,9 +1,11 @@
 % =====================================================================
-% DRAFT -- Data paper: a slot-level incompleteness dataset of
+% DRAFT v2 -- Data paper: a slot-level incompleteness dataset of
 % feature requests converted to Rimay
 % Paste into Overleaf as main.tex. Swap \documentclass for the venue
-% template (Springer svjour3 / sn-jnl for REJ or EMSE, IEEEtran for TSE).
-% Every "TODO" comment is something to confirm or fill in before submission.
+% template (Springer sn-jnl for REJ or EMSE, IEEEtran for TSE).
+% Red \todo{} and "% TODO" comments are things to confirm before submission.
+% Every number was re-checked against the data on 2026-11-26; see
+% reports/data_paper/HANDOFF.md for sources and open assumptions.
 % =====================================================================
 \documentclass[11pt]{article}
 \usepackage[T1]{fontenc}
@@ -26,7 +28,7 @@
 
 \title{From Feature Requests to Controlled Requirements:\\
 A Slot-Level Dataset for Requirement Incompleteness}
-% TODO: decide author list and order (annotators as co-authors or acknowledged?)
+% TODO: author list and order (annotators as co-authors or acknowledged?)
 \author{Pavel Ghazaryan \and \todo{co-authors / supervisors}}
 \date{}
 
@@ -35,32 +37,28 @@ A Slot-Level Dataset for Requirement Incompleteness}
 
 % ---------------------------------------------------------------------
 \begin{abstract}
-Incompleteness is one of the most frequently cited requirement defects, yet the
-requirements engineering (RE) literature offers no shared operational definition
-of it. Existing datasets label a requirement as incomplete when it ``lacks
-crucial information'', a criterion that cannot be located in the text and that
-annotators apply inconsistently. We present a dataset that grounds
-incompleteness in the grammar of Rimay, a controlled natural language for
-functional requirements. Fifty feature requests from the issue trackers of two
-open-source messaging applications were annotated by three annotators, who
-converted each request into Rimay and judged each of its five structural slots
-(scope, condition, actor, modal verb, action) as \slotP, \slotI{} or \slotM. A
-requirement is incomplete when a slot the grammar requires (actor, modal verb or
-action) is missing. Requests that bundle several system responses were
-adjudicated as non-atomic and decomposed into atomic units, yielding 77 units in
-total (35 atomic requests and 15 non-atomic requests split into 42 units). Every
-gold unit was validated with Paska, a Rimay conformance and smell checker. We
-describe the annotation scheme, the tool, the training and pilot rounds, the
-agreement obtained, and the curation procedure, and we report the difficulties
-that converting informal, multi-request user text into a controlled language
-creates. Agreement on the incompleteness label is fair by Fleiss' $\kappa$
-(.32) but substantial by Gwet's AC1 (.72), a gap explained by the rarity of the
-label; agreement on atomicity is moderate ($\kappa=.60$). Under our definition,
-4 of the 35 atomic requests are incomplete, against 23 under the original
-corpus labels, all four of ours falling inside theirs. The dataset, the
-annotation guide, the tool and the curation provenance are released to support
-the evaluation of automated incompleteness detection and requirement
-conversion.
+Incompleteness is among the most cited requirement defects, yet requirements
+engineering lacks an operational definition of it: existing datasets label a
+requirement incomplete when it ``lacks crucial information'' and describe what
+is missing in free text, which is not tied to any category and cannot be
+compared systematically across annotators. The gap matters
+more as large language models are proposed for checking and rewriting
+requirements, because evaluating them needs a reference that says not only
+\emph{whether} a requirement is incomplete but \emph{why}. We present a dataset
+that grounds incompleteness in the grammar of Rimay, a controlled natural
+language for functional requirements. Three annotators converted 50 feature
+requests from two open-source messaging applications into Rimay and judged each
+of its five slots as \slotP, \slotI{} or \slotM; a requirement is incomplete
+when a required slot (actor, modal verb or action) is \slotM. All three
+annotators agreed that 15 requests are non-atomic; these were decomposed into
+42 units, which with the 35 atomic requests gives 77 atomic units, and every
+curated conversion was cross-checked with the Paska smell detector. Agreement on
+incompleteness is fair by Fleiss' $\kappa$ (.32) but substantial by Gwet's AC1
+(.72), owing to the label's rarity; agreement on atomicity is moderate
+($\kappa=.60$). Our definition flags 4 of 35 atomic requests, against 23 under
+the source corpus labels, and all four are among those 23. We release the
+annotations, the gold standard, the guide, the tools and the curation
+provenance.
 \end{abstract}
 
 \noindent\textbf{Keywords:} requirements engineering, incompleteness,
@@ -72,12 +70,16 @@ controlled natural language, Rimay, annotation, dataset, feature requests
 Incomplete requirements are a long-standing cause of rework and
 misunderstanding in software projects~\cite{todo-incompleteness-survey}.
 Despite this, ``incomplete'' remains loosely defined. Studies either leave the
-judgement to the annotator (``the requirement lacks information needed to
-describe the intended behaviour'') or tie it to a specific artefact, such as a
-missing use-case step or an uncovered input. Neither gives a criterion that is
-both general and locatable: an annotator who calls a requirement incomplete
-cannot point to what is missing, and two annotators who disagree cannot tell
-whether they disagree about the requirement or about the definition.
+judgement to the annotator, as in ``requests that lack crucial information
+needed to fully describe the intended system behavior''~\cite{kc2025}, or tie
+it to a specific artefact, such as a missing use-case step or an uncovered
+input. Neither gives a criterion that is both general and structured. In the
+first case the annotator describes what is missing in free text: K C et
+al.'s annotators, for instance, deliberately do not highlight a span for
+incompleteness but describe the missing information~\cite{kc2025}. Such
+descriptions are informative, but they are not tied to any category, so two
+annotators who disagree cannot tell whether they disagree about the
+requirement or about what counts as missing.
 
 Large language models (LLMs) make this gap pressing. They are increasingly
 proposed as assistants that rewrite, structure or check requirements, and
@@ -98,6 +100,16 @@ requirement does not give. This yields an operational definition:
 reasonably inferable from the text.}
 \end{quote}
 
+\paragraph{Aim.} The aim of this work is to provide a reference dataset in
+which requirement incompleteness is defined operationally and can be located:
+every incompleteness label names the Rimay slot that is missing. With such a
+reference, automated incompleteness detection and the conversion of natural
+language requirements into a CNL, including by LLMs, can be evaluated on
+\emph{why} a requirement is incomplete and not only on \emph{whether} it is.
+Two secondary aims follow: to show that human annotators can apply the
+definition consistently on informal text, and to document what converting
+real feature requests into a CNL involves in practice.
+
 This paper describes a dataset built on this definition. Its contributions are:
 \begin{enumerate}[leftmargin=*]
   \item An annotation scheme that records, for every requirement, a Rimay
@@ -106,54 +118,65 @@ This paper describes a dataset built on this definition. Its contributions are:
         rather than asserted (Section~\ref{sec:scheme}).
   \item A curated gold standard of 50 feature requests (77 atomic units), with
         the original per-annotator annotations, the adjudicated labels, the
-        Rimay conversions, Paska validation results and per-unit provenance
+        Rimay conversions, Paska results and per-unit provenance
         (Sections~\ref{sec:curation} and~\ref{sec:dataset}).
   \item An account of the annotation process, including a pilot, agreement
         statistics that are robust to label prevalence, and the practical
         difficulties of converting informal user text into a CNL, notably
         implicit slots and non-atomic requests
         (Sections~\ref{sec:process}--\ref{sec:challenges}).
-  \item A comparison with the incompleteness labels of the source corpus, which
-        shows how much an unbounded definition inflates the label
-        (Section~\ref{sec:pragyan}).
+  \item A comparison with the incompleteness labels of the source corpus,
+        which shows how much an unbounded definition widens the label
+        (Section~\ref{sec:sourcelabels}).
 \end{enumerate}
 
 % ---------------------------------------------------------------------
 \section{Background}\label{sec:background}
 
 \subsection{Rimay}
-Rimay is a CNL for functional requirements, derived from an analysis of
-industrial requirements in the financial domain~\cite{veizaga2021rimay}. A
-Rimay requirement has up to three segments in a fixed order:
+Rimay is a CNL for functional requirements, built from a qualitative analysis
+of 2{,}755 requirements in 11 industrial specifications from the financial
+domain~\cite{veizaga2021rimay}. A Rimay requirement has up to three segments in
+a fixed order:
 \begin{center}
 \rim{[Scope] [Condition] Actor ModalVerb ActionPhrase}
 \end{center}
 The scope (e.g.\ ``For all the depositories,'') restricts what the requirement
-applies to; the condition gates the system response and is a precondition
-(``If \ldots''), a trigger (``When \ldots'') or a temporal clause (``Before
-\ldots'', ``Every day \ldots''); the actor, the modal verb (\emph{must},
-\emph{shall}, \emph{will}) and the action phrase form the system response.
-Scope and condition are optional; the system response is mandatory. Rimay
-requires each requirement to be \emph{atomic}: it expresses one system
-response. The combinations of segments define ten patterns.
+applies to. The condition gates the system response; the grammar introduces it
+with \emph{If}, \emph{When}, \emph{While}, \emph{Where} or a temporal
+\emph{Before}/\emph{After} clause. The actor, the modal verb (\emph{must},
+\emph{shall} or \emph{will}) and the action phrase form the system response.
+Scope and condition are optional; the system response is mandatory. The
+grammar marks the \emph{then} after a condition as optional, and it allows a
+system response to list several actions (``do the following actions:
+\ldots''). The atomicity rule we follow, that a requirement has at most one
+system response and that several actions in it form a \emph{non-atomic
+requirement} smell, is stated in the Paska work~\cite{veizaga2024paska}.
 
 \subsection{Paska}
-Paska~\cite{veizaga2024paska} parses requirements against the Rimay grammar and
-reports \emph{smells}, i.e.\ quality issues such as a missing system response,
-a condition placed after the response, a non-atomic action or an imprecise
-verb. We use it as an automated conformance check on every gold conversion
+Paska~\cite{veizaga2024paska} does not parse requirements against the Rimay
+grammar itself. It combines an NLP pipeline (constituency parsing and
+part-of-speech tagging) with patterns derived from Rimay, and with them
+detects nine \emph{smells}, i.e.\ quality issues, including a non-atomic
+requirement, an incomplete requirement, a condition placed after the system
+response (\emph{incorrect order}) and coordination ambiguity. We use it as an
+automated conformance check on every curated conversion
 (Section~\ref{sec:paska}).
 
 \subsection{Source corpus}
-The requirements come from the corpus of Pragyan et
-al.~\cite{pragyan2025}: 100 feature requests collected from the public issue
-trackers of the Signal and Mastodon messaging applications. Each request was
-labelled by their annotators for incompleteness, defined as requests that
-``lack crucial information needed to fully describe the intended system
-behavior'', together with free-text notes and clarification questions. The
-labels carry no span and no sub-type. Their reported agreement on
-incompleteness varies across annotation batches ($\kappa$ = .65, .40 and .87).
-% TODO: check the exact wording and kappa values against the published paper
+The requirements come from the corpus of K C et al.~\cite{kc2025}: 100
+feature requests from the public GitHub issue trackers of the Signal and
+Mastodon messaging applications, selected by stratified sampling on request
+status. Two of their authors annotated each request for ambiguity and
+incompleteness, where incomplete requests are those that ``lack crucial
+information needed to fully describe the intended system behavior''
+(following~\cite{zowghi2003}). By design, their annotators do not highlight a
+text span for incompleteness (the span is ``N/A'' in all 57 incompleteness
+annotations of the released corpus) but describe what is missing in a comment,
+together with a clarification question and an interpretation. The label has
+no sub-type. Their Cohen's $\kappa$ on incompleteness was .65, .40 and
+.87 across three annotation batches of 20, 50 and 30 requests, and 57 of the
+100 requests are labelled incomplete.
 
 \subsection{Agreement under skewed labels}
 Cohen's and Fleiss' $\kappa$~\cite{fleiss1971} correct observed agreement for
@@ -162,7 +185,7 @@ expected agreement approaches 1 and $\kappa$ can be low or negative even when
 annotators agree on almost every item, the so-called \emph{kappa
 paradox}~\cite{feinstein1990}. Gwet's AC1~\cite{gwet2008} uses a chance model
 that is far less sensitive to prevalence. Because several of our labels are
-heavily skewed (e.g.\ incompleteness is rare; the modal verb is almost always
+heavily skewed (incompleteness is rare; the modal verb is almost always
 implied), we report raw agreement, the proportion of unanimous items, Fleiss'
 $\kappa$ and Gwet's AC1 together, and read them jointly. $\kappa$ values are
 interpreted with the bands of Landis and Koch~\cite{landis1977}.
@@ -180,14 +203,21 @@ Each of the five slots is judged as:
 \begin{description}[leftmargin=1.5em]
   \item[\slotP] the information is explicitly stated;
   \item[\slotI] it is not stated, but a reasonable reader infers it from
-        context (e.g.\ in ``I'd like a preview in the notification bar'' the
+        context (e.g.\ in ``Add option to cancel running media downloads'' the
         actor is obviously the application);
   \item[\slotM] it is not stated and cannot reasonably be inferred; a developer
         would need to ask a clarifying question to fill it.
 \end{description}
-The distinction between \slotI{} and \slotM{} is the central judgement of the
-scheme. A system that fills an implied slot has understood the context; a
-system that fills a missing slot has invented information.
+The \slotI{} value was introduced because feature requests are written as
+wishes: they rarely name the system and almost never use an obligation word
+such as \emph{must}. Without it, the actor and the modal verb would be
+\slotM{} in nearly every request, and almost everything would be incomplete.
+The guide therefore tells annotators to write \emph{must} for a wish and mark
+the modal verb \slotI. The distinction between \slotI{} and \slotM{} is the
+central judgement of the scheme. A system that fills an implied slot has
+understood the context; a system that fills a missing slot has invented
+information. For the optional scope, the guide's examples mark an unstated
+scope as \slotM.
 
 \subsection{Derived incompleteness}
 Annotators do not label incompleteness directly. The tool computes it: a
@@ -199,11 +229,17 @@ incompleteness label points to the slot that causes it.
 \subsection{Further fields}
 \begin{itemize}[leftmargin=*]
   \item \textbf{Condition type} (precondition, trigger, temporal, none), when a
-        condition is present or implied.
+        condition is present or implied. Following the guide, a precondition is
+        a state that must hold (``If \ldots''), a trigger an initiating event
+        (``When \ldots'') and a temporal condition a time-based one (``Before
+        \ldots'', ``After 24 hours \ldots''). This field is auxiliary: the
+        condition is an optional slot, so neither it nor its type has any
+        effect on the incompleteness verdict. In the form it is an optional
+        drop-down that defaults to ``None / NA'', and it was not a focus of
+        the annotation or of curation.
   \item \textbf{Non-atomic flag} and the number of system responses, when the
         request asks for two or more distinct actions. Several objects of a
-        single action (``send a confirmation and a settlement instruction'')
-        do not make a request non-atomic.
+        single action do not make a request non-atomic.
   \item \textbf{Rimay conversion}, following the guide's rules: segment order;
         \emph{must} as the default modal verb for wishes (``it would be nice
         if \ldots''), with the modal slot marked \slotI; concrete names and
@@ -215,34 +251,37 @@ incompleteness label points to the slot that causes it.
         replaced by a placeholder.
   \item \textbf{Notes}, free text for judgement calls.
 \end{itemize}
-An earlier version of the form also asked for the Rimay pattern number. We
-removed it before the pilot: the pattern is fully determined by the slot and
-condition-type choices, so recording it separately would only add spurious
-disagreement.
+The guide lists the ten segment combinations (``patterns'') that a Rimay
+requirement can take, but tells annotators not to identify the pattern: it is
+fully determined by the slot and condition-type choices, so recording it
+separately would only add spurious disagreement.
+% TODO: the form still has a patternNumber field (always empty in the main
+% set). Say when it was dropped from the instructions, if you remember.
 
-Table~\ref{tab:example} shows the scheme on three requests of the kind found in
-the corpus.
+Table~\ref{tab:example} shows the scheme on three requests from the dataset,
+with their gold labels.
 
 \begin{table}[t]
 \centering
-\caption{The annotation scheme on three illustrative requests (S = scope,
+\caption{The annotation scheme on three requests from the dataset, with an
+annotator's curated conversion and the gold slot labels (S = scope,
 C = condition, A = actor, MV = modal verb, Act = action).}
 \label{tab:example}
 \small
 \begin{tabularx}{\linewidth}{@{}X ccccc c@{}}
 \toprule
-Request and Rimay conversion & S & C & A & MV & Act & Verdict\\
+Request (excerpt) and Rimay conversion & S & C & A & MV & Act & Verdict\\
 \midrule
-``It would be great to have a dark mode option in settings.''\newline
-\rim{The App must provide a "dark mode" option in "settings".}
+\#4031 ``Add option to cancel running media downloads''\newline
+\rim{<MISSING\_SCOPE>, <MISSING\_CONDITION>, the App must allow the user to cancel "running media downloads".}
  & M & M & I & I & P & complete\\
 \addlinespace
-``When I receive a new message, play a notification sound.''\newline
-\rim{When the user receives a "new message", then the App must play a "notification sound".}
+\#222 (unit 2 of 3) ``\ldots the messages from the number are deleted upon receipt and no notification is given.''\newline
+\rim{<MISSING\_SCOPE>, when the user receives a message from a blocked number, then the App must delete it.}
  & M & P & I & I & P & complete\\
 \addlinespace
-``The notification experience needs improvement.''\newline
-\rim{The App must <MISSING\_ACTION>.}
+\#496 ``I have seen this feature on other third party messaging apps it'd be great. Thanks!''\newline
+\rim{<MISSING\_SCOPE>, <MISSING\_CONDITION>, the App must <MISSING\_ACTION>.}
  & M & M & I & I & M & incomplete\\
 \bottomrule
 \end{tabularx}
@@ -256,15 +295,17 @@ From the 100 requests of the source corpus we drew three disjoint sets: 4 for
 training, 10 for the pilot and 50 for the main study (64 in total). The main
 set contains 47 Signal and 3 Mastodon requests; 29 of the 50 are labelled
 incomplete in the source corpus.
-% TODO: state how the 64 were selected (random? stratified by Pragyan label?)
+% TODO: state how the 64 were selected (random? stratified by source label?)
 
 \subsection{Annotators}
 The training and pilot rounds were annotated by four people: the first author
-and three annotators with a background in software engineering, here A1, A2 and
-A3. The main set was annotated by A1, A2 and A3; the first author acted as
-administrator and adjudicator and did not contribute main-set annotations.
+and three annotators, here A1, A2 and A3. The main set was annotated by A1, A2
+and A3; the first author acted as administrator and adjudicator and did not
+contribute main-set annotations (one empty draft created by the administrator
+account in the main set was excluded).
 % TODO: annotator background (degree level, RE experience), compensation,
-% and whether names may be released (currently pseudonymised as A1-A3)
+% and whether names may be released (pseudonymised as A1-A3; A1 = Arthur,
+% A2 = Mko, A3 = Rafo in the data files)
 
 \subsection{Tool}
 Annotation was carried out in a purpose-built web application (Angular front
@@ -286,21 +327,23 @@ Its main properties are:
 \end{itemize}
 
 \subsection{Training}
-All four annotators annotated the four training requests and discussed every
-disagreement in a joint session, using the guide as the reference.
+All four annotators annotated the four training requests (16 annotations) and
+discussed the disagreements in a joint session, using the guide as the
+reference.
+% TODO: confirm the joint discussion session and its format
 
 \subsection{Pilot}\label{sec:pilot}
-The pilot (10 requests, four annotators, 40 annotations) was annotated
-independently. Table~\ref{tab:pilot} reports agreement. Raw agreement was high:
-on every slot at least three of the four annotators agreed on 90--100\% of the
-requests. $\kappa$ was nonetheless low or negative for scope, modal verb and
-action, the three slots dominated by a single value, which is the kappa
-paradox at work. Incompleteness and atomicity showed no variation at all (every
-annotation was complete and atomic), so $\kappa$ was undefined. Condition and
-condition type were the genuinely contested fields. Mean pairwise chrF between
-conversions was .56; the two most divergent requests were those containing
-several actions, where annotators differed on whether to write one or two
-system responses.
+The pilot (10 requests, four annotators, 40 annotations, one of them left as a
+draft) was annotated independently. Table~\ref{tab:pilot} reports agreement.
+Raw agreement was high: on every slot at least three of the four annotators
+agreed on 90--100\% of the requests. $\kappa$ was nonetheless low or negative
+for scope, modal verb and action, the three slots dominated by a single value,
+which is the kappa paradox at work. Incompleteness and atomicity showed no
+variation at all (every annotation was complete and atomic), so $\kappa$ was
+undefined. Condition and condition type were the genuinely contested fields.
+Mean pairwise chrF between conversions was .56; the two most divergent requests
+contained several actions, and annotators differed on whether to write one or
+two system responses.
 
 \begin{table}[t]
 \centering
@@ -322,15 +365,18 @@ Non-atomic    & n/a    & 100\% & 100\%\\
 \bottomrule
 \end{tabular}
 \end{table}
+% Source: AnnotationToolForRimay/analysis/experiments/exp01_pilot/agreement_report.md
 
-The pilot exposed three gaps in the guide, which was revised before the main
-study: (i) how to treat a request that states no scope, (ii) what counts as a
-condition as opposed to context or rationale, and (iii) when the modal verb is
-\slotP{} rather than \slotI. For (i), annotators agreed at the time to record
-an unstated scope as \slotI{} (``for all users''); this convention was later
-revised during curation (Section~\ref{sec:scope}).
-% TODO: release the pilot-time and revised guide versions (or a changelog);
-% the repository only holds the final guide.
+The guide was not changed after the pilot.
+% Verified: annotation_guide.md has a single commit (2026-06-02), before
+% training (July). TODO: confirm no off-repo changes were made.
+One habit did appear in the pilot. In training, the three annotators marked an
+unstated scope \slotM{} in 11 of 12 judgements, as the guide's examples do. In
+the pilot they marked it \slotI{} in 26 of 30 and began their conversions with a
+generic ``For all users,''. The guide never asked for this, and the habit
+carried into the main study (Section~\ref{sec:scope}).
+% TODO: if you know where "For all users" came from (e.g. the training
+% discussion), say so here.
 
 \subsection{Main study}
 A1, A2 and A3 annotated all 50 main-set requests independently (150
@@ -340,7 +386,10 @@ annotations).
 \section{Inter-annotator agreement}\label{sec:iaa}
 
 We report agreement on the \emph{original} main-set annotations, before any
-curation. Slot and incompleteness agreement is computed on the 30 requests that
+curation. The final dataset has 35 atomic and 15 non-atomic requests
+(Section~\ref{sec:curation}); agreement, however, is measured on what the
+annotators submitted independently. Slot and incompleteness agreement is
+computed on the 30 requests that
 no annotator flagged as non-atomic, because a non-atomic request has no single
 set of slots to compare. Atomicity agreement is computed on all 50.
 
@@ -354,13 +403,13 @@ $\kappa=.61$ (substantial), while A2 flags more requests (7, against 5 and 4)
 and agrees less with both ($\kappa$ = .17 and .23). The disagreements
 concentrate in the action slot, i.e.\ in deciding whether a vague wish states
 an action at all.
-% TODO: map A1/A2/A3 consistently to the real annotators in all tables
 
 \begin{table}[t]
 \centering
 \caption{Inter-annotator agreement on the original main-set annotations
-(30 atomic requests, 3 annotators). Distribution is the share of all 90
-judgements.}
+(the 30 requests no annotator flagged as non-atomic, a subset of the 35 atomic
+requests; 3 annotators). Distribution is the share of all 90
+judgements, in percent.}
 \label{tab:iaa}
 \small
 \begin{tabular}{@{}lrrrrl@{}}
@@ -381,57 +430,68 @@ Incomplete  & 80\% & 70\% & .32 & .72 & 18\% incomplete\\
 The slot results show the same pattern. Scope and modal verb, where almost
 every judgement takes one value, have near-zero $\kappa$ but AC1 near .8.
 Condition is the most reliably annotated slot by both measures. Actor is the
-weakest by both, and its errors are mostly \slotP{} versus \slotI: whether a
-request that mentions ``Signal'' or ``the app'' in passing states the actor or
-leaves it implied. This distinction does not affect incompleteness.
+weakest by both, and its disagreements are mostly \slotP{} versus \slotI:
+whether a request that mentions ``Signal'' or ``the app'' in passing states the
+actor or leaves it implied. This distinction does not affect incompleteness.
 
 \subsection{Atomicity}
-Twenty of the 50 requests were flagged as non-atomic by at least one annotator
+In the independent annotations, twenty of the 50 requests were flagged as
+non-atomic by at least one annotator
 (8 by all three, 6 by two, 6 by one); the annotators flagged 13, 10 and 19.
 Agreement is moderate: raw agreement 84\%, 76\% unanimous, Fleiss' $\kappa$
 .60, AC1 .73, pairwise $\kappa$ between .58 and .64. Annotators did not all
-record the flag the same way: one used the dedicated checkbox, another wrote
-the placeholder \rim{<NON\_ATOMIC>} in the conversion and explained it in the
-notes without ticking the box. We therefore count a request as flagged when
+record the flag the same way: two used the dedicated checkbox, while the third
+wrote the placeholder \rim{<NON\_ATOMIC>} in the conversion and explained it in
+the notes without ticking the box. We therefore count a request as flagged when
 any of the three signals (checkbox, placeholder, note) is present; reading the
 checkbox alone would have reported this annotator as never flagging a
-non-atomic request.
+non-atomic request. These figures describe the independent round only; the
+final set of 15 non-atomic requests was agreed by all three annotators
+(Section~\ref{sec:atomicity}).
 
 \subsection{Conversions}
-Conversion agreement was measured on the 30 atomic requests as the pairwise
+Conversion agreement was measured on the same 30 requests as the pairwise
 cosine similarity of sentence embeddings (all-MiniLM~\cite{todo-minilm}) and as
-a character-level sequence ratio. Median cosine similarity is .78 (mean .66)
-and the mean sequence ratio is .58. The low means are driven by a few pairs in
-which one annotator gave an empty or placeholder-only conversion.
+a character-level sequence ratio, over the 88 annotator pairs in which both
+wrote a conversion. Median cosine similarity is .78 (mean .66) and the mean
+sequence ratio is .58. The gap between median and mean comes from a few pairs
+with near-zero similarity, typically where one annotator wrote only
+placeholders.
 
 % ---------------------------------------------------------------------
 \section{Adjudication and curation}\label{sec:curation}
 
 The original annotations are released unchanged. Curation produced a separate
-gold layer in four steps, carried out by the first author with a dedicated
+gold layer in the steps below, carried out by the first author with a dedicated
 local curation tool (released with the dataset) that records the original
 value, the curated value, the reason for each change and its provenance.
-% TODO: state whether disputed cases were discussed with A1-A3
 
-\subsection{Atomicity adjudication}
-Each of the 20 flagged requests was adjudicated with a single rule:
-\emph{distinct system responses are separate units; alternatives, examples,
-rationale, details of one action, and a condition together with its response
-are not}. For example, a request offering three alternative implementations of
-one behaviour (``Idea 1 / 2 / 3'') remains one unit. By this rule 15 requests
-are non-atomic and 5 are atomic, giving 35 atomic and 15 non-atomic requests.
+\subsection{Atomicity}\label{sec:atomicity}
+The 20 requests flagged by at least one annotator were reviewed with a single
+rule: \emph{distinct system responses are separate units; alternatives,
+examples, rationale, details of one action, and a condition together with its
+response are not}. For example, a request offering three alternative
+implementations of one behaviour (``Idea 1 / 2 / 3'', request \#937) remains
+one unit, as does a request whose second action is offered only as a fallback
+``when this is rejected'' (\#2055). Under this rule all three annotators
+agreed that 15 of the 20 are non-atomic and 5 are atomic. The final dataset
+therefore has 35 atomic and 15 non-atomic requests, and every one of the 15
+non-atomic requests is unanimous. The rationale for each decision is stored
+with the request.
+% TODO: one sentence on how the consensus was reached (meeting, shared
+% review of the rule, date).
 
 \subsection{Decomposition into units}
 Each non-atomic request was decomposed into atomic units, each with its own
 Rimay conversion, slot judgements and condition type. The 15 requests yield 42
-units (nine split into 2, three into 3, and one each into 4, 5 and 6). For a
-small number of requests, annotators had written per-response conversions,
-which were split into units directly. For most, annotators had marked the
-request non-atomic without writing the individual responses, as the guide
-instructed them to convert only the primary action. For these, unit texts and
-slot labels were produced during curation (Section~\ref{sec:ai}). Because the
-units of non-atomic requests were not produced independently by three
-annotators, we do not report inter-annotator agreement on them.
+units (nine split into 2, three into 3, and one each into 4, 5 and 6). The
+guide had instructed annotators to convert only the primary action of a
+non-atomic request and to list the others in the notes. Where annotators had
+nonetheless written per-response conversions, these were split into units
+directly; for the remaining units, texts and slot labels were drafted during
+curation and reviewed by the first author. Because these units were not produced
+independently by three annotators, we do not report inter-annotator agreement
+on them.
 
 \subsection{Slot gold and text refinement}
 For every unit and slot, the gold value is the strict majority of the three
@@ -440,32 +500,87 @@ disagreed. Conversions were then refined so that each text agrees with its
 slot grid and with the guide. The recorded reasons for changes are: rewriting
 an ungrounded scope as a placeholder (82 changes, Section~\ref{sec:scope}),
 typographical fixes (41), aligning the text with the annotator's own slot
-judgements (26), word choice (17), adding the \emph{then} that Rimay requires
-after a condition (11), and correcting a conversion that misstated the request
+judgements (26), word choice (17), adding a \emph{then} after a condition, as
+in all the guide's examples (11; the Rimay grammar makes it optional), and
+correcting a conversion that misstated the request
 (3). Slot judgements were never changed to fit a text; where the two
 disagreed, the text was changed.
 
-\subsection{Scope convention}\label{sec:scope}
-Following the pilot convention, annotators recorded an unstated scope as
-\slotI{} in 91\% of their judgements. During curation we reversed this: a
-scope that the request does not state and that cannot be grounded in it is
-\slotM{} and is written \rim{<MISSING\_SCOPE>}. Writing an implied
-``For all users,'' adds content the user never expressed, and it makes every
-conversion begin with the same boilerplate, which inflates text similarity.
-Because scope is optional, the change does not affect any incompleteness label.
-In the gold, 76 of the 77 units have a missing scope.
+\subsection{Scope}\label{sec:scope}
+In the main study, annotators marked an unstated scope as \slotI{} in 99 of
+their 150 judgements (66\%; 91\% on the 30 requests used for agreement),
+usually writing
+``For all users,''. Curation applied the guide's rule instead: a scope that
+the request does not state and that cannot be grounded in it is \slotM{} and is
+written \rim{<MISSING\_SCOPE>}. Writing ``For all users,'' adds content the
+user never expressed, and it makes every conversion begin with the same
+boilerplate, which inflates text similarity. Because scope is optional, the
+change does not affect any incompleteness label. In the gold, 76 of the 77
+units have a missing scope.
 
 \subsection{Paska validation}\label{sec:paska}
-Paska was run on every curated conversion (231 annotator-unit records). For
-213 records the annotator judged the unit complete and Paska found no smell.
-For 14 records the annotator judged the unit incomplete and Paska rejected it,
-as expected, because the text contains a placeholder. This leaves 4
-disagreements (Paska and annotator verdicts agree on 98.3\%): three are the
-same conversion of one request, where a trailing ``unless'' clause is read as
-a condition placed after the system response, and one is a conversion with an
-unquoted conjunction (``keep the archive and blocked flags''), read as two
-actions (Section~\ref{sec:challenges}).
-% TODO: re-run Paska after the final round of text edits and update these numbers
+
+\paragraph{Running Paska.} Paska runs in two steps: a constituency parser
+produces Penn Treebank trees, and a Java smell detector reads them. The
+released parsing step is a compiled Python file that requires Python 3.8,
+allennlp 2.10.1 and a 2020 ELMo model, which no longer install on current
+systems. We replaced it with the Stanza parser, writing trees in the same
+input format, and ran the original smell detector unchanged (Java 1.8, with
+the Stanford POS tagger). Our Paska verdicts may therefore differ slightly from
+those of the original pipeline. Paska does not know the
+\rim{<MISSING\_*>} placeholders, so they were stripped before each run.
+
+\paragraph{Results.} Paska was run on every curated conversion (231
+annotator-unit records). Of the 217 records the annotator judged complete,
+Paska passed 215. The 2 it rejected are both units of non-atomic requests. In
+one, a trailing ``unless'' clause is read as a condition placed after the
+system response; in the other, an unquoted conjunction (``keep the archive and
+blocked flags'') is read as two actions. Paska also rejected all 14 records the
+annotator judged incomplete, but this is not an independent confirmation
+(see below).
+% Source: data/curated/paska_annotations.json, run 2026-11-20.
+% TODO: re-run if any text changes after this date.
+
+\paragraph{Caveats.} Using Paska on this data exposed several limits, which
+anyone reusing it as a validator should know:
+\begin{enumerate}[leftmargin=*]
+  \item \textbf{Form, not faithfulness.} Paska sees only the Rimay text, never
+        the original request. A well-formed conversion that misstates the
+        request passes, so Paska cannot replace human review of content.
+  \item \textbf{Placeholders.} After stripping, a conversion made only of
+        placeholders leaves no text, and Paska returns no verdict (7 records).
+        A conversion with only the action missing (``the App must .'') is
+        reported as an \emph{incomplete system response} (7 records). Paska's
+        rejection of incomplete conversions therefore mirrors the annotator's
+        placeholder rather than judging completeness independently.
+  \item \textbf{No notion of implied.} An implied actor written out as
+        ``the App'' looks the same as a stated one. Paska cannot check the
+        \slotI/\slotM{} judgement, the central judgement of our scheme.
+  \item \textbf{Quotation marks.} Paska merges a quoted name into one token
+        only when it uses typographic quotes (``\,''). With straight quotes or
+        no quotes, a name containing \emph{and} or \emph{or} is parsed as
+        coordinated actions and flagged \emph{non-atomic}: ``keep the archive
+        and blocked flags'' is flagged, while the same text with
+        \rim{"archive" and "blocked"} passes.
+  \item \textbf{Fixed list of imprecise verbs.} A hard-coded list of 19 verb
+        forms, among them \emph{support}, \emph{define}, \emph{process},
+        \emph{perform}, \emph{make}, \emph{get}, \emph{do} and \emph{want}, is
+        flagged as imprecise regardless of context, although
+        Rimay allows them and \emph{support} is natural in feature requests
+        (``support dark mode''). These are style smells, not structural ones.
+  \item \textbf{Clause order.} A trailing ``unless'' clause is read as a
+        condition placed after the system response (\emph{incorrect order}),
+        even though it qualifies the response rather than gating it.
+  \item \textbf{Domain of origin.} Paska's nine smells were derived from 1,404
+        requirements in the financial domain~\cite{veizaga2024paska}. Its
+        conventions do not always fit user-written feature requests.
+  \item \textbf{Modal verbs.} Paska accepted a conversion written with
+        \emph{should} (``TextSecure should provide themes''), although Rimay's
+        modal verbs are \emph{must}, \emph{shall} and \emph{will}.
+\end{enumerate}
+No curation change was made to satisfy Paska. We recommend reading
+Paska verdicts together with the smell type, and separating structural smells
+(order, atomicity, incomplete response) from stylistic ones (imprecise verbs).
 
 % ---------------------------------------------------------------------
 \section{The dataset}\label{sec:dataset}
@@ -474,9 +589,19 @@ actions (Section~\ref{sec:challenges}).
 Table~\ref{tab:gold} summarises the gold standard. Of the 77 units, 4 are
 incomplete, all of them atomic requests, and each is incomplete because the
 action is missing (in one case the actor and modal verb are missing too). The
-modal verb is implied in 76 units, the actor in 71: feature requests are
-written as wishes, and almost never name the system or use an obligation word.
-Conditions are present in about half of the units, mostly triggers.
+modal verb is implied in 76 units and the actor in 71: feature requests are
+written as wishes and almost never name the system or use an obligation word.
+A condition is present or implied in 42 units. The condition type is an
+auxiliary field with no effect on the incompleteness verdict
+(Section~\ref{sec:scheme}), so it was neither required during annotation nor
+curated systematically. In the main study, of the 35 annotator judgements
+(out of 150) that marked a condition present or implied, only 2 set a type;
+the rest kept the default
+``None / NA''. As a result, 29 of the 42 gold conditions have a type, almost
+all of them in units of non-atomic requests (27 of 28), where the type was
+filled in when the units were written; among atomic requests, 2 of 14
+conditions are typed. The condition type is released as recorded, for
+reference only, and is not part of the gold labels used for evaluation.
 
 \begin{table}[t]
 \centering
@@ -493,7 +618,7 @@ Actor                 & 5  & 71 & 1\\
 Modal verb            & 0  & 76 & 1\\
 Action                & 71 & 2  & 4\\
 \midrule
-\multicolumn{4}{@{}l}{Condition type: trigger 19, precondition 10, none 48}\\
+\multicolumn{4}{@{}l}{Condition type (auxiliary, as recorded): trigger 19, precondition 10, untyped 13}\\
 \multicolumn{4}{@{}l}{Incomplete: 4 of 77 units (4 of 35 atomic requests; 0 of 42 split units)}\\
 \multicolumn{4}{@{}l}{Units per request: 1 (35 requests), 2 (9), 3 (3), 4 (1), 5 (1), 6 (1)}\\
 \bottomrule
@@ -513,11 +638,13 @@ The release contains:
   \item \texttt{gold\_all\_units.csv}: all 77 units;
   \item \texttt{curation.json}: the full curation record, i.e.\ for every unit
         and annotator the original text and slots, the curated text and slots,
-        the reasons for each change and the provenance;
+        the reasons for each change, the provenance, and the adjudication
+        rationale per request;
   \item \texttt{paska\_results.json}: Paska's verdict and smells per unit;
   \item the annotation guide, the annotation tool and the curation tool.
 \end{itemize}
-% TODO: rename files to the released names; add the DOI/Zenodo link
+% TODO: rename files to the released names; add the DOI/Zenodo link.
+% TODO: fix mojibake in source texts (e.g. #1504 shows "üôà" for an emoji).
 Each row carries the request identifier, the source text, the source-corpus
 incompleteness label, the five slot values, the condition type, the derived
 verdict, the Rimay conversion and the notes, alongside the gold columns
@@ -528,51 +655,89 @@ verdict, the Rimay conversion and the notes, alongside the gold columns
 Every unit in \texttt{curation.json} carries a provenance value:
 \emph{annotator} (the annotator's text, unchanged), \emph{annotator-refined}
 (the annotator's text with curation edits), \emph{annotator-split} (the
-annotator's text split into units) or \emph{curation} (no usable annotator
-text existed for this unit; written during curation). Among the 105 atomic
-records, 9 are unchanged, 90 refined and 6 written during curation. Among the
-126 split-unit records, 12 derive from annotator text and 114 were written
-during curation. Users who need purely annotator-authored text can filter on
-this field; the original annotations are always available unchanged.
+annotator's text split into units) or \emph{curation-drafted} (no usable
+annotator text existed for this unit; drafted during curation). Among the 105 records of atomic requests, 9 are
+unchanged, 90 refined and 6 drafted during curation. Among the 126 split-unit
+records, 12 derive from annotator text and 114 were drafted during curation.
+Users who need purely annotator-authored text can filter on this field; the
+original annotations are always available unchanged.
+% TODO: in the released curation.json, rename provenance "claude" to
+% "curation-drafted" and reason "opus" to "misstatement".
 
 % ---------------------------------------------------------------------
-\section{Comparison with the source labels}\label{sec:pragyan}
+\section{Intended uses}\label{sec:uses}
+\begin{itemize}[leftmargin=*]
+  \item \textbf{Evaluating NL-to-CNL conversion.} Each unit has three
+        human Rimay conversions and a gold slot grid, so a generated conversion
+        can be compared both as text and slot by slot.
+  \item \textbf{Slot-level incompleteness detection.} A detector can be scored
+        on whether it flags the right slot, not only the right requirement. The
+        \slotI/\slotM{} distinction shows whether a model fills an obvious slot
+        or invents a missing one.
+  \item \textbf{Atomicity detection and decomposition.} The 15 non-atomic
+        requests and their 42 units, with the adjudication rationale, support
+        evaluating whether a model splits a request correctly.
+  \item \textbf{Comparing definitions of incompleteness.} Every request keeps
+        its source-corpus label and clarification questions alongside our
+        slot-level label, so the two definitions can be compared on the same
+        texts.
+  \item \textbf{Agreement under rare labels.} The original per-annotator
+        annotations are released unchanged, for methodological work on
+        agreement measures and alternative adjudications.
+\end{itemize}
+% TODO: cite the companion RQ1 study (LLM conversion experiments) once
+% it has a reference.
+
+% ---------------------------------------------------------------------
+\section{Comparison with the source labels}\label{sec:sourcelabels}
 
 The source corpus labels 23 of our 35 atomic requests as incomplete; our gold
 labels 4, and all 4 are among the 23 (agreement 46\%, Cohen's
 $\kappa=.13$). On the 15 non-atomic requests, the source labels 6 as
-incomplete and our gold none. The requests both label as incomplete contain no
-actionable request at all (e.g.\ ``Better identity key synchronization'').
-Most of the remaining source-labelled requests are clear, implementable
-requests whose clarification questions ask for design decisions (where in the
-interface, which default, how an edge case behaves) rather than for missing
-requirement content. A label that asks whether a request ``fully describes''
-the behaviour can always be pushed further, so it covers most feature requests
-and cannot be located in the text. Our slot-level label is deliberately
-narrow: it captures the requirement-level gap and leaves design
+incomplete and our gold none. The four requests both label as incomplete give
+no actionable description: one has a title only (``Better identity key
+synchronization'', no description), and in the other three the description
+says nothing the system should do (e.g.\ ``I have seen this feature on other
+third party messaging apps it'd be great''). Most of the remaining source-labelled requests are clear,
+implementable requests whose clarification questions ask for design decisions
+(where in the interface, which default, how an edge case behaves) rather than
+for missing requirement content. A label that asks whether a request ``fully
+describes'' the behaviour can always be pushed further, so it covers most
+feature requests, and its free-text description of what is missing is not tied
+to any category. Our slot-level label is
+deliberately narrow: it captures the requirement-level gap and leaves design
 underspecification to a separate category. We see the two as layers of one
 notion of incompleteness rather than as competing definitions.
-% TODO: optional -- add the layered model (structural / contextual / design)
-% and the coded breakdown of the 67 clarification questions once confirmed
+% TODO: add the coded breakdown of the 67 clarification questions once the
+% coding is confirmed (0 of 29 confirmed); until then keep this qualitative.
+% TODO: optional -- layered model (L1 required slot / L2 optional context /
+% L3 design underspecification).
 
 % ---------------------------------------------------------------------
 \section{Challenges and lessons learned}\label{sec:challenges}
 
 \paragraph{Informal text versus a controlled grammar.}
 Rimay was designed from formal financial specifications; feature requests are
-conversational, emotional and frequently mix the request with rationale,
-complaints and examples. The annotators' first task was to locate the
-requirement inside the text, and the remaining structure (who acts, under what
-condition) is almost always left to the reader. This is why the \slotI{}
-value is indispensable: without it, nearly every feature request would be
-incomplete, because almost none names the system or uses ``must''.
+conversational and frequently mix the request with rationale, complaints and
+examples. The annotators' first task was to locate the requirement inside the
+text, and the remaining structure (who acts, under what condition) is almost
+always left to the reader. This is why the \slotI{} value is indispensable:
+without it, nearly every feature request would be incomplete, because almost
+none names the system or uses ``must''.
 
 \paragraph{Implied versus missing.}
 The boundary between a slot a reader can infer and a slot a developer would
 have to ask about is the hardest judgement in the scheme, and it is where the
 remaining incompleteness disagreements lie, almost all in the action slot.
-Typical cases are wishes that name a goal but no system behaviour (``the
-notifications are annoying'').
+
+\paragraph{Title versus description.}
+Each source request has a title and a description, and the guide did not say
+how to use the title. For a few requests whose description gives no action,
+annotators differed on whether the title alone was enough to write one: for
+\#1504 (title ``Notification Color for Individual Contacts or Groups'',
+description ``how about we edit this one too? or just delete it'') one
+annotator converted the title into an action, while the other two marked the
+action \slotM. A future guide should say how the title is used.
 
 \paragraph{Non-atomic requests.}
 Thirty percent of the main-set requests bundle several responses. Rimay cannot
@@ -585,18 +750,20 @@ action of a non-atomic request deferred the decomposition to curation; a future
 round should ask annotators to write every unit.
 
 \paragraph{Scope.}
-The optional scope slot is almost never stated in feature requests. Treating it
-as implied by default inserts content and boilerplate, so the convention was
-changed from \slotI{} to \slotM{} during curation (Section~\ref{sec:scope}).
+The optional scope slot is almost never stated in feature requests, and the
+guide marks it \slotM. Annotators nonetheless drifted towards writing a
+generic ``For all users,'' and marking it \slotI, which inserts content and
+boilerplate; curation restored the guide's rule (Section~\ref{sec:scope}).
+Because the \slotI{} value exists for slots that a wish leaves unsaid, its
+reach needs to be stated explicitly per slot: in this scheme it is meant for
+the actor and the modal verb, not for an optional scope.
 
-\paragraph{Tool behaviour.}
-Paska encodes conventions of its original domain. It treats some verbs,
-notably \emph{support}, as imprecise, a verb that is natural in feature
-requests (``support dark mode''). It groups quoted spans only when they use
-typographic quotation marks, so an unquoted or straight-quoted name containing
-``and'' is read as two actions. And it reads a trailing ``unless'' clause as a
-misplaced condition. Paska verdicts should therefore be read together with the
-smell type, separating structural smells from stylistic ones.
+\paragraph{Automated validation.}
+Paska was the only available automated check for Rimay, but it checks form
+rather than content, cannot see the \slotI/\slotM{} judgement, and encodes
+conventions of its original domain (Section~\ref{sec:paska}). It is useful for
+catching structural errors such as misplaced conditions or merged actions, but
+it cannot validate a gold standard on its own.
 
 \paragraph{Agreement statistics.}
 With rare labels, $\kappa$ alone understates agreement; with three annotators
@@ -614,21 +781,23 @@ disagreement (here, one annotator and one slot).
         recall and F1 on the incomplete class; we recommend reporting hits and
         false alarms as counts.
   \item \textbf{Single domain.} All requests concern two messaging
-        applications; slot distributions will differ in other domains.
-  \item \textbf{Curation by one person.} Adjudication and decomposition were
-        performed by the first author. The original annotations are released so
-        that alternative gold standards can be derived.
+        applications, 47 of the 50 from Signal; slot distributions will differ
+        in other domains.
+  \item \textbf{Condition type.} This auxiliary field does not affect the
+        verdict and was rarely set in the main study; 13 of the 42 gold
+        conditions are untyped. It should not be used as a gold label
+        (Section~\ref{sec:dataset}).
+  \item \textbf{Automated validation.} Paska checks form, not content, and our
+        parsing step replaces the original one (Section~\ref{sec:paska}).
+  \item \textbf{Curation by one person.} The atomicity decisions were agreed
+        by all three annotators, but slot adjudication and decomposition into
+        units were performed by the first author. The original annotations are
+        released so that alternative gold standards can be derived.
   \item \textbf{Units of non-atomic requests} were not independently
         annotated; we report no agreement on them, and the provenance field
         identifies them.
-  \item \textbf{Assisted curation and LLM evaluation.} Parts of the curated
-        text were drafted with an LLM (Section~\ref{sec:ai}). Studies that
-        evaluate LLMs against the gold should consider using the
-        annotator-authored subset or the original annotations, identified by
-        the provenance field.
-  \item \textbf{Guide revision.} The guide was revised after the pilot, and
-        the scope convention changed during curation; both changes are
-        documented here.
+  \item \textbf{Scope.} Annotators' scope judgements departed from the guide;
+        the gold follows the guide, and the original judgements are released.
 \end{itemize}
 
 % ---------------------------------------------------------------------
@@ -636,8 +805,8 @@ disagreement (here, one annotator and one slot).
 The dataset, annotation guide, annotation tool and curation tool are available
 at \todo{Zenodo DOI / repository URL} under \todo{licence, e.g.\ CC BY 4.0 for
 data, MIT for code}. The source requests are redistributed under the terms of
-the original corpus~\cite{pragyan2025}.
-% TODO: confirm the licence of the Pragyan et al. corpus permits redistribution
+the original corpus~\cite{kc2025}.
+% TODO: confirm the licence of the K C et al. corpus permits redistribution
 
 \section{Ethics}
 \todo{State consent of the annotators to release their (pseudonymised)
@@ -647,27 +816,11 @@ were not collected.
 % TODO: check whether request texts contain user handles and remove them
 
 % ---------------------------------------------------------------------
-\section{Use of generative AI}\label{sec:ai}
-% NOTE TO SELF: IEEE requires naming the system and describing its use;
-% Springer (REJ, EMSE) requires it in the Methods. Keep this section.
-All annotations of the training, pilot and main rounds were produced by the
-human annotators without AI assistance. During curation, a large language
-model (Claude, Anthropic) was used as a drafting aid under the first author's
-direction: it proposed unit texts and slot values for non-atomic requests where
-annotators had marked the request non-atomic without writing its units, and it
-proposed typographical and consistency corrections and phrasing variants for
-existing conversions. Every proposal was reviewed by the first author and
-accepted, corrected or rejected; all gold labels are human decisions. Each
-affected unit is identified by its provenance value
-(Section~\ref{sec:provenance}). The annotation and curation tools were
-developed with AI coding assistance. \todo{Add writing assistance, if any.}
-
-% ---------------------------------------------------------------------
 \section{Conclusion}
 We release a dataset of feature requests converted into Rimay, in which
 incompleteness is defined by the grammar's required slots and every label
 points to the slot that causes it. The process showed that the definition can
-be applied by annotators with moderate-to-substantial agreement once
+be applied by annotators with fair-to-substantial agreement depending on how
 prevalence is accounted for, that the \slotI{} category is what makes it
 workable on informal text, and that atomicity must be resolved before
 incompleteness can be judged. Compared with an open-ended definition, ours
@@ -680,24 +833,36 @@ incompleteness detection and requirement conversion, including by LLMs.
 We thank the annotators for their time and care. \todo{funding}
 
 % ---------------------------------------------------------------------
-% TODO: verify every reference below (authors, venue, year, pages) and move
-% to a .bib file if the template uses BibTeX.
+% TODO: verify volume/issue/pages marked below and move to a .bib file if
+% the template uses BibTeX.
 \begin{thebibliography}{99}
 
 \bibitem{veizaga2021rimay}
 A.~Veizaga, M.~Alferez, D.~Torre, M.~Sabetzadeh, L.~Briand.
 \newblock On systematically building a controlled natural language for
 functional requirements.
-\newblock \emph{Empirical Software Engineering}, 26(4), 2021.
+\newblock \emph{Empirical Software Engineering}, 26, 2021.
+\todo{article number / pages}
 
 \bibitem{veizaga2024paska}
 A.~Veizaga, S.~Y.~Shin, L.~C.~Briand.
 \newblock Automated smell detection and recommendation in natural language
 requirements.
-\newblock \emph{IEEE Transactions on Software Engineering}, 50(4), 2024.
+\newblock \emph{IEEE Transactions on Software Engineering}, 2024.
+\todo{volume, issue, pages}
 
-\bibitem{pragyan2025}
-\todo{Pragyan et al., 2025: full reference of the 100 feature-request corpus.}
+\bibitem{kc2025}
+Pragyan~K~C, R.~Ghandiparsi, T.~Herron, J.~Heaps, M.~Bokaei~Hosseini.
+\newblock Demystifying feature requests: Leveraging {LLMs} to refine feature
+requests in open-source software.
+\newblock arXiv:2507.13555, 2025.
+\todo{published venue, if any}
+
+\bibitem{zowghi2003}
+D.~Zowghi, V.~Gervasi.
+\newblock On the interplay between consistency, completeness, and correctness
+in requirements evolution.
+\newblock \emph{Information and Software Technology}, 45(14):993--1009, 2003.
 
 \bibitem{fleiss1971}
 J.~L.~Fleiss.

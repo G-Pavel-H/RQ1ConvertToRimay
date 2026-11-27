@@ -15,7 +15,6 @@ The task was three pieces of analysis on the 27 runs: the anomalies, the contrib
   - The prompt never says what "implied" means, so Sonnet and Opus mark obvious actors and modal verbs as missing.
   - Paska has quirks (quotes, a fixed verb list such as "support"), so its pass rate partly measures something else.
   - 3 replies were silent safety-classifier interruptions on harmless requests.
-- **If asked, "so what now?":** 5 targeted fixes, then re-run only the affected runs.
 
 ## 2. Contribution: a usable definition of incompleteness, and a cheap model is enough (file 02)
 
@@ -25,9 +24,7 @@ The task was three pieces of analysis on the 27 runs: the anomalies, the contrib
   - "Implied" is essential: feature requests almost never name the actor or say "must". Without it, nearly everything is incomplete, which is exactly what the bigger models did.
   - Haiku ties Sonnet and Opus on conversion quality (at the human ceiling), is the best-calibrated detector of both incompleteness and atomicity, and costs about ¼ of Opus.
   - For industry: a cheap triage step in which every flag names the missing slot and turns into a question for the requester.
-- **If asked about annotator agreement:**
-  - Incompleteness: κ .32 but 80% raw agreement and AC1 .72. The label is rare, which pulls κ down; disagreement sits in the action slot.
-  - Atomicity: κ .60, moderate.
+
 
 ## 3. Pragyan comparison: their definition is too vague to be useful (file 03)
 
@@ -42,7 +39,6 @@ The task was three pieces of analysis on the 27 runs: the anomalies, the contrib
   - L2: optional context is missing
   - L3: the design is underspecified (theirs)
 
-## Say before they ask
 
 - Only 4 gold-incomplete requirements, so F1 is unstable; I report hits and false alarms instead.
 - Haiku is the 4.5 generation and the others are 5.5. The costs are estimates.
