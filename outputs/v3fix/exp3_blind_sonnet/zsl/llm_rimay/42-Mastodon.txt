@@ -1,0 +1,1 @@
+The App must display a "timeline view of posts from different users" to the user.

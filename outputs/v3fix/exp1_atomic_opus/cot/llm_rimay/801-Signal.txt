@@ -1,0 +1,1 @@
+For <MISSING_SCOPE>, if <MISSING_CONDITION>, then the App must allow the user to mute the notifications of a "group or user" for "X minutes/hours".

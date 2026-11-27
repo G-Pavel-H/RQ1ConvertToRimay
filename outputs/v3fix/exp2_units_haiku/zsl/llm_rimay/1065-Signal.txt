@@ -1,0 +1,2 @@
+When the App starts for the first time and after the user sets the passphrase, then the App must prompt the user to specify the desired behaviour by selecting one of the following options: "only use push", "use SMS fallback", or "use as default SMS/MMS-App".
+When the user selects an option during the first-start behaviour prompt, then the App must display a pop-up that explains in simple words what the selected mode does.

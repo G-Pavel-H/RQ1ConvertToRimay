@@ -1,0 +1,1 @@
+The App must restore the old text-based smileys.

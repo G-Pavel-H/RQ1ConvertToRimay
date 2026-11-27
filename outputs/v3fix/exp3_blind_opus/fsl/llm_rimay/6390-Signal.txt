@@ -1,0 +1,1 @@
+<MISSING_SCOPE>, if a "Signal message" has been sent to the server and is not delivered to the recipient after a "timeout", then the App must show a "lack of delivery" notification to the sender that offers to resend the message via "insecure SMS".

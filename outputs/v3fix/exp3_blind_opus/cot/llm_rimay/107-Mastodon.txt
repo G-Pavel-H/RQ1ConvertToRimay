@@ -1,0 +1,1 @@
+For each image in a post, <MISSING_CONDITION>, the App must display an indicator showing whether an "image description" is available to the user.

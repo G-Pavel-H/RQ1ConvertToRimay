@@ -1,0 +1,2 @@
+<MISSING_SCOPE>, when the App receives a message from a user-specified phone number, then the App must delete the message upon receipt.
+<MISSING_SCOPE>, when the App deletes a message from a user-specified phone number, then the App must not show a notification.

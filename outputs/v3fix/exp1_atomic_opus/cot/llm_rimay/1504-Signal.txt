@@ -1,0 +1,1 @@
+For each individual contact and each group, <MISSING_CONDITION>, then the App must allow the user to set a "notification color".

@@ -1,0 +1,1 @@
+For <MISSING_SCOPE>, while a "media download" is running, then the App must provide an "option to cancel the running media download" to the user.

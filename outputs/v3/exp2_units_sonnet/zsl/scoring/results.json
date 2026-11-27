@@ -1,0 +1,2441 @@
+{
+  "run": "v3/exp2_units_sonnet/zsl",
+  "strategy": "zsl",
+  "task": "units",
+  "units": {
+    "alignment": "max summed similarity to the annotators' units (cosine, seq_ratio fallback)",
+    "requirements": 15,
+    "exactCount": 15,
+    "expectedUnits": 42,
+    "returnedUnits": 42,
+    "reordered": 2,
+    "nonAtomicDetection": {
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "perRequirement": [
+      {
+        "reqId": "1055-Signal",
+        "expected": 2,
+        "returned": 2,
+        "mapping": {
+          "1": 1,
+          "2": 2
+        },
+        "reordered": false,
+        "missingGoldUnits": [],
+        "extraLlmUnits": []
+      },
+      {
+        "reqId": "1692-Signal",
+        "expected": 2,
+        "returned": 2,
+        "mapping": {
+          "1": 1,
+          "2": 2
+        },
+        "reordered": false,
+        "missingGoldUnits": [],
+        "extraLlmUnits": []
+      },
+      {
+        "reqId": "6390-Signal",
+        "expected": 2,
+        "returned": 2,
+        "mapping": {
+          "1": 1,
+          "2": 2
+        },
+        "reordered": false,
+        "missingGoldUnits": [],
+        "extraLlmUnits": []
+      },
+      {
+        "reqId": "222-Signal",
+        "expected": 3,
+        "returned": 3,
+        "mapping": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "reordered": false,
+        "missingGoldUnits": [],
+        "extraLlmUnits": []
+      },
+      {
+        "reqId": "1065-Signal",
+        "expected": 2,
+        "returned": 2,
+        "mapping": {
+          "1": 1,
+          "2": 2
+        },
+        "reordered": false,
+        "missingGoldUnits": [],
+        "extraLlmUnits": []
+      },
+      {
+        "reqId": "328-Signal",
+        "expected": 5,
+        "returned": 5,
+        "mapping": {
+          "1": 2,
+          "2": 3,
+          "3": 4,
+          "4": 1,
+          "5": 5
+        },
+        "reordered": true,
+        "missingGoldUnits": [],
+        "extraLlmUnits": []
+      },
+      {
+        "reqId": "6111-Signal",
+        "expected": 3,
+        "returned": 3,
+        "mapping": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "reordered": false,
+        "missingGoldUnits": [],
+        "extraLlmUnits": []
+      },
+      {
+        "reqId": "226-Signal",
+        "expected": 2,
+        "returned": 2,
+        "mapping": {
+          "1": 1,
+          "2": 2
+        },
+        "reordered": false,
+        "missingGoldUnits": [],
+        "extraLlmUnits": []
+      },
+      {
+        "reqId": "4821-Signal",
+        "expected": 2,
+        "returned": 2,
+        "mapping": {
+          "1": 1,
+          "2": 2
+        },
+        "reordered": false,
+        "missingGoldUnits": [],
+        "extraLlmUnits": []
+      },
+      {
+        "reqId": "6362-Signal",
+        "expected": 4,
+        "returned": 4,
+        "mapping": {
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4
+        },
+        "reordered": false,
+        "missingGoldUnits": [],
+        "extraLlmUnits": []
+      },
+      {
+        "reqId": "6424-Signal",
+        "expected": 3,
+        "returned": 3,
+        "mapping": {
+          "1": 1,
+          "2": 2,
+          "3": 3
+        },
+        "reordered": false,
+        "missingGoldUnits": [],
+        "extraLlmUnits": []
+      },
+      {
+        "reqId": "7567-Signal",
+        "expected": 2,
+        "returned": 2,
+        "mapping": {
+          "1": 1,
+          "2": 2
+        },
+        "reordered": false,
+        "missingGoldUnits": [],
+        "extraLlmUnits": []
+      },
+      {
+        "reqId": "802-Signal",
+        "expected": 6,
+        "returned": 6,
+        "mapping": {
+          "1": 2,
+          "2": 1,
+          "3": 4,
+          "4": 3,
+          "5": 6,
+          "6": 5
+        },
+        "reordered": true,
+        "missingGoldUnits": [],
+        "extraLlmUnits": []
+      },
+      {
+        "reqId": "5751-Signal",
+        "expected": 2,
+        "returned": 2,
+        "mapping": {
+          "1": 1,
+          "2": 2
+        },
+        "reordered": false,
+        "missingGoldUnits": [],
+        "extraLlmUnits": []
+      },
+      {
+        "reqId": "5904-Signal",
+        "expected": 2,
+        "returned": 2,
+        "mapping": {
+          "1": 1,
+          "2": 2
+        },
+        "reordered": false,
+        "missingGoldUnits": [],
+        "extraLlmUnits": []
+      }
+    ]
+  },
+  "anomalies": {
+    "counts": {},
+    "affected": 0,
+    "items": [],
+    "kinds": {
+      "empty": "no Rimay line in the response",
+      "truncated": "the response hit the token limit",
+      "paska_error": "Paska failed on the conversion",
+      "no_block": "no <rimay> answer block (older readers used)",
+      "unclosed_block": "the <rimay> block was not closed",
+      "text_outside": "text outside the answer block",
+      "dropped_lines": "non-Rimay lines inside the answer, removed",
+      "extra_lines": "more than one Rimay line for an atomic conversion",
+      "non_atomic_flag": "the model flagged an atomic requirement <NON_ATOMIC>",
+      "split_atomic": "an atomic requirement returned as several units",
+      "merged_non_atomic": "a non-atomic requirement returned as one unit",
+      "count_mismatch": "returned a different number of units than the gold"
+    }
+  },
+  "scored_at": "2026-11-27T00:03:49+00:00",
+  "gold_csv": "data/curated/gold_units.csv",
+  "meta": {
+    "run_id": "v3/exp2_units_sonnet/zsl",
+    "strategy": "zsl",
+    "task": "units",
+    "model": "claude-sonnet-5-5",
+    "temperature": 0.0,
+    "max_tokens": 1024,
+    "n_fsl_examples": null,
+    "gold_csv": "data/curated/gold_units.csv",
+    "backend": "subscription",
+    "created_at": "2026-10-25T02:04:31+00:00",
+    "n_processed": 15,
+    "n_skipped": 0,
+    "skipped_ids": [],
+    "v3": {
+      "rerun": [
+        "1055-Signal",
+        "4821-Signal",
+        "5904-Signal",
+        "6111-Signal",
+        "802-Signal"
+      ],
+      "kept": 10,
+      "paska_requoted_units": 16,
+      "paska_verdict_changed": 2
+    }
+  },
+  "counts": {
+    "gold": 42,
+    "converted": 42,
+    "evaluated": 42,
+    "skipped": 0,
+    "skipped_ids": []
+  },
+  "field_accuracy": {
+    "n": 42,
+    "per_slot": {
+      "scope": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 42,
+        "tn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support_gold_missing": 42
+      },
+      "condition": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 14,
+        "tn": 28,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support_gold_missing": 14
+      },
+      "actor": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 42,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support_gold_missing": 0
+      },
+      "modalVerb": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 42,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support_gold_missing": 0
+      },
+      "action": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 42,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support_gold_missing": 0
+      }
+    },
+    "micro": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "macro": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "implied_analysis": {
+      "overall": {
+        "n_implied": 84,
+        "llm_filled": 84,
+        "llm_flagged_missing": 0,
+        "fill_rate": 1.0
+      },
+      "per_slot": {
+        "scope": {
+          "n_implied": 0,
+          "llm_filled": 0,
+          "llm_flagged_missing": 0,
+          "fill_rate": 0.0
+        },
+        "condition": {
+          "n_implied": 0,
+          "llm_filled": 0,
+          "llm_flagged_missing": 0,
+          "fill_rate": 0.0
+        },
+        "actor": {
+          "n_implied": 42,
+          "llm_filled": 42,
+          "llm_flagged_missing": 0,
+          "fill_rate": 1.0
+        },
+        "modalVerb": {
+          "n_implied": 42,
+          "llm_filled": 42,
+          "llm_flagged_missing": 0,
+          "fill_rate": 1.0
+        },
+        "action": {
+          "n_implied": 0,
+          "llm_filled": 0,
+          "llm_flagged_missing": 0,
+          "fill_rate": 0.0
+        }
+      }
+    },
+    "missing_analysis": {
+      "overall": {
+        "n_missing": 56,
+        "llm_flagged_missing": 0,
+        "llm_silently_filled": 56,
+        "flag_rate": 0.0
+      },
+      "per_slot": {
+        "scope": {
+          "n_missing": 42,
+          "llm_flagged_missing": 0,
+          "llm_silently_filled": 42,
+          "flag_rate": 0.0
+        },
+        "condition": {
+          "n_missing": 14,
+          "llm_flagged_missing": 0,
+          "llm_silently_filled": 14,
+          "flag_rate": 0.0
+        },
+        "actor": {
+          "n_missing": 0,
+          "llm_flagged_missing": 0,
+          "llm_silently_filled": 0,
+          "flag_rate": 0.0
+        },
+        "modalVerb": {
+          "n_missing": 0,
+          "llm_flagged_missing": 0,
+          "llm_silently_filled": 0,
+          "flag_rate": 0.0
+        },
+        "action": {
+          "n_missing": 0,
+          "llm_flagged_missing": 0,
+          "llm_silently_filled": 0,
+          "flag_rate": 0.0
+        }
+      }
+    },
+    "overall_verdict": {
+      "confusion": {
+        "both_incomplete": 0,
+        "llm_incomplete_gold_complete": 0,
+        "gold_incomplete_llm_complete": 0,
+        "both_complete": 42
+      },
+      "agreement_rate": 1.0,
+      "n": 42,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "conversion_quality": {
+    "similarity": {
+      "llm_vs_human": {
+        "seq_ratio": {
+          "n": 126,
+          "mean": 0.6431504403854257,
+          "median": 0.6734253875968992,
+          "min": 0.25787965616045844,
+          "max": 0.9418604651162791,
+          "std": 0.15087456129276208
+        },
+        "jaccard": {
+          "n": 126,
+          "mean": 0.4787791443476517,
+          "median": 0.5,
+          "min": 0.07692307692307693,
+          "max": 1.0,
+          "std": 0.1803424220422704
+        },
+        "cosine": {
+          "n": 126,
+          "mean": 0.8017730355182705,
+          "median": 0.8273878642090771,
+          "min": 0.3818135026315516,
+          "max": 0.9853643969792574,
+          "std": 0.13035410698201144
+        },
+        "n_pairs": 126,
+        "n_evaluated": 42,
+        "n_skipped_no_humans": 0,
+        "skipped_req_ids": []
+      },
+      "human_human": {
+        "seq_ratio": {
+          "n": 126,
+          "mean": 0.7862386783012172,
+          "median": 0.7988095238095239,
+          "min": 0.25396825396825395,
+          "max": 0.9914529914529915,
+          "std": 0.12843232241194286
+        },
+        "jaccard": {
+          "n": 126,
+          "mean": 0.6065561631533409,
+          "median": 0.5857843137254902,
+          "min": 0.2777777777777778,
+          "max": 1.0,
+          "std": 0.15744038315224002
+        },
+        "cosine": {
+          "n": 126,
+          "mean": 0.8886825011658506,
+          "median": 0.8925989456979146,
+          "min": 0.6548950340781206,
+          "max": 0.9967079810150642,
+          "std": 0.07737314360678352
+        },
+        "n_pairs": 126
+      }
+    },
+    "paska": {
+      "n": 42,
+      "n_passed": 38,
+      "n_failed": 4,
+      "n_error": 0,
+      "n_scored": 42,
+      "pass_rate": 0.9047619047619048,
+      "pass_rate_llm_complete": 0.9047619047619048,
+      "by_llm_verdict": {
+        "llm_complete": {
+          "n": 42,
+          "n_passed": 38,
+          "n_failed": 4,
+          "n_scored": 42,
+          "pass_rate": 0.9047619047619048
+        },
+        "llm_incomplete": {
+          "n": 0,
+          "n_passed": 0,
+          "n_failed": 0,
+          "n_scored": 0,
+          "pass_rate": null
+        }
+      },
+      "n_with_smells": 4,
+      "smell_frequency": {
+        "Passive voice": 2,
+        "Non-atomic requirement": 2
+      }
+    },
+    "embedding": {
+      "available": true,
+      "model": "all-minilm"
+    }
+  },
+  "requirements": [
+    {
+      "reqId": "1055-Signal#1",
+      "nl_text": "Request Number - 1055 | Request Title - drafts should be marked and moved to top of list  | Request Description - the message drafts should be automatically moved to the top of the message-list and be marked somehow, i.e. get another color or a text \"Draft\"",
+      "human_rimays": [
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must automatically move the \"message drafts\" to the top of the \"message list\".",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must automatically move the message drafts to the top of the list.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must automatically move the \"message drafts\" to the top of the list."
+      ],
+      "llm_rimay": "The App must automatically move the message drafts to the top of the message-list.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "missing",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": false,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.9091555085741132,
+        "seq_ratio_max": 0.9418604651162791,
+        "jaccard_mean": 0.9444444444444445,
+        "jaccard_max": 1.0,
+        "cosine_mean": 0.9404825259885726,
+        "cosine_max": 0.9853643969792574
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "1055-Signal#2",
+      "nl_text": "Request Number - 1055 | Request Title - drafts should be marked and moved to top of list  | Request Description - the message drafts should be automatically moved to the top of the message-list and be marked somehow, i.e. get another color or a text \"Draft\"",
+      "human_rimays": [
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must visually mark the \"message drafts\", such as with a different color or a \"Draft\" label.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must mark the \"message drafts\", with a different color or a \"Draft\" label.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must highlight \"message drafts\", for example with a distinct colour or a \"Draft\" tag."
+      ],
+      "llm_rimay": "The App must mark the message drafts by using \"another color or a text 'Draft'\".",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "missing",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": false,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.6741114685657514,
+        "seq_ratio_max": 0.7349397590361446,
+        "jaccard_mean": 0.4897292250233427,
+        "jaccard_max": 0.5882352941176471,
+        "cosine_mean": 0.9413115172334255,
+        "cosine_max": 0.9574770107812522
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "1692-Signal#1",
+      "nl_text": "Request Number - 1692 | Request Title - sms delivery report: show received time in message details | Request Description - when a sms delivery report is received, the time the other user received the message (afaik the done date ) should be saved and it should be possible to view it in message details. This way one could see when the other user received the message (not only that is was received). edit: if someone can give me a hint where to look/start in the code to implement this, I'd try to make a pull request (but I just glanced through the code and cannot find a starting point ... maybe it's simply too late already ;-))",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when user receives SMS delivery report, then the App must save the time the message was actually received.",
+        "<MISSING_SCOPE>, when the App receives an \"SMS delivery report\", then the App must save the time at which the recipient received the message.",
+        "<MISSING_SCOPE>, when the App receives an \"SMS delivery report\", then the App must save the time at which the user received the message."
+      ],
+      "llm_rimay": "When the System receives an \"SMS delivery report\", then the System shall save the \"time the other user received the message\".",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.7485971764801177,
+        "seq_ratio_max": 0.8211382113821138,
+        "jaccard_mean": 0.6071428571428571,
+        "jaccard_max": 0.65,
+        "cosine_mean": 0.8604158630148522,
+        "cosine_max": 0.8754227978204298
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "1692-Signal#2",
+      "nl_text": "Request Number - 1692 | Request Title - sms delivery report: show received time in message details | Request Description - when a sms delivery report is received, the time the other user received the message (afaik the done date ) should be saved and it should be possible to view it in message details. This way one could see when the other user received the message (not only that is was received). edit: if someone can give me a hint where to look/start in the code to implement this, I'd try to make a pull request (but I just glanced through the code and cannot find a starting point ... maybe it's simply too late already ;-))",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when user receives SMS delivery report, then the App must show that time in the message details.",
+        "<MISSING_SCOPE>, when the App receives an \"SMS delivery report\", the App must show the saved \"received time\" in the \"message details\".",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must show the saved \"received time\" in the \"message details\"."
+      ],
+      "llm_rimay": "When the System receives an \"SMS delivery report\", then the System shall allow the user to view the \"time the other user received the message\" in the \"message details\".",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.6229101242124642,
+        "seq_ratio_max": 0.7317073170731707,
+        "jaccard_mean": 0.4166666666666667,
+        "jaccard_max": 0.5,
+        "cosine_mean": 0.7935336254924826,
+        "cosine_max": 0.8696079006312127
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "6390-Signal#1",
+      "nl_text": "Request Number - 6390 | Request Title - Notify sender if Signal message has been sent but not delivered to recipient after some time | Request Description - I have:   searched open and closed issues for duplicates  read https://github.com/WhisperSystems/Signal-Android/wiki/Submitting-useful-bug-reports  Bug description. Recipients who are registered for Signal may not be able to receive secure signal messages due to reasons such as:  temporary unavailability of internet access (e.g. prepay plans with hard data caps; otherwise intermittent data connectivity) permanent unavailability having uninstalled Signal without first unregistering Neither of these are apparent to the sender, and sending a Signal message results in the message sitting on the server for some undefined length of time. The sender does not get notified that while their message has been sent to the server, it has not been delivered to the recipient, leading to frustration once the fact is discovered ( #6377 , #2285 (comment) etc). The status is available in conversation UI in the form of one tick vs two ticks, but this requires the sender to explicitly check back in the conversation UI. It would improve the user experience if a signal message that was sent but not delivered after some timeout (minutes?) triggered a \"lack of delivery\" notification on the senders phone along the lines of \"Your secure message to YYY could not be delivered after N minutes. Would you like to resend via insecure SMS?\" This way it is up to the user to explicitly fall back to the less secure protocol. (This notification proposal is orthogonal to but complementary to the ability of Signal to better remember the per-contact preference of transport channel suggested in #2285 , #845 (comment) etc. It would also serve as an easier to implement and more secure alternative to automatically falling back to SMS as suggested in #678 , #2847 , #3074 , #4009 , #5001 )",
+      "human_rimays": [
+        "<MISSING_SCOPE>, if the recipient does not receive a sent \"Signal message\" within a timeout, then the App must notify the \"sender\".",
+        "<MISSING_SCOPE>, if the recipient does not receive a sent \"Signal message\" within a \"timeout\", then the App must notify the \"sender\".",
+        "<MISSING_SCOPE>, if the recipient has not received a sent \"Signal message\" after a \"timeout\", then the System must alert the \"sender\"."
+      ],
+      "llm_rimay": "When a Signal message has been sent but not delivered to the recipient after a timeout, the Signal application shall send a \"lack of delivery notification\" to the sender's phone.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.3901189377379854,
+        "seq_ratio_max": 0.4013605442176871,
+        "jaccard_mean": 0.30009775171065495,
+        "jaccard_max": 0.3548387096774194,
+        "cosine_mean": 0.8359464250324589,
+        "cosine_max": 0.8502573455849595
+      },
+      "paska_passed": false,
+      "paska_smells": [
+        {
+          "segment_id": "6390-Signal__1_9",
+          "smell": "Passive voice",
+          "value": "Passive voice in the condition."
+        }
+      ]
+    },
+    {
+      "reqId": "6390-Signal#2",
+      "nl_text": "Request Number - 6390 | Request Title - Notify sender if Signal message has been sent but not delivered to recipient after some time | Request Description - I have:   searched open and closed issues for duplicates  read https://github.com/WhisperSystems/Signal-Android/wiki/Submitting-useful-bug-reports  Bug description. Recipients who are registered for Signal may not be able to receive secure signal messages due to reasons such as:  temporary unavailability of internet access (e.g. prepay plans with hard data caps; otherwise intermittent data connectivity) permanent unavailability having uninstalled Signal without first unregistering Neither of these are apparent to the sender, and sending a Signal message results in the message sitting on the server for some undefined length of time. The sender does not get notified that while their message has been sent to the server, it has not been delivered to the recipient, leading to frustration once the fact is discovered ( #6377 , #2285 (comment) etc). The status is available in conversation UI in the form of one tick vs two ticks, but this requires the sender to explicitly check back in the conversation UI. It would improve the user experience if a signal message that was sent but not delivered after some timeout (minutes?) triggered a \"lack of delivery\" notification on the senders phone along the lines of \"Your secure message to YYY could not be delivered after N minutes. Would you like to resend via insecure SMS?\" This way it is up to the user to explicitly fall back to the less secure protocol. (This notification proposal is orthogonal to but complementary to the ability of Signal to better remember the per-contact preference of transport channel suggested in #2285 , #845 (comment) etc. It would also serve as an easier to implement and more secure alternative to automatically falling back to SMS as suggested in #678 , #2847 , #3074 , #4009 , #5001 )",
+      "human_rimays": [
+        "<MISSING_SCOPE>, if the recipient does not receive a sent \"Signal message\" within a \"timeout\", then the App must provide the \"sender\" an option to resend the message via insecure SMS.",
+        "<MISSING_SCOPE>, if the recipient does not receive a sent \"Signal message\" within a \"timeout\", then the App must allow the \"sender\" an option to resend the message via \"insecure SMS\".",
+        "<MISSING_SCOPE>, if the recipient does not receive a sent \"Signal message\" within a timeout, then the App must offer the \"sender\" an option to resend the message via \"insecure SMS\"."
+      ],
+      "llm_rimay": "When a Signal message has been sent but not delivered to the recipient after a timeout, the Signal application shall ask the sender whether to \"resend the message via insecure SMS\".",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.5110195453456975,
+        "seq_ratio_max": 0.5187319884726225,
+        "jaccard_mean": 0.411764705882353,
+        "jaccard_max": 0.4117647058823529,
+        "cosine_mean": 0.9051912566481232,
+        "cosine_max": 0.9157059457080934
+      },
+      "paska_passed": false,
+      "paska_smells": [
+        {
+          "segment_id": "6390-Signal__2_13",
+          "smell": "Passive voice",
+          "value": "Passive voice in the condition."
+        }
+      ]
+    },
+    {
+      "reqId": "222-Signal#1",
+      "nl_text": "Request Number - 222 | Request Title - Feature: Blocking | Request Description - Blocking by user-specified phone number, via something like an email filter rule where the messages from the number are deleted upon receipt and no notification is given.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user block a user-specified phone number.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user block a user-specified \"phone number\".",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to block any \"phone number\" that the user specifies."
+      ],
+      "llm_rimay": "The System shall block messages from a user-specified phone number.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "missing",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": false,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.5990172881308004,
+        "seq_ratio_max": 0.6917293233082706,
+        "jaccard_mean": 0.4259259259259259,
+        "jaccard_max": 0.5,
+        "cosine_mean": 0.7134593175485926,
+        "cosine_max": 0.7255537922825636
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "222-Signal#2",
+      "nl_text": "Request Number - 222 | Request Title - Feature: Blocking | Request Description - Blocking by user-specified phone number, via something like an email filter rule where the messages from the number are deleted upon receipt and no notification is given.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when the App receives a message from a \"blocked number\", then the App must delete the message.",
+        "<MISSING_SCOPE>, when the user receives a message from a blocked number, then the App must delete it.",
+        "<MISSING_SCOPE>, when a message arrives from a \"blocked number\", then the App must remove that message."
+      ],
+      "llm_rimay": "When the System receives a message from a blocked phone number, then the System shall delete the message upon receipt.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.7140527323653654,
+        "seq_ratio_max": 0.7757009345794392,
+        "jaccard_mean": 0.5048503611971104,
+        "jaccard_max": 0.5882352941176471,
+        "cosine_mean": 0.7105593824296433,
+        "cosine_max": 0.7610478729916677
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "222-Signal#3",
+      "nl_text": "Request Number - 222 | Request Title - Feature: Blocking | Request Description - Blocking by user-specified phone number, via something like an email filter rule where the messages from the number are deleted upon receipt and no notification is given.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when the App receives a message from a \"blocked number\", then the App must not show a \"notification\".",
+        "<MISSING_SCOPE>, when the user receives a message from a blocked number, then the App must not show a notification.",
+        "<MISSING_SCOPE>, when a message arrives from a \"blocked number\", then the App must not display any \"notification\" for it."
+      ],
+      "llm_rimay": "When the System receives a message from a blocked phone number, then the System shall not send a notification.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.7613669672355119,
+        "seq_ratio_max": 0.8285714285714286,
+        "jaccard_mean": 0.5482013113592061,
+        "jaccard_max": 0.6111111111111112,
+        "cosine_mean": 0.7076187336698029,
+        "cosine_max": 0.7382404655183947
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "1065-Signal#1",
+      "nl_text": "Request Number - 1065 | Request Title - Ask for desired behaviour on first start | Request Description - Would it be possible to ask the user during the first start of the app (right before/after setting the passphrase), to specify the desired behaviour:  only use push use SMS fallback use as default SMS/MMS-App Probably even add a \"what does that mean?\" button which opens a pop-up that explains (in simple words) what every mode does. This would go a long way in making the app more friendly for the less tech-enthusiastic users and those, who don't want to crawl through the settings-menu. edit: corrected formatting.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when the user starts the App for the first time, then the App must ask the user to choose between \"only use push\" / \"use SMS fallback\" / \"use as default SMS/MMS app\".",
+        "<MISSING_SCOPE>, when the user starts the App for the first time, then the App must provide the user a choice between \"only use push\" / \"use SMS fallback\" / \"use as default SMS/MMS app\".",
+        "<MISSING_SCOPE>, when the user starts the App for the first time, then the App must allow the user to choose between \"only use push\" / \"use SMS fallback\" / \"use as default SMS/MMS app\"."
+      ],
+      "llm_rimay": "When the user starts the app for the first time, the app shall ask the user to specify the desired behaviour from the options \"only use push\", \"use SMS fallback\" and \"use as default SMS/MMS-App\".",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.7989542444843263,
+        "seq_ratio_max": 0.8154269972451791,
+        "jaccard_mean": 0.567828451365715,
+        "jaccard_max": 0.6206896551724138,
+        "cosine_mean": 0.9662815366890896,
+        "cosine_max": 0.972285562121429
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "1065-Signal#2",
+      "nl_text": "Request Number - 1065 | Request Title - Ask for desired behaviour on first start | Request Description - Would it be possible to ask the user during the first start of the app (right before/after setting the passphrase), to specify the desired behaviour:  only use push use SMS fallback use as default SMS/MMS-App Probably even add a \"what does that mean?\" button which opens a pop-up that explains (in simple words) what every mode does. This would go a long way in making the app more friendly for the less tech-enthusiastic users and those, who don't want to crawl through the settings-menu. edit: corrected formatting.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when the user presses the \"what does that mean?\" button, then the App must show a \"pop-up\" that explains each mode.",
+        "<MISSING_SCOPE>, when the user taps the what does that mean? button, then the App must open a pop-up describing every mode.",
+        "<MISSING_SCOPE>, when the user presses the \"what does that mean?\" button, then the App must explain each mode in a \"pop-up\"."
+      ],
+      "llm_rimay": "When the user starts the app for the first time, the app shall display a \"what does that mean?\" button that opens a pop-up explaining what every mode does.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.6134223017470614,
+        "seq_ratio_max": 0.6539923954372624,
+        "jaccard_mean": 0.482363315696649,
+        "jaccard_max": 0.5185185185185185,
+        "cosine_mean": 0.8480864499778678,
+        "cosine_max": 0.8830979964058067
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "328-Signal#1",
+      "nl_text": "Request Number - 328 | Request Title - Feature request: Sending dummy short messages | Request Description - TextSecure could mask meaningful communication between people by occasionally sending dummy random messages to random recipients at random times:  Recipients would be chosen randomly between contacts that knowingly use TextSecure, so it could be recognized as such after decryption and automatically discarded by recipient. \"Randomness\" should be tweaked to level-out the legitimate messages, spoiling the traffic analysis of traffic retention data, preventing to weigh connections in the deducted social network graph or guessing sleeping/activity patterns. People often have many unused messages in their monthly quota, so those could easily be used with no extra cost, or they value their privacy more than some money. Sender would need to enable this feature (opt-in) and define desired quantity (eg max 100 dummy messages per month, 2 dummy messages for every legitimate one, max 500 messages total counting legitimate and dummy ones...). The feature would need to be aware of roaming (disabled by default, optionally enable) and battery level (do not send if bellow eg. 30%). http://en.wikipedia.org/wiki/Traffic_analysis#Countermeasures Possible extensions:  Recipients could be able to let their peers know, that they do not want to participate in this and do not want to receive messages for whatever reason (opt-out). Recipients could also be chosen randomly between other contacts (those not using TextSecure yet) to promote its use (default message) or a custom explanation by sender. Those messages would be in clear text. As this might be annoying it should be very limited (eg max 1 message to a single recipient per month, only during daytime...) to not be too intrusive spam. Dummy messages could contain other peer's phone numbers (random selection from those participating in dummy messaging, not just their contacts), never to be shown to user, just to send dummy messages to, to further mask the real social network. It would be tricky to opt-out later on once your number starts circulating, so opt-outs would need to be spread this way as well and by direct reply dummy message or by defining a TTL of each such number.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, if the user has enabled \"dummy messaging\", then the App must send \"dummy messages\" to random TextSecure contacts at random times.",
+        "<MISSING_SCOPE>, if the user has switched on dummy messaging, then the App must send dummy messages to randomly chosen TextSecure contacts at random intervals.",
+        "<MISSING_SCOPE>, if the user activates \"dummy messaging\", then the System must periodically send \"dummy messages\" at random moments to random \"TextSecure contacts\"."
+      ],
+      "llm_rimay": "TextSecure shall choose the recipients of the \"dummy messages\" randomly between \"contacts that knowingly use TextSecure\".",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.39367741506106285,
+        "seq_ratio_max": 0.43703703703703706,
+        "jaccard_mean": 0.1924223073648361,
+        "jaccard_max": 0.20689655172413793,
+        "cosine_mean": 0.7384824554512979,
+        "cosine_max": 0.7451161749958546
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "328-Signal#2",
+      "nl_text": "Request Number - 328 | Request Title - Feature request: Sending dummy short messages | Request Description - TextSecure could mask meaningful communication between people by occasionally sending dummy random messages to random recipients at random times:  Recipients would be chosen randomly between contacts that knowingly use TextSecure, so it could be recognized as such after decryption and automatically discarded by recipient. \"Randomness\" should be tweaked to level-out the legitimate messages, spoiling the traffic analysis of traffic retention data, preventing to weigh connections in the deducted social network graph or guessing sleeping/activity patterns. People often have many unused messages in their monthly quota, so those could easily be used with no extra cost, or they value their privacy more than some money. Sender would need to enable this feature (opt-in) and define desired quantity (eg max 100 dummy messages per month, 2 dummy messages for every legitimate one, max 500 messages total counting legitimate and dummy ones...). The feature would need to be aware of roaming (disabled by default, optionally enable) and battery level (do not send if bellow eg. 30%). http://en.wikipedia.org/wiki/Traffic_analysis#Countermeasures Possible extensions:  Recipients could be able to let their peers know, that they do not want to participate in this and do not want to receive messages for whatever reason (opt-out). Recipients could also be chosen randomly between other contacts (those not using TextSecure yet) to promote its use (default message) or a custom explanation by sender. Those messages would be in clear text. As this might be annoying it should be very limited (eg max 1 message to a single recipient per month, only during daytime...) to not be too intrusive spam. Dummy messages could contain other peer's phone numbers (random selection from those participating in dummy messaging, not just their contacts), never to be shown to user, just to send dummy messages to, to further mask the real social network. It would be tricky to opt-out later on once your number starts circulating, so opt-outs would need to be spread this way as well and by direct reply dummy message or by defining a TTL of each such number.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when the App receives a \"dummy message\", then the App must discard it automatically.",
+        "<MISSING_SCOPE>, when the App receives a dummy message, then the App must automatically throw it away.",
+        "<MISSING_SCOPE>, when a \"dummy message\" arrives, then the System must silently drop it."
+      ],
+      "llm_rimay": "When TextSecure decrypts a \"dummy message\", then TextSecure shall discard the \"dummy message\" automatically.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.5698240667312833,
+        "seq_ratio_max": 0.6804123711340206,
+        "jaccard_mean": 0.4326797385620915,
+        "jaccard_max": 0.5333333333333333,
+        "cosine_mean": 0.5245627966321723,
+        "cosine_max": 0.5457731630340792
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "328-Signal#3",
+      "nl_text": "Request Number - 328 | Request Title - Feature request: Sending dummy short messages | Request Description - TextSecure could mask meaningful communication between people by occasionally sending dummy random messages to random recipients at random times:  Recipients would be chosen randomly between contacts that knowingly use TextSecure, so it could be recognized as such after decryption and automatically discarded by recipient. \"Randomness\" should be tweaked to level-out the legitimate messages, spoiling the traffic analysis of traffic retention data, preventing to weigh connections in the deducted social network graph or guessing sleeping/activity patterns. People often have many unused messages in their monthly quota, so those could easily be used with no extra cost, or they value their privacy more than some money. Sender would need to enable this feature (opt-in) and define desired quantity (eg max 100 dummy messages per month, 2 dummy messages for every legitimate one, max 500 messages total counting legitimate and dummy ones...). The feature would need to be aware of roaming (disabled by default, optionally enable) and battery level (do not send if bellow eg. 30%). http://en.wikipedia.org/wiki/Traffic_analysis#Countermeasures Possible extensions:  Recipients could be able to let their peers know, that they do not want to participate in this and do not want to receive messages for whatever reason (opt-out). Recipients could also be chosen randomly between other contacts (those not using TextSecure yet) to promote its use (default message) or a custom explanation by sender. Those messages would be in clear text. As this might be annoying it should be very limited (eg max 1 message to a single recipient per month, only during daytime...) to not be too intrusive spam. Dummy messages could contain other peer's phone numbers (random selection from those participating in dummy messaging, not just their contacts), never to be shown to user, just to send dummy messages to, to further mask the real social network. It would be tricky to opt-out later on once your number starts circulating, so opt-outs would need to be spread this way as well and by direct reply dummy message or by defining a TTL of each such number.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user define the quantity of \"dummy messages\".",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to set how many dummy messages are sent.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user configure the number of \"dummy messages\"."
+      ],
+      "llm_rimay": "TextSecure shall allow the sender to enable the \"dummy messaging feature\" by \"opt-in\" and to define the \"desired quantity of dummy messages\".",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "missing",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": false,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.46056263860148783,
+        "seq_ratio_max": 0.5497630331753555,
+        "jaccard_mean": 0.20201825013419217,
+        "jaccard_max": 0.2608695652173913,
+        "cosine_mean": 0.6017914253433226,
+        "cosine_max": 0.6127070299184764
+      },
+      "paska_passed": false,
+      "paska_smells": [
+        {
+          "segment_id": "328-Signal__4_32",
+          "smell": "Non-atomic requirement",
+          "value": "The requirement has more than one action in the system response."
+        }
+      ]
+    },
+    {
+      "reqId": "328-Signal#4",
+      "nl_text": "Request Number - 328 | Request Title - Feature request: Sending dummy short messages | Request Description - TextSecure could mask meaningful communication between people by occasionally sending dummy random messages to random recipients at random times:  Recipients would be chosen randomly between contacts that knowingly use TextSecure, so it could be recognized as such after decryption and automatically discarded by recipient. \"Randomness\" should be tweaked to level-out the legitimate messages, spoiling the traffic analysis of traffic retention data, preventing to weigh connections in the deducted social network graph or guessing sleeping/activity patterns. People often have many unused messages in their monthly quota, so those could easily be used with no extra cost, or they value their privacy more than some money. Sender would need to enable this feature (opt-in) and define desired quantity (eg max 100 dummy messages per month, 2 dummy messages for every legitimate one, max 500 messages total counting legitimate and dummy ones...). The feature would need to be aware of roaming (disabled by default, optionally enable) and battery level (do not send if bellow eg. 30%). http://en.wikipedia.org/wiki/Traffic_analysis#Countermeasures Possible extensions:  Recipients could be able to let their peers know, that they do not want to participate in this and do not want to receive messages for whatever reason (opt-out). Recipients could also be chosen randomly between other contacts (those not using TextSecure yet) to promote its use (default message) or a custom explanation by sender. Those messages would be in clear text. As this might be annoying it should be very limited (eg max 1 message to a single recipient per month, only during daytime...) to not be too intrusive spam. Dummy messages could contain other peer's phone numbers (random selection from those participating in dummy messaging, not just their contacts), never to be shown to user, just to send dummy messages to, to further mask the real social network. It would be tricky to opt-out later on once your number starts circulating, so opt-outs would need to be spread this way as well and by direct reply dummy message or by defining a TTL of each such number.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, if the device is \"roaming\", then the App must not send \"dummy messages\" unless the user has enabled it.",
+        "<MISSING_SCOPE>, if the phone is roaming and the user has not allowed it, then the App must stop sending dummy messages.",
+        "<MISSING_SCOPE>, if the device is \"roaming\" and the user has not turned on \"dummy messages\" for roaming, then the System must not send any \"dummy messages\"."
+      ],
+      "llm_rimay": "TextSecure shall send \"dummy random messages\" to \"random recipients\" at \"random times\".",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.3512426900584795,
+        "seq_ratio_max": 0.3958333333333333,
+        "jaccard_mean": 0.10576923076923077,
+        "jaccard_max": 0.125,
+        "cosine_mean": 0.3926405545691784,
+        "cosine_max": 0.4091833478717793
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "328-Signal#5",
+      "nl_text": "Request Number - 328 | Request Title - Feature request: Sending dummy short messages | Request Description - TextSecure could mask meaningful communication between people by occasionally sending dummy random messages to random recipients at random times:  Recipients would be chosen randomly between contacts that knowingly use TextSecure, so it could be recognized as such after decryption and automatically discarded by recipient. \"Randomness\" should be tweaked to level-out the legitimate messages, spoiling the traffic analysis of traffic retention data, preventing to weigh connections in the deducted social network graph or guessing sleeping/activity patterns. People often have many unused messages in their monthly quota, so those could easily be used with no extra cost, or they value their privacy more than some money. Sender would need to enable this feature (opt-in) and define desired quantity (eg max 100 dummy messages per month, 2 dummy messages for every legitimate one, max 500 messages total counting legitimate and dummy ones...). The feature would need to be aware of roaming (disabled by default, optionally enable) and battery level (do not send if bellow eg. 30%). http://en.wikipedia.org/wiki/Traffic_analysis#Countermeasures Possible extensions:  Recipients could be able to let their peers know, that they do not want to participate in this and do not want to receive messages for whatever reason (opt-out). Recipients could also be chosen randomly between other contacts (those not using TextSecure yet) to promote its use (default message) or a custom explanation by sender. Those messages would be in clear text. As this might be annoying it should be very limited (eg max 1 message to a single recipient per month, only during daytime...) to not be too intrusive spam. Dummy messages could contain other peer's phone numbers (random selection from those participating in dummy messaging, not just their contacts), never to be shown to user, just to send dummy messages to, to further mask the real social network. It would be tricky to opt-out later on once your number starts circulating, so opt-outs would need to be spread this way as well and by direct reply dummy message or by defining a TTL of each such number.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, if the \"battery level\" is below a \"threshold\", then the App must not send \"dummy messages\".",
+        "<MISSING_SCOPE>, if the battery drops below a threshold, then the App must stop sending dummy messages.",
+        "<MISSING_SCOPE>, if the \"battery level\" falls under a set \"threshold\", then the System must not send \"dummy messages\"."
+      ],
+      "llm_rimay": "If the battery level is less than \"30%\", then TextSecure shall not send \"dummy messages\".",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.678271998716914,
+        "seq_ratio_max": 0.7362637362637363,
+        "jaccard_mean": 0.3899868247694334,
+        "jaccard_max": 0.5,
+        "cosine_mean": 0.7189552603161512,
+        "cosine_max": 0.7315011664866422
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "6111-Signal#1",
+      "nl_text": "Request Number - 6111 | Request Title - Wishlist: Possibility to delete images in gallery mode (and when opened) | Request Description - I have:   searched open and closed issues for duplicates  read https://github.com/WhisperSystems/Signal-Android/wiki/Submitting-useful-bug-reports  Feature description. When opening \"Image gallery\" (or lateron media gallery due to #5941 ) I would like to be able to multiselect images/media and delete them. And when opening an image/media, I would like to have the possibility to delete it in this opened view. Maybe putting this option behind a settings menu as the action bar already contains forward, save, All Images. (In Gallery mode only save). IMO there should be a dialog, if you really want to delete this (all the selected images).  One point to think about is the corresponding messaged (text). At the moment, it's only possible to delete the whole messagte (text + image/media) by selecting it right in the conversation. When deleting in the gallery mode or when opened, the corresponding text is not visible to the user, so maybe it should be contained (with a hint to the deleted image/media)? [Edit: Duplicate of #4242 ]",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when the user opens the \"image gallery\", then the App must let the user select multiple \"images/media\" and delete them.",
+        "<MISSING_SCOPE>, when the user is in the gallery, then the App must allow the user to pick several images or media files and delete them.",
+        "<MISSING_SCOPE>, when the user views the \"image gallery\", then the App must let the user multi-select \"images/media\" and remove them."
+      ],
+      "llm_rimay": "When the user opens the \"Image gallery\", the App must allow the user to select multiple \"images/media\" and delete the \"selected images/media\".",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.7649448565798376,
+        "seq_ratio_max": 0.8517110266159695,
+        "jaccard_mean": 0.5527536231884058,
+        "jaccard_max": 0.7,
+        "cosine_mean": 0.9378169443275,
+        "cosine_max": 0.9812155835182391
+      },
+      "paska_passed": false,
+      "paska_smells": [
+        {
+          "segment_id": "6111-Signal_u1_1",
+          "smell": "Non-atomic requirement",
+          "value": "The requirement has more than one action in the system response."
+        }
+      ]
+    },
+    {
+      "reqId": "6111-Signal#2",
+      "nl_text": "Request Number - 6111 | Request Title - Wishlist: Possibility to delete images in gallery mode (and when opened) | Request Description - I have:   searched open and closed issues for duplicates  read https://github.com/WhisperSystems/Signal-Android/wiki/Submitting-useful-bug-reports  Feature description. When opening \"Image gallery\" (or lateron media gallery due to #5941 ) I would like to be able to multiselect images/media and delete them. And when opening an image/media, I would like to have the possibility to delete it in this opened view. Maybe putting this option behind a settings menu as the action bar already contains forward, save, All Images. (In Gallery mode only save). IMO there should be a dialog, if you really want to delete this (all the selected images).  One point to think about is the corresponding messaged (text). At the moment, it's only possible to delete the whole messagte (text + image/media) by selecting it right in the conversation. When deleting in the gallery mode or when opened, the corresponding text is not visible to the user, so maybe it should be contained (with a hint to the deleted image/media)? [Edit: Duplicate of #4242 ]",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when the user opens an \"image/media\", then the App must let the user delete it.",
+        "<MISSING_SCOPE>, when the user has an image or media file open, then the App must allow the user to delete it.",
+        "<MISSING_SCOPE>, when the user views a single \"image/media\", then the App must provide a delete option for it."
+      ],
+      "llm_rimay": "When the user opens an \"image/media\", the App must allow the user to delete the \"opened image/media\" in the \"opened view\".",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.6540600667408232,
+        "seq_ratio_max": 0.6995073891625616,
+        "jaccard_mean": 0.47573038877386703,
+        "jaccard_max": 0.5555555555555556,
+        "cosine_mean": 0.8661249705420935,
+        "cosine_max": 0.8848032977836552
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "6111-Signal#3",
+      "nl_text": "Request Number - 6111 | Request Title - Wishlist: Possibility to delete images in gallery mode (and when opened) | Request Description - I have:   searched open and closed issues for duplicates  read https://github.com/WhisperSystems/Signal-Android/wiki/Submitting-useful-bug-reports  Feature description. When opening \"Image gallery\" (or lateron media gallery due to #5941 ) I would like to be able to multiselect images/media and delete them. And when opening an image/media, I would like to have the possibility to delete it in this opened view. Maybe putting this option behind a settings menu as the action bar already contains forward, save, All Images. (In Gallery mode only save). IMO there should be a dialog, if you really want to delete this (all the selected images).  One point to think about is the corresponding messaged (text). At the moment, it's only possible to delete the whole messagte (text + image/media) by selecting it right in the conversation. When deleting in the gallery mode or when opened, the corresponding text is not visible to the user, so maybe it should be contained (with a hint to the deleted image/media)? [Edit: Duplicate of #4242 ]",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when the user deletes \"images/media\", then the App must show a \"confirmation dialog\".",
+        "<MISSING_SCOPE>, when the user deletes images or media, then the App must ask the user to confirm.",
+        "<MISSING_SCOPE>, when the user removes \"images/media\", then the App must display a \"confirmation dialog\" first."
+      ],
+      "llm_rimay": "When the user requests to delete the \"selected images/media\", the App must display a \"confirmation dialog\" to the user.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.6949377303953019,
+        "seq_ratio_max": 0.7627906976744186,
+        "jaccard_mean": 0.5222222222222223,
+        "jaccard_max": 0.6111111111111112,
+        "cosine_mean": 0.9037576013248727,
+        "cosine_max": 0.9448274716260711
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "226-Signal#1",
+      "nl_text": "Request Number - 226 | Request Title - Ability to edit messages for security | Request Description - My understanding of OTR protocol is that you are guarantied to be the sender of a message when it is received but the protocol also guaranties that nobody can prove a message was sent by you at a later point. Like a real life conversation. \"If know you said something to me, but I can not prove it at a later point\". This is great but unless TextSecure somehow allows people to alter the past of a conversation the app itself does provide a reasonable proof/indication that I said something in the past. Example: My friends phone is ceased and he is compromised to unlock TextSecure. OTR does not in any way guarantee I had our long conversation but since my friend is not a skilled hacker/developer able to alter the TextSecure database the conversation itself it a pretty good indicator/proof of the conversation being authentic. Solution: Add the option to edit a message (any message) from the Android Context Menu just like you can delete a message. Maybe also add the ability to insert a new message next to it.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user edit any message from the \"Android context menu\".",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to edit any message through the Android context menu.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user modify any message via the \"Android context menu\"."
+      ],
+      "llm_rimay": "The TextSecure app shall allow the user to edit any message from the Android Context Menu.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "missing",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": false,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.7736089136889492,
+        "seq_ratio_max": 0.8342857142857143,
+        "jaccard_mean": 0.5603070175438597,
+        "jaccard_max": 0.6875,
+        "cosine_mean": 0.8117711537803384,
+        "cosine_max": 0.8269254076831395
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "226-Signal#2",
+      "nl_text": "Request Number - 226 | Request Title - Ability to edit messages for security | Request Description - My understanding of OTR protocol is that you are guarantied to be the sender of a message when it is received but the protocol also guaranties that nobody can prove a message was sent by you at a later point. Like a real life conversation. \"If know you said something to me, but I can not prove it at a later point\". This is great but unless TextSecure somehow allows people to alter the past of a conversation the app itself does provide a reasonable proof/indication that I said something in the past. Example: My friends phone is ceased and he is compromised to unlock TextSecure. OTR does not in any way guarantee I had our long conversation but since my friend is not a skilled hacker/developer able to alter the TextSecure database the conversation itself it a pretty good indicator/proof of the conversation being authentic. Solution: Add the option to edit a message (any message) from the Android Context Menu just like you can delete a message. Maybe also add the ability to insert a new message next to it.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user insert a new message next to an existing message.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to add a new message next to an existing one.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user insert a message beside any existing message."
+      ],
+      "llm_rimay": "The TextSecure app shall allow the user to insert a new message next to a message.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "missing",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": false,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.6333263343620193,
+        "seq_ratio_max": 0.7329192546583851,
+        "jaccard_mean": 0.4565631808278867,
+        "jaccard_max": 0.5625,
+        "cosine_mean": 0.7211404720272974,
+        "cosine_max": 0.7691642736436285
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "4821-Signal#1",
+      "nl_text": "Request Number - 4821 | Request Title - Manual read receipts | Request Description - I am aware of your view on (automatic) read receipts from #2667 . That's what e.g. WhatsApp does with its blue checkmarks. However I would like to use \"manual read receipts\" in the manner Threema has implemented them (they call it \"acknowledge\"): Long-press a received message Select \"acknowledge message\" (I guess so, I use the german translation) Then the \"received\" (or \"seen\") indicator is replaced by an indicator for acknowledgement of the message I choose this to say that I read something over writing \"Ok.\" because it doesn't annoy my conversation partner. Most of the time it's sufficient that the partner gets this information the next time he opens Signal and not immediately.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when the user long-presses a \"received message\", then the App must offer an \"acknowledge message\" option.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user acknowledge a received message.",
+        "<MISSING_SCOPE>, when the user long-presses a \"received message\", then the System must show an option to \"acknowledge\" that message."
+      ],
+      "llm_rimay": "When the user long-presses a received message, then the App must display the \"acknowledge message\" option for the message.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.6608159616503556,
+        "seq_ratio_max": 0.8384279475982532,
+        "jaccard_mean": 0.6215686274509804,
+        "jaccard_max": 0.7647058823529411,
+        "cosine_mean": 0.9115481495080303,
+        "cosine_max": 0.9839219119975272
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "4821-Signal#2",
+      "nl_text": "Request Number - 4821 | Request Title - Manual read receipts | Request Description - I am aware of your view on (automatic) read receipts from #2667 . That's what e.g. WhatsApp does with its blue checkmarks. However I would like to use \"manual read receipts\" in the manner Threema has implemented them (they call it \"acknowledge\"): Long-press a received message Select \"acknowledge message\" (I guess so, I use the german translation) Then the \"received\" (or \"seen\") indicator is replaced by an indicator for acknowledgement of the message I choose this to say that I read something over writing \"Ok.\" because it doesn't annoy my conversation partner. Most of the time it's sufficient that the partner gets this information the next time he opens Signal and not immediately.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when the user selects \"acknowledge message\" after long-pressing a \"received message\", then the App must replace the \"received or seen indicator\" with an \"indicator for acknowledgement\".",
+        "<MISSING_SCOPE>, when the user selects \"acknowledge message\", then the App must replace the \"received\" indicator with an \"acknowledgement\" indicator.",
+        "<MISSING_SCOPE>, when the user chooses \"acknowledge message\", then the System must change the \"received\" indicator to an \"acknowledged\" indicator."
+      ],
+      "llm_rimay": "When the user selects \"acknowledge message\" for a received message, then the App must replace the \"received\" or \"seen\" indicator of the message with an \"acknowledgement\" indicator.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.7985967695878274,
+        "seq_ratio_max": 0.8407643312101911,
+        "jaccard_mean": 0.658695652173913,
+        "jaccard_max": 0.8260869565217391,
+        "cosine_mean": 0.9269112638584583,
+        "cosine_max": 0.9693010539323983
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "6362-Signal#1",
+      "nl_text": "Request Number - 6362 | Request Title - Visual display for how many contacts are on Signal | Request Description - I have:   searched open and closed issues for duplicates  read https://github.com/WhisperSystems/Signal-Android/wiki/Submitting-useful-bug-reports  It'd be nice if Signal had a screen that would show e.g. a pie chart that indicated how many of my contacts were on Signal. Or how many of the messages I send are encrypted. Tapping an element of the pie chart would then show a list of people in that category - this would be a nice way to get an overview of contacts I still need to convince to convert. There's probably also room for some gamification in here - the app could display something like e.g. \"Almost there! __\" when most, but not all, of my contacts were using Signal.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must show a \"pie chart\" of how many of the user's contacts are on Signal.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must display a pie chart of the share of the user's contacts that use Signal.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must present a \"pie chart\" showing how many of the user's contacts have Signal."
+      ],
+      "llm_rimay": "The Signal app shall display a screen showing a \"pie chart\" that indicates how many of the user's contacts are on Signal.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "missing",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": false,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.6850835223831385,
+        "seq_ratio_max": 0.7378640776699029,
+        "jaccard_mean": 0.5527009222661396,
+        "jaccard_max": 0.6363636363636364,
+        "cosine_mean": 0.9111249089023404,
+        "cosine_max": 0.9554795563870583
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "6362-Signal#2",
+      "nl_text": "Request Number - 6362 | Request Title - Visual display for how many contacts are on Signal | Request Description - I have:   searched open and closed issues for duplicates  read https://github.com/WhisperSystems/Signal-Android/wiki/Submitting-useful-bug-reports  It'd be nice if Signal had a screen that would show e.g. a pie chart that indicated how many of my contacts were on Signal. Or how many of the messages I send are encrypted. Tapping an element of the pie chart would then show a list of people in that category - this would be a nice way to get an overview of contacts I still need to convince to convert. There's probably also room for some gamification in here - the app could display something like e.g. \"Almost there! __\" when most, but not all, of my contacts were using Signal.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must show how many of the user's sent messages are encrypted.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must display how many of the messages the user sent were encrypted.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must report the number of the user's sent messages that are encrypted."
+      ],
+      "llm_rimay": "The Signal app shall display a \"pie chart\" that indicates how many of the messages the user sends are encrypted.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "missing",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": false,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.586838519493262,
+        "seq_ratio_max": 0.7225130890052356,
+        "jaccard_mean": 0.3764430014430014,
+        "jaccard_max": 0.42857142857142855,
+        "cosine_mean": 0.7641320147341997,
+        "cosine_max": 0.7905426317880156
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "6362-Signal#3",
+      "nl_text": "Request Number - 6362 | Request Title - Visual display for how many contacts are on Signal | Request Description - I have:   searched open and closed issues for duplicates  read https://github.com/WhisperSystems/Signal-Android/wiki/Submitting-useful-bug-reports  It'd be nice if Signal had a screen that would show e.g. a pie chart that indicated how many of my contacts were on Signal. Or how many of the messages I send are encrypted. Tapping an element of the pie chart would then show a list of people in that category - this would be a nice way to get an overview of contacts I still need to convince to convert. There's probably also room for some gamification in here - the app could display something like e.g. \"Almost there! __\" when most, but not all, of my contacts were using Signal.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when the user taps an element of the \"pie chart\", then the App must show the list of people in that category.",
+        "<MISSING_SCOPE>, when the user taps a slice of the pie chart, then the App must list the people in that slice.",
+        "<MISSING_SCOPE>, when the user selects a segment of the \"pie chart\", then the System must display the people that belong to that segment."
+      ],
+      "llm_rimay": "When the user taps an element of the \"pie chart\", then the Signal app shall display a \"list of people in the tapped category\".",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.7367686423963896,
+        "seq_ratio_max": 0.8270042194092827,
+        "jaccard_mean": 0.5292538915727322,
+        "jaccard_max": 0.6521739130434783,
+        "cosine_mean": 0.7892858620596469,
+        "cosine_max": 0.8712520151339976
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "6362-Signal#4",
+      "nl_text": "Request Number - 6362 | Request Title - Visual display for how many contacts are on Signal | Request Description - I have:   searched open and closed issues for duplicates  read https://github.com/WhisperSystems/Signal-Android/wiki/Submitting-useful-bug-reports  It'd be nice if Signal had a screen that would show e.g. a pie chart that indicated how many of my contacts were on Signal. Or how many of the messages I send are encrypted. Tapping an element of the pie chart would then show a list of people in that category - this would be a nice way to get an overview of contacts I still need to convince to convert. There's probably also room for some gamification in here - the app could display something like e.g. \"Almost there! __\" when most, but not all, of my contacts were using Signal.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, if most but not all of the user's contacts use Signal, then the App must display a \"progress message\" such as \"Almost there!\".",
+        "<MISSING_SCOPE>, if almost all of the user's contacts are on Signal, then the App must show an encouraging message like Almost there!.",
+        "<MISSING_SCOPE>, if most of the user's contacts but not all of them use Signal, then the System must show a \"progress message\", for example \"Almost there!\"."
+      ],
+      "llm_rimay": "Where gamification is available, when most but not all of the user's contacts are using Signal, then the Signal app shall display a message such as \"Almost there! __\".",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.6646957562211799,
+        "seq_ratio_max": 0.7593220338983051,
+        "jaccard_mean": 0.47064094454986294,
+        "jaccard_max": 0.6129032258064516,
+        "cosine_mean": 0.7327578663361294,
+        "cosine_max": 0.8104150475779389
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "6424-Signal#1",
+      "nl_text": "Request Number - 6424 | Request Title - Improve search for non-contacts | Request Description - We recently made some improvements in Signal-iOS around searching for non-contacts by phone number.  I suggest we have parity on Android.  Fix non-contact lookup for non-US users.¬†SignalServiceKit#130 Further refinements to phone number parsing.¬†SignalServiceKit#139 Let's say user has a US phone number like +12045002827.  They should be able to search for another US phone number like +17043264096 by entering any of:  +17043264096 17043264096 7043264096 They should also be able to search for a non-US phone number like +441733530267 by entering any of:  +441733530267 441733530267 IMO we should try prepending the calling code for the current user's phone number and the calling code that corresponds to the default region for the current device.  I'm not sure how this works on Android, but on iOS users specify their language and region preferences as a system setting.  So for a user living in the US (With a US phone number) but who is Scottish and like seeing dates and times, etc. formatted in UK way and thus uses the UK region, we should try both US and UK calling codes since they are likely to look up users in both places.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when the user searches for a non-contact by \"phone number\" whether it has the \"+\" prefix, the \"calling code\" or neither, then the App must find the number.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must find a user by phone number whether or not the calling code is included.",
+        "<MISSING_SCOPE>, when the user searches for a non-contact by \"phone number\" whether it has the \"+\" prefix, the \"calling code\" or none of those, then the App must find the number."
+      ],
+      "llm_rimay": "For the Signal-Android search for non-contacts by phone number, the System shall have parity with the Signal-iOS search improvements for non-contacts.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.43748424374634304,
+        "seq_ratio_max": 0.48859934853420195,
+        "jaccard_mean": 0.16035609646157314,
+        "jaccard_max": 0.17647058823529413,
+        "cosine_mean": 0.598331128865445,
+        "cosine_max": 0.6604477162568178
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "6424-Signal#2",
+      "nl_text": "Request Number - 6424 | Request Title - Improve search for non-contacts | Request Description - We recently made some improvements in Signal-iOS around searching for non-contacts by phone number.  I suggest we have parity on Android.  Fix non-contact lookup for non-US users.¬†SignalServiceKit#130 Further refinements to phone number parsing.¬†SignalServiceKit#139 Let's say user has a US phone number like +12045002827.  They should be able to search for another US phone number like +17043264096 by entering any of:  +17043264096 17043264096 7043264096 They should also be able to search for a non-US phone number like +441733530267 by entering any of:  +441733530267 441733530267 IMO we should try prepending the calling code for the current user's phone number and the calling code that corresponds to the default region for the current device.  I'm not sure how this works on Android, but on iOS users specify their language and region preferences as a system setting.  So for a user living in the US (With a US phone number) but who is Scottish and like seeing dates and times, etc. formatted in UK way and thus uses the UK region, we should try both US and UK calling codes since they are likely to look up users in both places.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when the user searches by a \"phone number\" without a \"calling code\", then the App must try the \"calling code\" of the user's own phone number.",
+        "<MISSING_SCOPE>, when the user searches with a phone number that has no calling code, then the App must try the calling code of the user's own number.",
+        "<MISSING_SCOPE>, when a search \"phone number\" lacks a \"calling code\", then the System must apply the \"calling code\" of the user's own phone number."
+      ],
+      "llm_rimay": "For a user with a US phone number, when the user enters \"+17043264096\", \"17043264096\" or \"7043264096\" to search for another US phone number, then the System shall find the user with the phone number \"+17043264096\".",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.32395797479599353,
+        "seq_ratio_max": 0.44508670520231214,
+        "jaccard_mean": 0.26574500768049153,
+        "jaccard_max": 0.32142857142857145,
+        "cosine_mean": 0.6400495311568101,
+        "cosine_max": 0.6809089926622359
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "6424-Signal#3",
+      "nl_text": "Request Number - 6424 | Request Title - Improve search for non-contacts | Request Description - We recently made some improvements in Signal-iOS around searching for non-contacts by phone number.  I suggest we have parity on Android.  Fix non-contact lookup for non-US users.¬†SignalServiceKit#130 Further refinements to phone number parsing.¬†SignalServiceKit#139 Let's say user has a US phone number like +12045002827.  They should be able to search for another US phone number like +17043264096 by entering any of:  +17043264096 17043264096 7043264096 They should also be able to search for a non-US phone number like +441733530267 by entering any of:  +441733530267 441733530267 IMO we should try prepending the calling code for the current user's phone number and the calling code that corresponds to the default region for the current device.  I'm not sure how this works on Android, but on iOS users specify their language and region preferences as a system setting.  So for a user living in the US (With a US phone number) but who is Scottish and like seeing dates and times, etc. formatted in UK way and thus uses the UK region, we should try both US and UK calling codes since they are likely to look up users in both places.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when the user searches by a \"phone number\" without a \"calling code\", then the App must try the \"calling code\" of the device's default region.",
+        "<MISSING_SCOPE>, when the user searches with a phone number that has no calling code, then the App must try the calling code of the device's default region.",
+        "<MISSING_SCOPE>, when a search \"phone number\" lacks a \"calling code\", then the System must apply the \"calling code\" of the device's \"default region\"."
+      ],
+      "llm_rimay": "For the current user, when the user searches for a phone number, then the System shall try prepending the calling code of the current user's phone number and the calling code that corresponds to the default region of the current device.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.5361963070269867,
+        "seq_ratio_max": 0.5593667546174143,
+        "jaccard_mean": 0.5337164750957855,
+        "jaccard_max": 0.5666666666666667,
+        "cosine_mean": 0.7862839894192312,
+        "cosine_max": 0.806266658862971
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "7567-Signal#1",
+      "nl_text": "Request Number - 7567 | Request Title - [Feature Request] SMS/Signal Notifications profile | Request Description - I have:   searched open and closed issues for duplicates  read https://github.com/signalapp/Signal-Android/wiki/Submitting-useful-bug-reports  Bug description. When making Signal as default SMS manager, there is no way to have default SMS notification (Android settings) to be enforced and having the Signal notification settings just for Signal message/call only. Steps to reproduce.  Install Signal and enable SMS support. Actual result: The same Expected result: Use Android notification profile for regular SMS/MMS and use Signal settings for secure messages / call. I use Signal with a limited number of people and I wish to know the difference between regular SMS or secured one by the ringtone (secure messages are mostly more urgent than other SMS). Screenshots. Device info. Device: BlackBerry Motion Android version: 7.1.2 Signal version: 4.16.9 Link to debug log.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, if the \"App\" is the \"default SMS manager\", then the App must provide an option to use the \"Android notification profile\" for \"regular SMS/MMS\".",
+        "<MISSING_SCOPE>, if the App is the \"default SMS app\", then the App must use the \"Android notification profile\" for regular \"SMS/MMS\".",
+        "<MISSING_SCOPE>, if the user sets Signal as the \"default SMS app\", then the System must apply the \"Android notification profile\" to plain \"SMS/MMS\"."
+      ],
+      "llm_rimay": "For regular SMS/MMS, when Signal is the default SMS manager, the Signal application must use the Android notification profile.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.6511636380367855,
+        "seq_ratio_max": 0.6568265682656826,
+        "jaccard_mean": 0.5143167282755383,
+        "jaccard_max": 0.631578947368421,
+        "cosine_mean": 0.8578840560013639,
+        "cosine_max": 0.9198515343616913
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "7567-Signal#2",
+      "nl_text": "Request Number - 7567 | Request Title - [Feature Request] SMS/Signal Notifications profile | Request Description - I have:   searched open and closed issues for duplicates  read https://github.com/signalapp/Signal-Android/wiki/Submitting-useful-bug-reports  Bug description. When making Signal as default SMS manager, there is no way to have default SMS notification (Android settings) to be enforced and having the Signal notification settings just for Signal message/call only. Steps to reproduce.  Install Signal and enable SMS support. Actual result: The same Expected result: Use Android notification profile for regular SMS/MMS and use Signal settings for secure messages / call. I use Signal with a limited number of people and I wish to know the difference between regular SMS or secured one by the ringtone (secure messages are mostly more urgent than other SMS). Screenshots. Device info. Device: BlackBerry Motion Android version: 7.1.2 Signal version: 4.16.9 Link to debug log.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, if the \"App\" is the \"default SMS manager\", then the App must provide an option to use the \"Signal settings\" for \"secure messages\".",
+        "<MISSING_SCOPE>, if the App is the \"default SMS app\", then the App must use the \"Signal notification settings\" for \"secure messages\" and \"calls\".",
+        "<MISSING_SCOPE>, if the user sets Signal as the \"default SMS app\", then the System must apply the \"Signal notification settings\" to \"secure messages\" and \"calls\"."
+      ],
+      "llm_rimay": "For secure messages and calls, when Signal is the default SMS manager, the Signal application must use the Signal notification settings.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.5753748724958326,
+        "seq_ratio_max": 0.5939849624060151,
+        "jaccard_mean": 0.541025641025641,
+        "jaccard_max": 0.7,
+        "cosine_mean": 0.8624037570975451,
+        "cosine_max": 0.9116590512781801
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "802-Signal#1",
+      "nl_text": "Request Number - 802 | Request Title - Feature Request: import and export keys to file, Bluetooth, QR, and NFC | Request Description - more specificly I'd like to be able to import and export the private key, and public keys to files. I'd also like to be able to import and export public keys via bluetooth, NFC, and QR code. Something like this: https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain The do key management pretty well, for GPG. (sadly no one writes apps that use their wonderful app, but seriously, best key management app there is.) its also open source, I wonder if you could steal some code from them, and use their key management interface. Reasons I need this new phone, I need to securely wipe the old key, export the old key to a file, and then re-import it. Lost phone, in case I loose my phone, I can reuse the same gpg key. Device immaterial - once I have a back up file of the private key, I can store that on an encrypted parition, or container, and bounce that around as I see fit between devices, PCs, internet storage, etc.. I can then bring it back when I need it. I can also switch between phones at will. For public keys. in addition to reasons 1-3, having a good back up of my friend's public keys, I can easily re-import them, and share them with other people as needed, to make the fewest amounts of key exchanges needed. I can set up phones for people with all the public keys they need. just load them up, and go. This would just make an already good app fucking awesome.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user export the \"private key\" to a \"file\".",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to export the private key to a file.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user save the \"private key\" into a \"file\"."
+      ],
+      "llm_rimay": "The App must export the \"private key\" to a file.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "missing",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": false,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.7742671037362675,
+        "seq_ratio_max": 0.8347826086956521,
+        "jaccard_mean": 0.6883116883116883,
+        "jaccard_max": 0.8181818181818182,
+        "cosine_mean": 0.8565360698169299,
+        "cosine_max": 0.9411485919629498
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "802-Signal#2",
+      "nl_text": "Request Number - 802 | Request Title - Feature Request: import and export keys to file, Bluetooth, QR, and NFC | Request Description - more specificly I'd like to be able to import and export the private key, and public keys to files. I'd also like to be able to import and export public keys via bluetooth, NFC, and QR code. Something like this: https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain The do key management pretty well, for GPG. (sadly no one writes apps that use their wonderful app, but seriously, best key management app there is.) its also open source, I wonder if you could steal some code from them, and use their key management interface. Reasons I need this new phone, I need to securely wipe the old key, export the old key to a file, and then re-import it. Lost phone, in case I loose my phone, I can reuse the same gpg key. Device immaterial - once I have a back up file of the private key, I can store that on an encrypted parition, or container, and bounce that around as I see fit between devices, PCs, internet storage, etc.. I can then bring it back when I need it. I can also switch between phones at will. For public keys. in addition to reasons 1-3, having a good back up of my friend's public keys, I can easily re-import them, and share them with other people as needed, to make the fewest amounts of key exchanges needed. I can set up phones for people with all the public keys they need. just load them up, and go. This would just make an already good app fucking awesome.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user import the \"private key\" from a \"file\".",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to import the private key from a file.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user load the \"private key\" from a \"file\"."
+      ],
+      "llm_rimay": "The App must import the \"private key\" from a file.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "missing",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": false,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.7801120448179272,
+        "seq_ratio_max": 0.8403361344537815,
+        "jaccard_mean": 0.7022144522144522,
+        "jaccard_max": 0.8181818181818182,
+        "cosine_mean": 0.8489226377923136,
+        "cosine_max": 0.9327692736741688
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "802-Signal#3",
+      "nl_text": "Request Number - 802 | Request Title - Feature Request: import and export keys to file, Bluetooth, QR, and NFC | Request Description - more specificly I'd like to be able to import and export the private key, and public keys to files. I'd also like to be able to import and export public keys via bluetooth, NFC, and QR code. Something like this: https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain The do key management pretty well, for GPG. (sadly no one writes apps that use their wonderful app, but seriously, best key management app there is.) its also open source, I wonder if you could steal some code from them, and use their key management interface. Reasons I need this new phone, I need to securely wipe the old key, export the old key to a file, and then re-import it. Lost phone, in case I loose my phone, I can reuse the same gpg key. Device immaterial - once I have a back up file of the private key, I can store that on an encrypted parition, or container, and bounce that around as I see fit between devices, PCs, internet storage, etc.. I can then bring it back when I need it. I can also switch between phones at will. For public keys. in addition to reasons 1-3, having a good back up of my friend's public keys, I can easily re-import them, and share them with other people as needed, to make the fewest amounts of key exchanges needed. I can set up phones for people with all the public keys they need. just load them up, and go. This would just make an already good app fucking awesome.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user export \"public keys\" to a \"file\".",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to export public keys to a file.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user save \"public keys\" into a \"file\"."
+      ],
+      "llm_rimay": "The App must export the \"public keys\" to files.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "missing",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": false,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.724874190360916,
+        "seq_ratio_max": 0.7636363636363637,
+        "jaccard_mean": 0.4777777777777778,
+        "jaccard_max": 0.5833333333333334,
+        "cosine_mean": 0.8547430868247136,
+        "cosine_max": 0.9372540593369033
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "802-Signal#4",
+      "nl_text": "Request Number - 802 | Request Title - Feature Request: import and export keys to file, Bluetooth, QR, and NFC | Request Description - more specificly I'd like to be able to import and export the private key, and public keys to files. I'd also like to be able to import and export public keys via bluetooth, NFC, and QR code. Something like this: https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain The do key management pretty well, for GPG. (sadly no one writes apps that use their wonderful app, but seriously, best key management app there is.) its also open source, I wonder if you could steal some code from them, and use their key management interface. Reasons I need this new phone, I need to securely wipe the old key, export the old key to a file, and then re-import it. Lost phone, in case I loose my phone, I can reuse the same gpg key. Device immaterial - once I have a back up file of the private key, I can store that on an encrypted parition, or container, and bounce that around as I see fit between devices, PCs, internet storage, etc.. I can then bring it back when I need it. I can also switch between phones at will. For public keys. in addition to reasons 1-3, having a good back up of my friend's public keys, I can easily re-import them, and share them with other people as needed, to make the fewest amounts of key exchanges needed. I can set up phones for people with all the public keys they need. just load them up, and go. This would just make an already good app fucking awesome.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user import \"public keys\" from a \"file\".",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to import public keys from a file.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user load \"public keys\" from a \"file\"."
+      ],
+      "llm_rimay": "The App must import the \"public keys\" from files.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "missing",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": false,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.7326722603610475,
+        "seq_ratio_max": 0.7719298245614035,
+        "jaccard_mean": 0.492979242979243,
+        "jaccard_max": 0.5833333333333334,
+        "cosine_mean": 0.8485510551476955,
+        "cosine_max": 0.9211568487784664
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "802-Signal#5",
+      "nl_text": "Request Number - 802 | Request Title - Feature Request: import and export keys to file, Bluetooth, QR, and NFC | Request Description - more specificly I'd like to be able to import and export the private key, and public keys to files. I'd also like to be able to import and export public keys via bluetooth, NFC, and QR code. Something like this: https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain The do key management pretty well, for GPG. (sadly no one writes apps that use their wonderful app, but seriously, best key management app there is.) its also open source, I wonder if you could steal some code from them, and use their key management interface. Reasons I need this new phone, I need to securely wipe the old key, export the old key to a file, and then re-import it. Lost phone, in case I loose my phone, I can reuse the same gpg key. Device immaterial - once I have a back up file of the private key, I can store that on an encrypted parition, or container, and bounce that around as I see fit between devices, PCs, internet storage, etc.. I can then bring it back when I need it. I can also switch between phones at will. For public keys. in addition to reasons 1-3, having a good back up of my friend's public keys, I can easily re-import them, and share them with other people as needed, to make the fewest amounts of key exchanges needed. I can set up phones for people with all the public keys they need. just load them up, and go. This would just make an already good app fucking awesome.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user export \"public keys\" via \"Bluetooth\", \"NFC\", and \"QR code\".",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to share public keys over Bluetooth, NFC or a QR code.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user send \"public keys\" using \"Bluetooth\", \"NFC\" or a \"QR code\"."
+      ],
+      "llm_rimay": "The App must export the \"public keys\" via \"Bluetooth, NFC, or QR code\".",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "missing",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": false,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.7708528714522033,
+        "seq_ratio_max": 0.8125,
+        "jaccard_mean": 0.5962962962962962,
+        "jaccard_max": 0.7333333333333333,
+        "cosine_mean": 0.8330681696158958,
+        "cosine_max": 0.9635135869189352
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "802-Signal#6",
+      "nl_text": "Request Number - 802 | Request Title - Feature Request: import and export keys to file, Bluetooth, QR, and NFC | Request Description - more specificly I'd like to be able to import and export the private key, and public keys to files. I'd also like to be able to import and export public keys via bluetooth, NFC, and QR code. Something like this: https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain The do key management pretty well, for GPG. (sadly no one writes apps that use their wonderful app, but seriously, best key management app there is.) its also open source, I wonder if you could steal some code from them, and use their key management interface. Reasons I need this new phone, I need to securely wipe the old key, export the old key to a file, and then re-import it. Lost phone, in case I loose my phone, I can reuse the same gpg key. Device immaterial - once I have a back up file of the private key, I can store that on an encrypted parition, or container, and bounce that around as I see fit between devices, PCs, internet storage, etc.. I can then bring it back when I need it. I can also switch between phones at will. For public keys. in addition to reasons 1-3, having a good back up of my friend's public keys, I can easily re-import them, and share them with other people as needed, to make the fewest amounts of key exchanges needed. I can set up phones for people with all the public keys they need. just load them up, and go. This would just make an already good app fucking awesome.",
+      "human_rimays": [
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must let the user import \"public keys\" via \"Bluetooth\", \"NFC\", and \"QR code\".",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must allow the user to receive public keys over Bluetooth, NFC or a QR code.",
+        "<MISSING_SCOPE>, <MISSING_CONDITION>, the System must let the user import \"public keys\" using \"Bluetooth\", \"NFC\" or a \"QR code\"."
+      ],
+      "llm_rimay": "The App must import the \"public keys\" via \"Bluetooth, NFC, or QR code\".",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "missing",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": false,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.7646774347246046,
+        "seq_ratio_max": 0.8125,
+        "jaccard_mean": 0.6257080610021787,
+        "jaccard_max": 0.7333333333333333,
+        "cosine_mean": 0.8871236190141346,
+        "cosine_max": 0.9537678139827437
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "5751-Signal#1",
+      "nl_text": "Request Number - 5751 | Request Title - Should a swiped-away notification reappear when new messages arrive? | Request Description - I have:   searched open and closed issues for duplicates  read https://github.com/WhisperSystems/Signal-Android/wiki/Submitting-useful-bug-reports  Bug description. A swiped away notification of a received SMS is displayed back after some time. Steps to reproduce.  Receive an SMS Without opening Signal, swipe away the new notification from the Android notification drawer Actual result: After some time the same notification is displayed back. I cannot tell exactly when. Maybe it is event related. Expected result: The notification should not be displayed, once it is swiped away. If another message is received from the same contact/number, a new notification should display the new message (or possibly the swiped away message and the new message). Device info. Device: LGE Nexus 5X (bullhead) Android: 7.0 (3141966, NRD90R) Memory: 15M (1.73% free, 192M max) Memclass: 192 OS Host: vped5.mtv.corp.google.com App: Signal 3.19.1 Link to debug log. https://gist.github.com/nagromc/c2a3a151ba09ed2f38265d3a723b8a52#file-issue-5751-comment-181395245-txt",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when the user swipes away a \"notification\", then the App must not display that \"notification\" again.",
+        "<MISSING_SCOPE>, when the user swipes notification away, then the App must not show it again.",
+        "<MISSING_SCOPE>, when the user dismisses a \"notification\" by swiping, then the System must not bring that \"notification\" back."
+      ],
+      "llm_rimay": "If a user swipes away a notification, then the Signal app shall not display the swiped away notification again.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.5745081097193773,
+        "seq_ratio_max": 0.7887323943661971,
+        "jaccard_mean": 0.4449317738791423,
+        "jaccard_max": 0.6111111111111112,
+        "cosine_mean": 0.7985719601915605,
+        "cosine_max": 0.8529557329969659
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "5751-Signal#2",
+      "nl_text": "Request Number - 5751 | Request Title - Should a swiped-away notification reappear when new messages arrive? | Request Description - I have:   searched open and closed issues for duplicates  read https://github.com/WhisperSystems/Signal-Android/wiki/Submitting-useful-bug-reports  Bug description. A swiped away notification of a received SMS is displayed back after some time. Steps to reproduce.  Receive an SMS Without opening Signal, swipe away the new notification from the Android notification drawer Actual result: After some time the same notification is displayed back. I cannot tell exactly when. Maybe it is event related. Expected result: The notification should not be displayed, once it is swiped away. If another message is received from the same contact/number, a new notification should display the new message (or possibly the swiped away message and the new message). Device info. Device: LGE Nexus 5X (bullhead) Android: 7.0 (3141966, NRD90R) Memory: 15M (1.73% free, 192M max) Memclass: 192 OS Host: vped5.mtv.corp.google.com App: Signal 3.19.1 Link to debug log. https://gist.github.com/nagromc/c2a3a151ba09ed2f38265d3a723b8a52#file-issue-5751-comment-181395245-txt",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when the App receives a new message from the same contact, then the App must show a new \"notification\" with the new message.",
+        "<MISSING_SCOPE>, when the App receives another message from the same contact, then the App must post a new notification for it.",
+        "<MISSING_SCOPE>, when the same contact sends a new message, then the System must display a fresh \"notification\" containing that message."
+      ],
+      "llm_rimay": "If the Signal app receives another message from the same contact, then the Signal app shall display a new notification with the new message.",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.7161678141714439,
+        "seq_ratio_max": 0.8195488721804511,
+        "jaccard_mean": 0.5068181818181818,
+        "jaccard_max": 0.6,
+        "cosine_mean": 0.7879586055897213,
+        "cosine_max": 0.8276433407729912
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "5904-Signal#1",
+      "nl_text": "Request Number - 5904 | Request Title - archived/blocked flags are not part of xml backup | Request Description - After importing messages from .xml backup, previously archived messages are all placed in main folder. Also 'blocked' flag is gone. I'm talking about only those messages that were part of the backup (probably already received messages and their flags are intact). I was expecting that 'archive' and 'blocked' flags are part of .xml backup. This is part of my backup (entries from one thread). For sure I've moved all messages from this number to archive and blocked the conversation. <sms protocol=\"0\" address=\"<cut>\" date=\"<cut>\" type=\"1\" subject=\"null\" body=\"<cut>\" toa=\"null\" sc_toa=\"null\" service_center=\"null\" read=\"1\" status=\"-1\" locked=\"0\" />  <sms protocol=\"0\" address=\"<cut>\" date=\"<cut>\" type=\"2\" subject=\"null\" body=\"<cut>\" toa=\"null\" sc_toa=\"null\" service_center=\"null\" read=\"1\" status=\"-1\" locked=\"0\" />  <sms protocol=\"0\" address=\"<cut>\" date=\"<cut>\" type=\"1\" subject=\"null\" body=\"<cut>\" toa=\"null\" sc_toa=\"null\" service_center=\"null\" read=\"1\" status=\"-1\" locked=\"0\" />  <sms protocol=\"0\" address=\"<cut>\" date=\"<cut>\" type=\"2\" subject=\"null\" body=\"<cut>\" toa=\"null\" sc_toa=\"null\" service_center=\"null\" read=\"1\" status=\"-1\" locked=\"0\" />  <sms protocol=\"0\" address=\"<cut>\" date=\"<cut>\" type=\"1\" subject=\"null\" body=\"<cut>\" toa=\"null\" sc_toa=\"null\" service_center=\"null\" read=\"1\" status=\"-1\" locked=\"0\" />  <sms protocol=\"0\" address=\"<cut>\" date=\"<cut>\" type=\"1\" subject=\"null\" body=\"<cut>\" toa=\"null\" sc_toa=\"null\" service_center=\"null\" read=\"1\" status=\"-1\" locked=\"0\" />  <sms protocol=\"0\" address=\"<cut>\" date=\"<cut>\" type=\"1\" subject=\"null\" body=\"<cut>\" toa=\"null\" sc_toa=\"null\" service_center=\"null\" read=\"1\" status=\"-1\" locked=\"0\" />  <sms protocol=\"0\" address=\"<cut>\" date=\"<cut>\" type=\"2\" subject=\"null\" body=\"<cut>\" toa=\"null\" sc_toa=\"null\" service_center=\"null\" read=\"1\" status=\"-1\" locked=\"0\" />  <sms protocol=\"0\" address=\"<cut>\" date=\"<cut>\" type=\"1\" subject=\"null\" body=\"<cut>\" toa=\"null\" sc_toa=\"null\" service_center=\"null\" read=\"1\" status=\"-1\" locked=\"0\" />",
+      "human_rimays": [
+        "<MISSING_SCOPE>, when the App creates an \".xml backup\", then the App must include the \"archive\" and \"blocked\" flags of the messages.",
+        "<MISSING_SCOPE>, when the App creates an XML backup, then the App must store the archived and blocked flags of every message.",
+        "<MISSING_SCOPE>, when the System writes an \".xml backup\", then the System must save the \"archive\" and \"blocked\" flags for each message."
+      ],
+      "llm_rimay": "When the App imports messages from an \".xml backup\", the App must include the \"archive flag\" of each message that was part of the backup in the \".xml backup\".",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.5968377862160746,
+        "seq_ratio_max": 0.6472727272727272,
+        "jaccard_mean": 0.36095238095238097,
+        "jaccard_max": 0.44,
+        "cosine_mean": 0.8270427106294814,
+        "cosine_max": 0.9055629535964834
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    },
+    {
+      "reqId": "5904-Signal#2",
+      "nl_text": "Request Number - 5904 | Request Title - archived/blocked flags are not part of xml backup | Request Description - After importing messages from .xml backup, previously archived messages are all placed in main folder. Also 'blocked' flag is gone. I'm talking about only those messages that were part of the backup (probably already received messages and their flags are intact). I was expecting that 'archive' and 'blocked' flags are part of .xml backup. This is part of my backup (entries from one thread). For sure I've moved all messages from this number to archive and blocked the conversation. <sms protocol=\"0\" address=\"<cut>\" date=\"<cut>\" type=\"1\" subject=\"null\" body=\"<cut>\" toa=\"null\" sc_toa=\"null\" service_center=\"null\" read=\"1\" status=\"-1\" locked=\"0\" />  <sms protocol=\"0\" address=\"<cut>\" date=\"<cut>\" type=\"2\" subject=\"null\" body=\"<cut>\" toa=\"null\" sc_toa=\"null\" service_center=\"null\" read=\"1\" status=\"-1\" locked=\"0\" />  <sms protocol=\"0\" address=\"<cut>\" date=\"<cut>\" type=\"1\" subject=\"null\" body=\"<cut>\" toa=\"null\" sc_toa=\"null\" service_center=\"null\" read=\"1\" status=\"-1\" locked=\"0\" />  <sms protocol=\"0\" address=\"<cut>\" date=\"<cut>\" type=\"2\" subject=\"null\" body=\"<cut>\" toa=\"null\" sc_toa=\"null\" service_center=\"null\" read=\"1\" status=\"-1\" locked=\"0\" />  <sms protocol=\"0\" address=\"<cut>\" date=\"<cut>\" type=\"1\" subject=\"null\" body=\"<cut>\" toa=\"null\" sc_toa=\"null\" service_center=\"null\" read=\"1\" status=\"-1\" locked=\"0\" />  <sms protocol=\"0\" address=\"<cut>\" date=\"<cut>\" type=\"1\" subject=\"null\" body=\"<cut>\" toa=\"null\" sc_toa=\"null\" service_center=\"null\" read=\"1\" status=\"-1\" locked=\"0\" />  <sms protocol=\"0\" address=\"<cut>\" date=\"<cut>\" type=\"1\" subject=\"null\" body=\"<cut>\" toa=\"null\" sc_toa=\"null\" service_center=\"null\" read=\"1\" status=\"-1\" locked=\"0\" />  <sms protocol=\"0\" address=\"<cut>\" date=\"<cut>\" type=\"2\" subject=\"null\" body=\"<cut>\" toa=\"null\" sc_toa=\"null\" service_center=\"null\" read=\"1\" status=\"-1\" locked=\"0\" />  <sms protocol=\"0\" address=\"<cut>\" date=\"<cut>\" type=\"1\" subject=\"null\" body=\"<cut>\" toa=\"null\" sc_toa=\"null\" service_center=\"null\" read=\"1\" status=\"-1\" locked=\"0\" />",
+      "human_rimays": [
+        "<MISSING_SCOPE>, after importing \"messages\" from an \".xml backup\", then the App must preserve the \"archive\" and \"blocked\" flags.",
+        "<MISSING_SCOPE>, when the user imports messages from an .xml backup, then the App must keep the archive and blocked flags.",
+        "<MISSING_SCOPE>, when the App imports messages from an \".xml backup\", then the App must restore the \"archive\" and \"blocked\" flags."
+      ],
+      "llm_rimay": "When the App imports messages from an \".xml backup\", the App must include the \"blocked flag\" of each message that was part of the backup in the \".xml backup\".",
+      "gold_slots": {
+        "scope": "missing",
+        "condition": "present",
+        "actor": "implied",
+        "modalVerb": "implied",
+        "action": "present"
+      },
+      "llm_slots": {
+        "scope": "filled",
+        "condition": "filled",
+        "actor": "filled",
+        "modalVerb": "filled",
+        "action": "filled"
+      },
+      "slot_match": {
+        "scope": false,
+        "condition": true,
+        "actor": true,
+        "modalVerb": true,
+        "action": true
+      },
+      "gold_overall": false,
+      "llm_overall": false,
+      "verdict_match": true,
+      "similarity": {
+        "n_humans": 3,
+        "seq_ratio_mean": 0.6031896669785689,
+        "seq_ratio_max": 0.6373626373626373,
+        "jaccard_mean": 0.3988034188034188,
+        "jaccard_max": 0.44,
+        "cosine_mean": 0.9113067811665773,
+        "cosine_max": 0.9377027444338316
+      },
+      "paska_passed": true,
+      "paska_smells": []
+    }
+  ],
+  "verdict": null
+}

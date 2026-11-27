@@ -1,0 +1,1 @@
+The App must <MISSING_ACTION> <MISSING_SCOPE> to support emoji.

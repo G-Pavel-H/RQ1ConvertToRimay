@@ -1,0 +1,2 @@
+For each message in the "XML backup", when the user creates the "XML backup", then the App must include the "archived" flag and the "blocked" flag of the message in the "XML backup".
+For each message in the "XML backup", when the user imports the "XML backup", then the App must restore the "archived" flag and the "blocked" flag of the message from the "XML backup".

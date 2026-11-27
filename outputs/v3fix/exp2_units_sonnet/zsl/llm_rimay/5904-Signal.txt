@@ -1,0 +1,2 @@
+When the App imports messages from an ".xml backup", the App must include the "archive flag" of each message that was part of the backup in the ".xml backup".
+When the App imports messages from an ".xml backup", the App must include the "blocked flag" of each message that was part of the backup in the ".xml backup".

@@ -1,0 +1,2 @@
+When the App receives a "message" from a "phone number specified by the user for blocking", then the App must delete the "message".
+When the App receives a "message" from a "phone number specified by the user for blocking", then the App must not send a "notification" to the user.

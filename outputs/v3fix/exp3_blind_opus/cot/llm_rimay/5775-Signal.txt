@@ -1,0 +1,1 @@
+For the disappearing messages, if <MISSING_CONDITION>, then the App must provide additional "disappearing message timer periods" longer than "1 week" up to at least "1 year".

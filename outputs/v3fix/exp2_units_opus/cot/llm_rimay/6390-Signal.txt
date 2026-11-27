@@ -1,0 +1,2 @@
+For each Signal message, if the Signal message is sent to the server and the Signal message is not delivered to the recipient after "N minutes", then the App must display a "lack of delivery" notification with the text "Your secure message to YYY could not be delivered after N minutes. Would you like to resend via insecure SMS?" on the sender's phone.
+For each undelivered Signal message, when the sender selects "resend via insecure SMS" in the "lack of delivery" notification, then the App must resend the Signal message to the recipient by using "insecure SMS".

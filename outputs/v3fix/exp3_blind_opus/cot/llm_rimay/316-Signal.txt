@@ -1,0 +1,1 @@
+<MISSING_SCOPE>, when the user selects TextSecure to share a "calendar event" from the "Android Calendar app", then the App must attach the "calendar event" to the "outgoing message".

@@ -1,0 +1,1 @@
+When a message is received from a user-specified blocked phone number, the App must delete the message upon receipt and not send a notification.

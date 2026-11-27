@@ -1,0 +1,1 @@
+The App must provide a "quick way" to delete the "text message database".

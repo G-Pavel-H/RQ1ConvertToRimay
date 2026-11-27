@@ -1,0 +1,2 @@
+When the App receives an "SMS delivery report", then the App must save the "time the other user received the message".
+The App must display the "time the other user received the message" in the "message details".

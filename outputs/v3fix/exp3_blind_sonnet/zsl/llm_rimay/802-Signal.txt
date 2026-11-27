@@ -1,0 +1,10 @@
+The App must import the "private key" from a file.
+The App must export the "private key" to a file.
+The App must import the "public keys" from a file.
+The App must export the "public keys" to a file.
+The App must import the "public keys" via "Bluetooth".
+The App must export the "public keys" via "Bluetooth".
+The App must import the "public keys" via "NFC".
+The App must export the "public keys" via "NFC".
+The App must import the "public keys" via "QR code".
+The App must export the "public keys" via "QR code".

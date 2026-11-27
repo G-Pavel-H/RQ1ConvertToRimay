@@ -1,0 +1,1 @@
+If a "Signal message" has been sent to the server and the "Signal message" has not been delivered to the recipient after "a timeout of N minutes", then the App must display a "lack of delivery" notification to the sender stating "Your secure message to YYY could not be delivered after N minutes. Would you like to resend via insecure SMS?".

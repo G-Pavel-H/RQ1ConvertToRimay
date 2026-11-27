@@ -1,0 +1,2 @@
+For each message, when the App creates the ".xml backup", then the App must include the "archived" flag of the message in the ".xml backup".
+For each message, when the App creates the ".xml backup", then the App must include the "blocked" flag of the message in the ".xml backup".

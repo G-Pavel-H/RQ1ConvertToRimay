@@ -14,10 +14,10 @@
     "note": "Pattern 7: no scope in the source (placeholder) + a 'When ... then ...' trigger condition + system response, with quoted string literals."
   },
   {
-    "id": "train_312_quoted_theme",
-    "source_reqId": "312-Signal",
-    "nl": "Request Number - 312 | Request Title - Need Batch Selection Mode for individual messages inside a conversation | Request Description - Deleting individual messages from a conversation is cumbersome and inefficient (Hold down on a message, then select Delete from popup menu, then select Yes on confirmation message, one message at a time). By way of contrast, holding down on a conversation in the Conversations list initiates Batch Selection Mode, allowing user to select multiple conversations for an action (currently Delete is the only option). Being able to trim out fluff from a conversation but keep important messages would be a valuable feature. A similar Batch Selection Mode for individual messages within a conversation (as already exists in the default Android Text Message app) would provide this functionality.",
-    "rimay": "<MISSING_SCOPE>, <MISSING_CONDITION>, the app must provide a \"Batch Selection mode\" for messages within each conversation to allow users to delete multiple messages.",
-    "note": "Pattern 5: no scope or condition in the source (placeholders) + system response whose action carries a quoted theme ('Batch Selection mode')."
+    "id": "guide_example2_missing_action",
+    "source_reqId": "",
+    "nl": "Request Number - 0 | Request Title - Better notifications | Request Description - The notification experience needs improvement.",
+    "rimay": "<MISSING_SCOPE>, <MISSING_CONDITION>, the App must <MISSING_ACTION>.",
+    "note": "Pattern 5 with a missing action: the request names no behaviour the system should perform, so the action is <MISSING_ACTION>; the actor (the App) and the modal verb (must) are implied and written out. Adapted from worked example 2 of the annotation guide (no unused corpus request has a missing action)."
   }
 ]

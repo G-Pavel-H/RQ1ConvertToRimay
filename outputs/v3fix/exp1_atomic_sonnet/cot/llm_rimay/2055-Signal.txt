@@ -1,0 +1,1 @@
+For each outgoing message, when the User selects the "info button" after long pressing on the message, then the App must display the "received time" in the "message details" based on the "delivery receipt".

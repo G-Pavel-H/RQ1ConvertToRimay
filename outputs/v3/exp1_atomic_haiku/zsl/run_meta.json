@@ -1,0 +1,27 @@
+{
+  "run_id": "v3/exp1_atomic_haiku/zsl",
+  "strategy": "zsl",
+  "task": "atomic",
+  "model": "claude-haiku-4-5-20251001",
+  "temperature": 0.0,
+  "max_tokens": 1024,
+  "n_fsl_examples": null,
+  "gold_csv": "data/curated/gold_atomic.csv",
+  "backend": "subscription",
+  "created_at": "2026-10-24T23:19:08+01:00",
+  "n_processed": 35,
+  "n_skipped": 0,
+  "skipped_ids": [],
+  "v3": {
+    "rerun": [
+      "1363-Signal",
+      "1504-Signal",
+      "496-Signal",
+      "592-Signal",
+      "83-Signal"
+    ],
+    "kept": 30,
+    "paska_requoted_units": 7,
+    "paska_verdict_changed": 0
+  }
+}

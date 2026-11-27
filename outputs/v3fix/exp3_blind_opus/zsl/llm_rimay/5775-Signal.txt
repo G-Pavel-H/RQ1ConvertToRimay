@@ -1,0 +1,1 @@
+The App must provide "additional disappearing message timer periods of up to at least one year" in the "disappearing messages settings".

@@ -1,0 +1,1 @@
+<MISSING_SCOPE> When another app sends a share "Intent" to Signal, then Signal must include the "EXTRA_SUBJECT" of the "Intent" in the "shared message" together with the "EXTRA_TEXT".

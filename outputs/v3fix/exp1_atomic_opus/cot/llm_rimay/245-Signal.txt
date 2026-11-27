@@ -1,0 +1,1 @@
+For each sent message, where the mobile device has "dual SIM", then the App must display the "SIM through which the message was sent".

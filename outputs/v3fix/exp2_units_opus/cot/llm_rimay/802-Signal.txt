@@ -1,0 +1,6 @@
+For <MISSING_SCOPE>, if <MISSING_CONDITION>, then the App must import the "private key" from a "file".
+For <MISSING_SCOPE>, if <MISSING_CONDITION>, then the App must export the "private key" to a "file".
+For <MISSING_SCOPE>, if <MISSING_CONDITION>, then the App must import the "public keys" from a "file".
+For <MISSING_SCOPE>, if <MISSING_CONDITION>, then the App must export the "public keys" to a "file".
+For <MISSING_SCOPE>, if <MISSING_CONDITION>, then the App must import the "public keys" through "Bluetooth", "NFC" or "QR code".
+For <MISSING_SCOPE>, if <MISSING_CONDITION>, then the App must export the "public keys" through "Bluetooth", "NFC" or "QR code".

@@ -1,0 +1,2 @@
+When the user enables SMS support in Signal, the App must use the Android notification profile for regular SMS/MMS.
+When the user enables SMS support in Signal, the App must use Signal settings for secure messages and calls.

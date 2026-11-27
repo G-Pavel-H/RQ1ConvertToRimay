@@ -1,0 +1,1 @@
+The Signal App must support the custom URL scheme "signal://" so that webpages can point to the Signal App.

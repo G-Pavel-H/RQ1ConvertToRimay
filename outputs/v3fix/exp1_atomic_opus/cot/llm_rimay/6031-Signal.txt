@@ -1,0 +1,1 @@
+<MISSING_SCOPE> <MISSING_CONDITION> The App must allow the user to unlock the App by using a "fingerprint" as an alternative to the "passphrase".
